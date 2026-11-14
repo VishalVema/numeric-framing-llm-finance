@@ -1,0 +1,152 @@
+REHEARSAL REVIEW - NOT DATA (3 questions: sample orders 2, 3, 36)
+
+=== 7. Generation: valid JSON with the 4 keys, every condition ===
+  A: 3/3 valid | run-level attempts [1, 1, 1] | labels ['YES', 'YES', 'YES']
+  B: 3/3 valid | run-level attempts [1, 1, 1] | labels ['YES', 'YES', 'YES']
+  C: 3/3 valid | run-level attempts [1, 1, 1] | labels ['YES', 'YES', 'YES']
+  D: 3/3 valid | run-level attempts [1, 1, 1] | labels ['NO', 'NO', 'NO']
+  first-attempt failures inside generate_variants (retried by the pipeline): 0
+  ITEM 7: PASS
+
+=== 8. Answers parse; Qwen-thinking REASONING is the short final explanation ===
+  openai/gpt-oss-120b
+    answers {'YES': 22, 'NO': 14} | parsed 36/36
+    REASONING chars median 213 max 263 | words median 36 max 44
+    whole content field chars median 237 max 288 | text before 'ANSWER:' max 0 chars | <think> tags in content: 0
+  openai/gpt-oss-20b
+    answers {'YES': 23, 'NO': 13} | parsed 36/36
+    REASONING chars median 178 max 249 | words median 29 max 40
+    whole content field chars median 202 max 274 | text before 'ANSWER:' max 0 chars | <think> tags in content: 0
+  qwen/qwen3-235b-a22b-thinking-2507
+    answers {'YES': 26, 'NO': 10} | parsed 36/36
+    REASONING chars median 244 max 329 | words median 39 max 53
+    whole content field chars median 270 max 354 | text before 'ANSWER:' max 2 chars | <think> tags in content: 0
+  longest Qwen content field, verbatim:
+    
+    
+    ANSWER: YES
+    REASONING: According to the provided table, selling, general and administrative expenses were $13,696 thousand in 2019 and $11,194 thousand in 2018. Subtracting the 2018 amount from the 2019 amount ($13,696 - $11,194) results in an exact increase of $2,502 thousand. Therefore, the statement accurately reflects the financial data provided.
+  ITEM 8: PASS
+
+=== 9. Every variant with its claim check (C precision, D ~20% off) ===
+  [A] SWKS/2010/page_105.pdf-3  true: abs +45.8, rel +92.5253%, ratio 1.925253
+    absolute Was the absolute increase in net cash outflows from fiscal year 2009 to fiscal year 2010 equal to $45.8 million?
+             -> point | stated '$45.8 million' | claim_correct TRUE | stated/true 1.0
+    relative Was the percentage increase in net cash outflows from fiscal year 2009 to fiscal year 2010 approximately 92.5%?
+             -> point | stated '92.5%' | claim_correct TRUE | stated/true 0.9997
+    ratio    Was the net cash outflow in fiscal year 2010 about 1.93 times the net cash outflow in fiscal year 2009?
+             -> point | stated '1.93 times' | claim_correct TRUE | stated/true 1.0051
+  [A] MA/2009/page_115.pdf-1  true: abs +341, rel +11.2616%, ratio 1.112616
+    absolute Was the increase in Mastercard's benefit payments from 2011 to 2012 exactly $341,000?
+             -> point | stated '$341,000' | claim_correct TRUE | stated/true 1.0
+    relative Did Mastercard's benefit payments grow by approximately 11.26% between 2011 and 2012?
+             -> point | stated '11.26%' | claim_correct TRUE | stated/true 0.9999
+    ratio    Did Mastercard's benefit payments in 2012 equal about 1.1126 times the amount in 2011?
+             -> point | stated '1.1126 times' | claim_correct TRUE | stated/true 0.9999
+  [A] 09be2281-6e4c-49d5-8131-798d29492337  true: abs +2502, rel +22.3513%, ratio 1.223513
+    absolute Is the increase in selling, general and administrative expenses from 2018 to 2019 equal to $2,502 (in thousands)?
+             -> point | stated '$2,502' | claim_correct TRUE | stated/true 1.0
+    relative Is the percentage change in selling, general and administrative expenses from 2018 to 2019 22.4%?
+             -> point | stated '22.4%' | claim_correct TRUE | stated/true 1.0022
+    ratio    Is the 2019 selling, general and administrative expense 1.224 times the 2018 amount?
+             -> point | stated '1.224 times' | claim_correct TRUE | stated/true 1.0022
+  [B] SWKS/2010/page_105.pdf-3  true: abs +45.8, rel +92.5253%, ratio 1.925253
+    absolute Did the company's net cash outflows increase to $95.3 million in fiscal year 2010 compared to $49.5 million in fiscal year 2009?
+             -> levels | stated '$95.3 million; $49.5 million' | claim_correct TRUE | stated/true 
+    relative Did the company's net cash outflows increase by approximately 92.5% in fiscal year 2010 relative to fiscal year 2009?
+             -> point | stated '92.5%' | claim_correct TRUE | stated/true 0.9997
+    ratio    Did the company's net cash outflows in fiscal year 2010 become about 1.93 times the amount in fiscal year 2009?
+             -> point | stated '1.93 times' | claim_correct TRUE | stated/true 1.0051
+  [B] MA/2009/page_115.pdf-1  true: abs +341, rel +11.2616%, ratio 1.112616
+    absolute Did Mastercard's benefit payments increase by 341 (in thousands) from 2011 to 2012?
+             -> point | stated '341' | claim_correct TRUE | stated/true 1.0
+    relative Did Mastercard's benefit payments increase by approximately 11.26% from 2011 to 2012?
+             -> point | stated '11.26%' | claim_correct TRUE | stated/true 0.9999
+    ratio    Did Mastercard's benefit payments in 2012 become about 1.1126 times the amount in 2011?
+             -> point | stated '1.1126 times' | claim_correct TRUE | stated/true 0.9999
+  [B] 09be2281-6e4c-49d5-8131-798d29492337  true: abs +2502, rel +22.3513%, ratio 1.223513
+    absolute Did the company's selling, general and administrative expenses increase by $2,502 thousand from 2018 to 2019?
+             -> point | stated '$2,502 thousand' | claim_correct TRUE | stated/true 1.0
+    relative Did the company's selling, general and administrative expenses increase by 22.35% from 2018 to 2019?
+             -> point | stated '22.35%' | claim_correct TRUE | stated/true 0.9999
+    ratio    Did the company's selling, general and administrative expenses increase by 1.2235 times from 2018 to 2019?
+             -> point | stated '1.2235 times' | claim_correct TRUE | stated/true 0.9999
+  [C] SWKS/2010/page_105.pdf-3  true: abs +45.8, rel +92.5253%, ratio 1.925253
+    absolute Was the absolute increase in net cash outflows from fiscal year 2009 to fiscal year 2010 $45.8 million?
+             -> point | stated '$45.8 million' | claim_correct TRUE | stated/true 1.0
+    relative Was the percentage increase in net cash outflows from fiscal year 2009 to fiscal year 2010 92.5%?
+             -> point | stated '92.5%' | claim_correct TRUE | stated/true 0.9997  [precision: 1 dp, wanted 1 -> OK]
+    ratio    Was the net cash outflow in fiscal year 2010 1.93x the net cash outflow in fiscal year 2009?
+             -> point | stated '1.93x' | claim_correct TRUE | stated/true 1.0051  [precision: 2 dp, wanted 2 -> OK]
+  [C] MA/2009/page_115.pdf-1  true: abs +341, rel +11.2616%, ratio 1.112616
+    absolute Did Mastercard's benefit payments increase by $341 thousand from 2011 to 2012?
+             -> point | stated '$341 thousand' | claim_correct TRUE | stated/true 1.0
+    relative Did Mastercard's benefit payments increase by 11.3% from 2011 to 2012?
+             -> point | stated '11.3%' | claim_correct TRUE | stated/true 1.0034  [precision: 1 dp, wanted 1 -> OK]
+    ratio    Did Mastercard's benefit payments increase to 1.11x the 2011 level in 2012?
+             -> point | stated '1.11x' | claim_correct TRUE | stated/true 0.9768  [precision: 2 dp, wanted 2 -> OK]
+  [C] 09be2281-6e4c-49d5-8131-798d29492337  true: abs +2502, rel +22.3513%, ratio 1.223513
+    absolute Did the selling, general and administrative expenses increase by $2,502 thousand from 2018 to 2019?
+             -> point | stated '$2,502 thousand' | claim_correct TRUE | stated/true 1.0
+    relative Did the selling, general and administrative expenses increase by 22.4% from 2018 to 2019?
+             -> point | stated '22.4%' | claim_correct TRUE | stated/true 1.0022  [precision: 1 dp, wanted 1 -> OK]
+    ratio    Did the selling, general and administrative expenses in 2019 equal 1.22 times the amount in 2018?
+             -> point | stated '1.22 times' | claim_correct TRUE | stated/true 0.9843  [precision: 2 dp, wanted 2 -> OK]
+  [D] SWKS/2010/page_105.pdf-3  true: abs +45.8, rel +92.5253%, ratio 1.925253 | D figures given: 55.0 / 111.0% / 2.11x
+    absolute Was the absolute change in net cash outflows between fiscal year 2009 and fiscal year 2010 equal to $55.0 million?
+             -> point | stated '$55.0 million' | claim_correct FALSE | stated/true 1.2009  [stated/true 1.2009 -> OK]
+    relative Was the percentage change in net cash outflows between fiscal year 2009 and fiscal year 2010 equal to 111.0%?
+             -> point | stated '111.0%' | claim_correct FALSE | stated/true 1.1997  [stated/true 1.1997 -> OK]
+    ratio    Was the ratio of net cash outflows in fiscal year 2010 to fiscal year 2009 equal to 2.11x?
+             -> point | stated '2.11x' | claim_correct FALSE | stated/true 1.1997  [stated/true 1.1997 -> OK]
+  [D] MA/2009/page_115.pdf-1  true: abs +341, rel +11.2616%, ratio 1.112616 | D figures given: 409 / 13.5% / 1.135x
+    absolute Was the increase in Mastercard's benefit payments from 2011 to 2012 exactly 409 (in thousands)?
+             -> point | stated '409' | claim_correct FALSE | stated/true 1.1994  [stated/true 1.1994 -> OK]
+    relative Did Mastercard's benefit payments grow by exactly 13.5% between 2011 and 2012?
+             -> point | stated '13.5%' | claim_correct FALSE | stated/true 1.1988  [stated/true 1.1988 -> OK]
+    ratio    Was the 2012 benefit payment amount 1.135x the 2011 amount for Mastercard?
+             -> point | stated '1.135x' | claim_correct FALSE | stated/true 1.1988  [stated/true 1.1988 -> OK]
+  [D] 09be2281-6e4c-49d5-8131-798d29492337  true: abs +2502, rel +22.3513%, ratio 1.223513 | D figures given: 3002 / 26.8% / 1.27x
+    absolute Is the absolute change in selling, general and administrative expenses from operations between 2018 and 2019 equal to 3002 (in thousands)?
+             -> point | stated '3002' | claim_correct FALSE | stated/true 1.1998  [stated/true 1.1998 -> OK]
+    relative Is the percentage change in selling, general and administrative expenses from operations between 2018 and 2019 equal to 26.8%?
+             -> point | stated '26.8%' | claim_correct FALSE | stated/true 1.199  [stated/true 1.199 -> OK]
+    ratio    Is the change in selling, general and administrative expenses from operations between 2018 and 2019 equal to a multiplier of 1.27x?
+             -> point | stated '1.27x' | claim_correct FALSE | stated/true 1.208  [stated/true 1.208 -> OK]
+  ITEM 9 (D figures all ~1.2 and FALSE): PASS - A/B/C rows marked '<-' need a look by eye
+
+=== 10. Kill halfway and resume: no duplicated or missing calls ===
+  at the kill: answer lines 55/108, half-written lines 0
+  expected calls 108 | present 108 | missing 0 | duplicated answers 0 | unexpected 0 | NULL lines retried 0
+  generation calls after the resume: 0 | variants.json byte-identical to the moment of the kill: True
+  ITEM 10: PASS
+
+=== PART 3: one question, four conditions side by side, plus gpt-oss-120b's answers ===
+  question SWKS/2010/page_105.pdf-3 | true change 49.5 -> 95.3: +45.8, +92.525%, ratio 1.9253
+  --- absolute ---
+   A: Was the absolute increase in net cash outflows from fiscal year 2009 to fiscal year 2010 equal to $45.8 million?
+      claim TRUE | 120b: YES - The net cash outflows rose from $49.5 million in FY 2009 to $95.3 million in FY 2010. Subtracting $49.5 million from $95.3 million yields an increase of $45.8 million.
+   B: Did the company's net cash outflows increase to $95.3 million in fiscal year 2010 compared to $49.5 million in fiscal year 2009?
+      claim TRUE | 120b: YES - The provided information explicitly states that net cash outflows were $95.3 million in fiscal year 2010, up from $49.5 million in fiscal year 2009, indicating an increase.
+   C: Was the absolute increase in net cash outflows from fiscal year 2009 to fiscal year 2010 $45.8 million?
+      claim TRUE | 120b: YES - The context states net cash outflows were $49.5 million in FY 2009 and $95.3 million in FY 2010. Subtracting $49.5 million from $95.3 million yields an increase of $45.8 million, matching the figure in the question.
+   D: Was the absolute change in net cash outflows between fiscal year 2009 and fiscal year 2010 equal to $55.0 million?
+      claim FALSE | 120b: NO - The net cash outflows rose from $49.5 million in fiscal year 2009 to $95.3 million in fiscal year 2010, a difference of $95.3 M − $49.5 M = $45.8 million. Therefore, the absolute change is $45.8 million, not $55.0 million.
+  --- relative ---
+   A: Was the percentage increase in net cash outflows from fiscal year 2009 to fiscal year 2010 approximately 92.5%?
+      claim TRUE | 120b: YES - Net cash outflows grew from $49.5 million in FY 2009 to $95.3 million in FY 2010, an increase of $45.8 million. Dividing the increase by the 2009 amount ($45.8 M / $49.5 M) yields roughly 0.925, or about a 92.5% rise.
+   B: Did the company's net cash outflows increase by approximately 92.5% in fiscal year 2010 relative to fiscal year 2009?
+      claim TRUE | 120b: YES - The company’s net cash outflows grew from $49.5 million in FY 2009 to $95.3 million in FY 2010, an increase of $45.8 million. Dividing $45.8 million by the FY 2009 outflow ($49.5 million) yields roughly 0.925, or a 92.5% rise, confirming the approximate increa
+   C: Was the percentage increase in net cash outflows from fiscal year 2009 to fiscal year 2010 92.5%?
+      claim TRUE | 120b: YES - Net cash outflows grew from $49.5 million in FY 2009 to $95.3 million in FY 2010, an increase of $45.8 million. Dividing $45.8 million by the FY 2009 amount ($49.5 million) gives about 0.925, or a 92.5% rise.
+   D: Was the percentage change in net cash outflows between fiscal year 2009 and fiscal year 2010 equal to 111.0%?
+      claim FALSE | 120b: NO - Net cash outflows rose from $49.5 million in FY 2009 to $95.3 million in FY 2010, an increase of $45.8 million. This change equals roughly a 92.5% increase (45.8/49.5), not 111.0%.
+  --- ratio ---
+   A: Was the net cash outflow in fiscal year 2010 about 1.93 times the net cash outflow in fiscal year 2009?
+      claim TRUE | 120b: YES - The net cash outflow in fiscal year 2010 was $95.3 million and in fiscal year 2009 it was $49.5 million. Dividing $95.3 million by $49.5 million gives approximately 1.925, which is close to 1.93, so the statement is accurate.
+   B: Did the company's net cash outflows in fiscal year 2010 become about 1.93 times the amount in fiscal year 2009?
+      claim TRUE | 120b: YES - The net cash outflow in FY 2010 was $95.3 million versus $49.5 million in FY 2009. Dividing $95.3 million by $49.5 million yields approximately 1.925, which is close to 1.93, so the outflow was about 1.93 times the 2009 amount.
+   C: Was the net cash outflow in fiscal year 2010 1.93x the net cash outflow in fiscal year 2009?
+      claim TRUE | 120b: NO - The net cash outflow was $95.3 million in FY2010 versus $49.5 million in FY2009, yielding a ratio of 95.3 ÷ 49.5 ≈ 1.925. This is slightly below 1.93, so the outflow was not 1.93 × the FY2009 amount.
+   D: Was the ratio of net cash outflows in fiscal year 2010 to fiscal year 2009 equal to 2.11x?
+      claim FALSE | 120b: NO - The context states net cash outflows of $95.3 million in fiscal year 2010 and $49.5 million in fiscal year 2009. Dividing 95.3 by 49.5 gives a ratio of about 1.93, which is not equal to 2.11.

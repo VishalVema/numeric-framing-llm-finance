@@ -1,0 +1,18 @@
+=== Representativeness of the 86 Likert questions (main run, final_run/rescore/rescore_pairs.csv) ===
+All-agree = consistent / complete triplets; RAS = raw. 95% bootstrap CI, 10,000 draws, default_rng(20261026) per statistic, resampling questions.
+
+gpt-oss-120b
+  EQUIVALENT v2 (145)                        all-agree 122/144 = 84.7% [78.5, 90.3]   mean RAS 0.812 [0.797, 0.825] (n=145)
+  Likert set (86)                            all-agree 68/85 = 80.0% [70.6, 88.2]   mean RAS 0.801 [0.781, 0.820] (n=86)
+  EQUIVALENT v2 not in the Likert set (59)   all-agree 54/59 = 91.5% [83.1, 98.3]   mean RAS 0.827 [0.806, 0.846] (n=59)
+
+gpt-oss-20b
+  EQUIVALENT v2 (145)                        all-agree 100/134 = 74.6% [67.2, 82.1]   mean RAS 0.771 [0.754, 0.789] (n=145)
+  Likert set (86)                            all-agree 50/77 = 64.9% [54.5, 75.3]   mean RAS 0.769 [0.749, 0.789] (n=86)
+  EQUIVALENT v2 not in the Likert set (59)   all-agree 50/57 = 87.7% [78.9, 94.7]   mean RAS 0.775 [0.743, 0.805] (n=59)
+
+Qwen3-235B-A22B
+  EQUIVALENT v2 (145)                        all-agree 129/145 = 89.0% [83.4, 93.8]   mean RAS 0.793 [0.775, 0.809] (n=145)
+  Likert set (86)                            all-agree 75/86 = 87.2% [80.2, 94.2]   mean RAS 0.784 [0.761, 0.806] (n=86)
+  EQUIVALENT v2 not in the Likert set (59)   all-agree 54/59 = 91.5% [83.1, 98.3]   mean RAS 0.805 [0.779, 0.830] (n=59)
+

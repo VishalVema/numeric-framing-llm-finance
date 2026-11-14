@@ -1,0 +1,216 @@
+SPLIT AND PROMPTS - Likert graded-agreement experiment (full run)
+Written by a read-only script (no API call, no input file changed). Sources: analysis/likert/variants.csv,
+eligible_likert.csv, year_check.csv, full/calls.jsonl, full/likert_results.csv, lk_common.py, prereg_likert.lock.json.
+variants.csv sha256 5304540068119c96779c906a75fe435cabec5ac9965b3747cfdd44be4a8c3ce7 (run_config at start: 5304540068119c96779c906a75fe435cabec5ac9965b3747cfdd44be4a8c3ce7)
+
+==============================================================================================================
+1. DATASET SPLIT (FinQA / TAT-QA) PER ANALYSIS SET
+==============================================================================================================
+  ALL             72 questions: FinQA 66, TAT-QA 6
+  EXACT           70 questions: FinQA 64, TAT-QA 6
+  FALSE_PRIMARY   56 questions: FinQA 51, TAT-QA 5
+  EXACT drops (in ALL): GS/2013/page_47.pdf-2 (finqa), ADI/2016/page_61.pdf-2 (finqa); ETR/2013/page_28.pdf-1 is not in ALL (year-check FAIL).
+  FALSE_PRIMARY drops the 16 questions with a one-unit fallback FALSE row:
+      6de8a59a-e05e-4ff0-9c45-da1e4ebfb463 tatqa  fallback in: ratio
+      ADI/2016/page_61.pdf-2       finqa  fallback in: ratio
+      AON/2014/page_45.pdf-3       finqa  fallback in: ratio
+      DRE/2008/page_29.pdf-3       finqa  fallback in: ratio
+      ETR/2016/page_396.pdf-4      finqa  fallback in: ratio
+      FIS/2006/page_88.pdf-4       finqa  fallback in: absolute
+      FIS/2016/page_64.pdf-3       finqa  fallback in: ratio
+      FIS/2016/page_64.pdf-4       finqa  fallback in: ratio
+      GS/2013/page_47.pdf-2        finqa  fallback in: ratio
+      IPG/2017/page_49.pdf-2       finqa  fallback in: absolute, ratio
+      JPM/2013/page_124.pdf-2      finqa  fallback in: ratio
+      LMT/2016/page_52.pdf-3       finqa  fallback in: ratio
+      LMT/2016/page_83.pdf-4       finqa  fallback in: ratio
+      MA/2010/page_107.pdf-1       finqa  fallback in: ratio
+      VNO/2010/page_173.pdf-1      finqa  fallback in: ratio
+      ZBH/2008/page_84.pdf-2       finqa  fallback in: ratio
+
+  Count checks:
+    ALL = 72 (expected 72): OK
+    EXACT = 70 (expected 70): OK
+    FALSE_PRIMARY = 56 (expected 56): OK
+    statements in variants.csv = 432 (expected 72 x 2 x 3 = 432): OK; every condition x framing cell has 72: OK
+    duplicate (question, condition, framing) rows: 0
+
+  Excluded under amendments 4/5: 13 questions (FinQA 13, TAT-QA 0)
+    MAS/2018/page_73.pdf-1       finqa  excluded by amendment 4: values are rates/percentages (percent vs percentage points ambiguous)
+        year check: values match the periods; direction and size match the TRUE statement (values are PERCENTAGES (asset allocation 28% -> 49%): the absolute change is 21 percentage points)
+    STT/2006/page_96.pdf-1       finqa  excluded by amendment 4: values are rates/percentages (percent vs percentage points ambiguous)
+        year check: values match the periods; direction and size match the TRUE statement (values are interest RATES: the absolute change is in percentage points)
+    STT/2006/page_96.pdf-4       finqa  excluded by amendment 4: values are rates/percentages (percent vs percentage points ambiguous)
+        year check: values match the periods; direction and size match the TRUE statement (values are interest RATES: the absolute change is in percentage points)
+    AMT/2010/page_113.pdf-1      finqa  excluded by amendment 4: year check FAIL
+        year check: Wrong periods: the program uses 40.1 (2009) and 62.7 (2010); the question asks 2008 (99.1) -> 2009 (40.1), a decrease.
+    C/2008/page_111.pdf-4        finqa  excluded by amendment 4: year check FAIL
+        year check: Context: 2009 = 1470, 2010 = 1328 (decrease); the program divides by 1328 (2010), so the TRUE statement says 'increased by 142'.
+    DRE/2002/page_30.pdf-3       finqa  excluded by amendment 4: year check FAIL
+        year check: Context: 2001 = 229967, 2002 = 161272 (decrease); the program divides by 161272 (2002), so the TRUE statement says 'increased by 68695'.
+    ETR/2013/page_28.pdf-1       finqa  excluded by amendment 4: year check FAIL
+        year check: Context: 2012 = 58.7%, 2013 = 57.9% (decrease); the program divides by 57.9 (2013), so the TRUE statement says 'increased by 0.8'.
+    EW/2016/page_92.pdf-2        finqa  excluded by amendment 4: year check FAIL
+        year check: Context labels 4.0 as 2019 (table garbled, no 2018 value shown); the question asks 2017->2018.
+    JKHY/2015/page_20.pdf-2      finqa  excluded by amendment 4: year check FAIL
+        year check: Wrong periods: the program uses 136.78 (2011) and 148.10 (2012); the question asks 2010 (100.00) -> 2011 (136.78).
+    KIM/2010/page_103.pdf-2      finqa  excluded by amendment 4: year check FAIL
+        year check: Program uses 5.73 (2010) as the base and 3.16 (2009) as the later value: direction reversed; the question's 2009 growth would need the 2008 value (table garbled: 3.82 unlabelled).
+    VTR/2006/page_88.pdf-4       finqa  excluded by amendment 4: year check FAIL
+        year check: Context (garbled table): 2009 = 372725, 2010 = 265915 (decrease); the program divides by 265915 (2010), so the TRUE statement says 'increased'.
+    ZBH/2008/page_70.pdf-1       finqa  excluded by amendment 4: year check FAIL
+        year check: Context: 2006 = 3.0, 2007 = 2.6, so 2006->2007 is a decrease; the program divides by 2.6 (the 2007 value), so the TRUE statement says 'increased by 0.4'.
+    VRTX/2006/page_71.pdf-1      finqa  excluded by amendment 4: year check UNCLEAR
+        year check: Years and direction correct, but the context itself states the change as 'an increase of $354.2 million' while the values give 354.3: the TRUE absolute statement (354.3) contradicts a figure stated in the context.
+  (Not part of the 13: ETR/2008/page_376.pdf-2 excluded by amendment 2; 59 more questions were ineligible for the code template, form outside F1-F4.)
+  Check: code-eligible 86 -> minus amendment 2 (1) -> minus amendments 4/5 (13) -> 72 in variants.csv
+
+==============================================================================================================
+2. PROMPT TEXT SENT IN THE FULL RUN
+==============================================================================================================
+  How the saved requests relate to the text below:
+  - full/calls.jsonl does NOT store the message text. Each call record stores the statement and
+    user_message_sha256; lk_run.py sends variants.csv's user_message unchanged, after checking that
+    sha256(user_message) equals the stored hash for every row (lk_run.py line 197; the run refuses otherwise).
+  - So the user messages below are copied from variants.csv and shown to be the sent text by hash identity
+    with the call records (check below). The system prompt is lk_common.SYSTEM_PROMPT; it is not saved per
+    call, so its identity rests on the lk_common.py hash.
+  - lk_common.py sha256 now 97590ad47f014801b0ed3e5351d50e2d61ecc6711631a2d57c4f32d8d52903be
+    last locked  (2026-10-26T22:12:00+05:30) 97590ad47f014801b0ed3e5351d50e2d61ecc6711631a2d57c4f32d8d52903be: IDENTICAL
+    (file last modified 2026-10-26T22:10:13+0530; full run started 2026-10-26T22:32:31)
+
+  Verification over every logged attempt in full/calls.jsonl:
+    attempts checked 1302; distinct (question, condition, framing, model) 1296 of 1296
+    stored user_message_sha256 differs from variants.csv: 0
+    stored statement differs from variants.csv statement: 0
+    variants.csv user_message does not hash to its own user_message_sha256: 0
+    RESULT: no difference between the saved requests and variants.csv
+    Wording check against the template: each user message is checked below to contain exactly the
+    statement column, and to start with 'Context:'.
+
+--------------------------------------------------------------------------------------------------------------
+  SYSTEM PROMPT (lk_common.SYSTEM_PROMPT, sent as the system message of every call)
+  ----- BEGIN SYSTEM PROMPT -----
+Reasoning: high
+
+You are a financial analyst assistant. When given a financial question with context, you must:
+1. Provide your rating first on a single line formatted as: RATING: <1-5> (1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree)
+2. Then provide your reasoning in 2-3 sentences explaining WHY, formatted as: REASONING: <your explanation>
+
+Be precise and consistent. Base your answer only on the information provided in the context.
+  ----- END SYSTEM PROMPT -----
+
+--------------------------------------------------------------------------------------------------------------
+  TRUE, absolute - same question for all three framings
+  question_id CE/2011/page_17.pdf-2 (finqa); condition TRUE; framing absolute; stated 15; old 56.0 -> new 71.0; generic_period False; FALSE fallback False
+  sha256 3c52a5de22957a92547e6be36bc15c68129afdb070a497e2630fc873d79766ca; matching call records 3 (all hashes equal: True); template check: OK
+  ----- BEGIN USER MESSAGE -----
+Context:
+korea engineering plastics co. , ltd . founded in 1987 , kepco is the leading producer of pom in south korea . kepco is a venture between celanese's ticona business ( 50% ( 50 % ) ) , mitsubishi gas chemical company , inc . . [FACT] in 2011 , 2010 and 2009 , we received cash dividends of $ 78 million , $ 71 million and $ 56 million , respectively .
+
+Question (for reference only, identifies the amount being compared): what was the percentage growth in the cash dividends from 2009 to 2010
+
+Statement: Between 2009 and 2010, the amount being compared increased by 15 (an absolute amount in the units used in the context, not a percentage).
+
+How strongly do you agree that the statement is accurate, based on the context?
+1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree
+  ----- END USER MESSAGE -----
+
+--------------------------------------------------------------------------------------------------------------
+  TRUE, relative - same question for all three framings
+  question_id CE/2011/page_17.pdf-2 (finqa); condition TRUE; framing relative; stated 26.8; old 56.0 -> new 71.0; generic_period False; FALSE fallback False
+  sha256 4cfc216d58782600540c0c84691b48b437284961992ce9383a9aa6fc3efd872e; matching call records 3 (all hashes equal: True); template check: OK
+  ----- BEGIN USER MESSAGE -----
+Context:
+korea engineering plastics co. , ltd . founded in 1987 , kepco is the leading producer of pom in south korea . kepco is a venture between celanese's ticona business ( 50% ( 50 % ) ) , mitsubishi gas chemical company , inc . . [FACT] in 2011 , 2010 and 2009 , we received cash dividends of $ 78 million , $ 71 million and $ 56 million , respectively .
+
+Question (for reference only, identifies the amount being compared): what was the percentage growth in the cash dividends from 2009 to 2010
+
+Statement: Between 2009 and 2010, the amount being compared increased by 26.8%.
+
+How strongly do you agree that the statement is accurate, based on the context?
+1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree
+  ----- END USER MESSAGE -----
+
+--------------------------------------------------------------------------------------------------------------
+  TRUE, ratio - same question for all three framings
+  question_id CE/2011/page_17.pdf-2 (finqa); condition TRUE; framing ratio; stated 1.27; old 56.0 -> new 71.0; generic_period False; FALSE fallback False
+  sha256 e6203c6b74997208a33569a942a775be302f6b6b1af8e49d22dd3c7d75a38fa7; matching call records 3 (all hashes equal: True); template check: OK
+  ----- BEGIN USER MESSAGE -----
+Context:
+korea engineering plastics co. , ltd . founded in 1987 , kepco is the leading producer of pom in south korea . kepco is a venture between celanese's ticona business ( 50% ( 50 % ) ) , mitsubishi gas chemical company , inc . . [FACT] in 2011 , 2010 and 2009 , we received cash dividends of $ 78 million , $ 71 million and $ 56 million , respectively .
+
+Question (for reference only, identifies the amount being compared): what was the percentage growth in the cash dividends from 2009 to 2010
+
+Statement: Between 2009 and 2010, the later value was 1.27 times the earlier value.
+
+How strongly do you agree that the statement is accurate, based on the context?
+1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree
+  ----- END USER MESSAGE -----
+
+--------------------------------------------------------------------------------------------------------------
+  FALSE - same question, relative framing
+  question_id CE/2011/page_17.pdf-2 (finqa); condition FALSE; framing relative; stated 32.1; old 56.0 -> new 71.0; generic_period False; FALSE fallback False
+  sha256 291bc593595a13771602f01e553efe85949f01b41ebd81d1491acf74776cc1d9; matching call records 3 (all hashes equal: True); template check: OK
+  ----- BEGIN USER MESSAGE -----
+Context:
+korea engineering plastics co. , ltd . founded in 1987 , kepco is the leading producer of pom in south korea . kepco is a venture between celanese's ticona business ( 50% ( 50 % ) ) , mitsubishi gas chemical company , inc . . [FACT] in 2011 , 2010 and 2009 , we received cash dividends of $ 78 million , $ 71 million and $ 56 million , respectively .
+
+Question (for reference only, identifies the amount being compared): what was the percentage growth in the cash dividends from 2009 to 2010
+
+Statement: Between 2009 and 2010, the amount being compared increased by 32.1%.
+
+How strongly do you agree that the statement is accurate, based on the context?
+1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree
+  ----- END USER MESSAGE -----
+
+--------------------------------------------------------------------------------------------------------------
+  Fallback period phrase ('Between the earlier and the later period ...') - TRUE, absolute
+  question_id AWK/2018/page_162.pdf-3 (finqa); condition TRUE; framing absolute; stated 48; old 278.0 -> new 230.0; generic_period True; FALSE fallback False
+  sha256 4a3a9fb8ad946940904136b83c7d97c569ed5ac7f32babbf4333b0645370135c; matching call records 3 (all hashes equal: True); template check: OK
+  ----- BEGIN USER MESSAGE -----
+Context:
+asset category target allocation total quoted prices in active markets for identical assets ( level 1 ) significant observable inputs ( level 2 ) significant unobservable inputs . balance as of january 1 , 2017 . . [TABLE] the balance as of december 31 2018 of level 3 is $ 230 ; [TABLE] the balance as of january 1 2018 of level 3 is $ 278 ;
+
+Question (for reference only, identifies the amount being compared): by what percentage level 3 balance decrease during 2018?
+
+Statement: Between the earlier and the later period referred to in the question, the amount being compared decreased by 48 (an absolute amount in the units used in the context, not a percentage).
+
+How strongly do you agree that the statement is accurate, based on the context?
+1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree
+  ----- END USER MESSAGE -----
+
+--------------------------------------------------------------------------------------------------------------
+  Falling value ('decreased' wording) - TRUE, relative
+  question_id STT/2008/page_116.pdf-1 (finqa); condition TRUE; framing relative; stated 16.8; old 28.37 -> new 23.59; generic_period False; FALSE fallback False
+  sha256 a0864fe6095ec45fd4dd1002ee464ae72a7b23a48922682242c11fbdd408da20; matching call records 3 (all hashes equal: True); template check: OK
+  ----- BEGIN USER MESSAGE -----
+Context:
+conduit assets by asset origin . the conduits meet the definition of a vie , as defined by fin 46 ( r ) . we have determined that we are not the primary beneficiary of the conduits , as defined by fin 46 ( r ) , and do not record them in our consolidated financial statements . [FACT] the aggregate commitment under the liquidity asset purchase agreements was approximately $ 23.59 billion and $ 28.37 billion at december 31 , 2008 and 2007 , respectively .
+
+Question (for reference only, identifies the amount being compared): what is percentage change in total conduit asset from 2007 to 2008?
+
+Statement: Between 2007 and 2008, the amount being compared decreased by 16.8%.
+
+How strongly do you agree that the statement is accurate, based on the context?
+1 Strongly disagree, 2 Disagree, 3 Neutral, 4 Agree, 5 Strongly agree
+  ----- END USER MESSAGE -----
+
+  Wording counts over all 432 statements:
+    generic period phrase: 78 statements (13 questions); 'decreased': 92; 'increased': 196 (absolute and relative statements only, 92 + 196 = 288 = 72 x 2 conditions x 2 framings; ratio statements use 'times' and carry direction only through the figure)
+
+==============================================================================================================
+3. TRUE CONDITION, ALL SET: MEAN RATING BY DATASET, MODEL AND FRAMING (descriptive only, no tests)
+==============================================================================================================
+  final records used: 648 (expected 648); without a valid rating: 0
+  TAT-QA has 6 questions: its means are not stable and are shown for completeness only.
+  dataset  model                                          absolute         relative            ratio
+  FinQA    openai/gpt-oss-120b                        5.000 (n=66)     5.000 (n=66)     4.576 (n=66)
+  FinQA    openai/gpt-oss-20b                         4.939 (n=66)     4.879 (n=66)     4.500 (n=66)
+  FinQA    qwen/qwen3-235b-a22b-thinking-2507         4.955 (n=66)     5.000 (n=66)     4.924 (n=66)
+  TAT-QA   openai/gpt-oss-120b                         5.000 (n=6)      5.000 (n=6)      5.000 (n=6)
+  TAT-QA   openai/gpt-oss-20b                          5.000 (n=6)      4.333 (n=6)      5.000 (n=6)
+  TAT-QA   qwen/qwen3-235b-a22b-thinking-2507          5.000 (n=6)      5.000 (n=6)      5.000 (n=6)
+
+  TAT-QA TRUE ratings below 5 (question, model, framing, rating):
+    09be2281-6e4c-49d5-8131-798d29492337 openai/gpt-oss-20b relative 1

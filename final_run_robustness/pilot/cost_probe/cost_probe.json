@@ -1,0 +1,48 @@
+{
+ "date": "2026-10-16T23:04:16",
+ "calls_per_model": 6,
+ "models": {
+  "openai/gpt-oss-120b": {
+   "usage_before": 11.982028095,
+   "usage_after": 11.982028095,
+   "cost_usd": 0.0,
+   "cost_per_call_usd": 0.0,
+   "answers": [
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  "openai/gpt-oss-20b": {
+   "usage_before": 11.982028095,
+   "usage_after": 11.982603055,
+   "cost_usd": 0.000575,
+   "cost_per_call_usd": 9.58e-05,
+   "answers": [
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  "qwen/qwen3-235b-a22b-thinking-2507": {
+   "usage_before": 11.982603055,
+   "usage_after": 11.992317687,
+   "cost_usd": 0.009715,
+   "cost_per_call_usd": 0.0016191,
+   "answers": [
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  }
+ }
+}

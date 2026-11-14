@@ -1,0 +1,11 @@
+{
+ "stage": "full",
+ "answering_models": [
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b",
+  "qwen/qwen3-235b-a22b-thinking-2507"
+ ],
+ "generator": "openai/gpt-oss-120b",
+ "rb_common_sha256": "967c1cdf9338493a5dc052d3060d515a2e21642f135850cd6917d96a1a5a60d7",
+ "started": "2026-10-18T02:17:20"
+}

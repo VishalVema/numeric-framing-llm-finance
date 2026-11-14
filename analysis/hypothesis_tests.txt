@@ -1,0 +1,44 @@
+=== Hypothesis tests: do the three framings change the YES/NO answers? ===
+Source: final_run/thesis_results.csv (main run). Per model, complete triplets only. YES = 1, NO = 0.
+Cochran's Q (df = 2) with Kendall's W = Q / (n(k-1)); pairwise exact McNemar (two-sided binomial on the
+discordant pairs), Bonferroni over the 3 pairs within each model; effect size = discordant pairs / n.
+b = YES in the first framing and NO in the second; c = NO then YES. No adjustment across models or question sets.
+
+--- PRIMARY: EQUIVALENT questions (classification v2, 145 questions) ---
+  gpt-oss-120b  (complete triplets n = 144; share YES abs / rel / ratio = 92.4% / 86.1% / 86.1%)
+    Cochran's Q = 7.364, df = 2, p = 0.0252, Kendall's W = 0.026
+    McNemar abs-rel   b = 10, c =  1 (discordant 11/144 = 7.6%)  exact p = 0.0117, Bonferroni p = 0.0352  [chi-square 7.364, df = 1, for reference]
+    McNemar rel-ratio b =  9, c =  9 (discordant 18/144 = 12.5%)  exact p = 1.0000, Bonferroni p = 1.0000  [chi-square 0.000, df = 1, for reference]
+    McNemar abs-ratio b = 12, c =  3 (discordant 15/144 = 10.4%)  exact p = 0.0352, Bonferroni p = 0.1055  [chi-square 5.400, df = 1, for reference]
+
+  gpt-oss-20b  (complete triplets n = 134; share YES abs / rel / ratio = 94.8% / 84.3% / 79.1%)
+    Cochran's Q = 20.176, df = 2, p = <0.0001, Kendall's W = 0.075
+    McNemar abs-rel   b = 16, c =  2 (discordant 18/134 = 13.4%)  exact p = 0.0013, Bonferroni p = 0.0039  [chi-square 10.889, df = 1, for reference]
+    McNemar rel-ratio b = 15, c =  8 (discordant 23/134 = 17.2%)  exact p = 0.2100, Bonferroni p = 0.6301  [chi-square 2.130, df = 1, for reference]
+    McNemar abs-ratio b = 24, c =  3 (discordant 27/134 = 20.1%)  exact p = <0.0001, Bonferroni p = 0.0001  [chi-square 16.333, df = 1, for reference]
+
+  Qwen3-235B-A22B  (complete triplets n = 145; share YES abs / rel / ratio = 89.7% / 86.9% / 88.3%)
+    Cochran's Q = 1.500, df = 2, p = 0.4724, Kendall's W = 0.005
+    McNemar abs-rel   b =  7, c =  3 (discordant 10/145 = 6.9%)  exact p = 0.3438, Bonferroni p = 1.0000  [chi-square 1.600, df = 1, for reference]
+    McNemar rel-ratio b =  5, c =  7 (discordant 12/145 = 8.3%)  exact p = 0.7744, Bonferroni p = 1.0000  [chi-square 0.333, df = 1, for reference]
+    McNemar abs-ratio b =  6, c =  4 (discordant 10/145 = 6.9%)  exact p = 0.7539, Bonferroni p = 1.0000  [chi-square 0.400, df = 1, for reference]
+
+--- SECONDARY: all 200 questions ---
+  gpt-oss-120b  (complete triplets n = 197; share YES abs / rel / ratio = 85.3% / 76.6% / 75.1%)
+    Cochran's Q = 17.450, df = 2, p = 0.0002, Kendall's W = 0.044
+    McNemar abs-rel   b = 20, c =  3 (discordant 23/197 = 11.7%)  exact p = 0.0005, Bonferroni p = 0.0015  [chi-square 12.565, df = 1, for reference]
+    McNemar rel-ratio b = 16, c = 13 (discordant 29/197 = 14.7%)  exact p = 0.7111, Bonferroni p = 1.0000  [chi-square 0.310, df = 1, for reference]
+    McNemar abs-ratio b = 24, c =  4 (discordant 28/197 = 14.2%)  exact p = 0.0002, Bonferroni p = 0.0005  [chi-square 14.286, df = 1, for reference]
+
+  gpt-oss-20b  (complete triplets n = 182; share YES abs / rel / ratio = 88.5% / 74.7% / 68.1%)
+    Cochran's Q = 40.340, df = 2, p = <0.0001, Kendall's W = 0.111
+    McNemar abs-rel   b = 27, c =  2 (discordant 29/182 = 15.9%)  exact p = <0.0001, Bonferroni p = <0.0001  [chi-square 21.552, df = 1, for reference]
+    McNemar rel-ratio b = 23, c = 11 (discordant 34/182 = 18.7%)  exact p = 0.0576, Bonferroni p = 0.1728  [chi-square 4.235, df = 1, for reference]
+    McNemar abs-ratio b = 40, c =  3 (discordant 43/182 = 23.6%)  exact p = <0.0001, Bonferroni p = <0.0001  [chi-square 31.837, df = 1, for reference]
+
+  Qwen3-235B-A22B  (complete triplets n = 200; share YES abs / rel / ratio = 84.0% / 78.5% / 79.0%)
+    Cochran's Q = 6.727, df = 2, p = 0.0346, Kendall's W = 0.017
+    McNemar abs-rel   b = 16, c =  5 (discordant 21/200 = 10.5%)  exact p = 0.0266, Bonferroni p = 0.0798  [chi-square 5.762, df = 1, for reference]
+    McNemar rel-ratio b = 11, c = 12 (discordant 23/200 = 11.5%)  exact p = 1.0000, Bonferroni p = 1.0000  [chi-square 0.043, df = 1, for reference]
+    McNemar abs-ratio b = 16, c =  6 (discordant 22/200 = 11.0%)  exact p = 0.0525, Bonferroni p = 0.1574  [chi-square 4.545, df = 1, for reference]
+

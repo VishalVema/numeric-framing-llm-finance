@@ -1,0 +1,202 @@
+question_id,dataset_source,question_label,acs_120b,acs_20b,acs_qwen,ras_120b,ras_20b,ras_qwen,mean_acs_across_models,mean_ras_across_models,any_flip_detected,most_disruptive_framing,ground_truth_120b_correct,ground_truth_20b_correct,ground_truth_qwen_correct
+ETR/2008/page_313.pdf-3,finqa,ETR,1.0,0.67,1.0,0.8392,0.7277,0.8601,0.89,0.809,True,ratio,True,False,True
+C/2010/page_272.pdf-1,finqa,C,1.0,1.0,1.0,0.5776,0.5761,0.5028,1.0,0.5522,False,none,False,False,False
+IPG/2009/page_89.pdf-3,finqa,IPG,1.0,1.0,1.0,0.9165,0.9395,0.8575,1.0,0.9045,False,none,True,True,True
+CDNS/2018/page_32.pdf-2,finqa,CDNS,1.0,1.0,1.0,0.7309,0.7763,0.7518,1.0,0.753,False,none,False,False,False
+GIS/2008/page_83.pdf-1,finqa,GIS,1.0,1.0,1.0,0.8651,0.7572,0.7932,1.0,0.8052,False,none,True,True,True
+ETR/2008/page_376.pdf-2,finqa,ETR,1.0,0.67,1.0,0.8141,0.8369,0.8797,0.89,0.8436,True,ratio,True,False,True
+GS/2014/page_134.pdf-3,finqa,GS,1.0,1.0,1.0,0.8292,0.8372,0.8061,1.0,0.8242,False,none,True,True,True
+STT/2008/page_116.pdf-1,finqa,STT,1.0,1.0,1.0,0.8031,0.781,0.783,1.0,0.789,False,none,True,True,True
+FIS/2016/page_64.pdf-4,finqa,FIS,1.0,0.67,1.0,0.8418,0.6789,0.8295,0.89,0.7834,False,none,True,False,True
+BKNG/2015/page_38.pdf-2,finqa,BKNG,1.0,0.67,1.0,0.8663,0.55,0.8606,0.89,0.759,True,relative,True,False,True
+RE/2012/page_31.pdf-4,finqa,RE,1.0,1.0,1.0,0.8805,0.8084,0.8663,1.0,0.8517,False,none,True,True,True
+FIS/2016/page_64.pdf-3,finqa,FIS,1.0,0.67,1.0,0.8515,0.5961,0.594,0.89,0.6805,True,ratio,True,False,True
+ADI/2016/page_61.pdf-2,finqa,ADI,0.67,0.67,1.0,0.8345,0.5169,0.7627,0.78,0.7047,True,absolute,False,False,False
+UA/2011/page_70.pdf-2,finqa,UA,1.0,1.0,1.0,0.8857,0.9065,0.9124,1.0,0.9015,False,none,True,True,True
+LMT/2013/page_89.pdf-1,finqa,LMT,1.0,1.0,1.0,0.7501,0.7879,0.8411,1.0,0.793,False,none,True,True,True
+AAP/2006/page_85.pdf-2,finqa,AAP,0.67,0.67,0.67,0.8682,0.7768,0.8126,0.67,0.8192,True,relative,False,False,False
+GS/2013/page_47.pdf-2,finqa,GS,1.0,1.0,1.0,0.8539,0.8129,0.7781,1.0,0.815,False,none,True,True,True
+MA/2010/page_107.pdf-1,finqa,MA,1.0,1.0,1.0,0.6702,0.5986,0.6958,1.0,0.6549,False,none,True,True,True
+ZBH/2008/page_70.pdf-1,finqa,ZBH,1.0,0.67,0.67,0.629,0.7553,0.7702,0.78,0.7182,True,absolute,False,False,False
+ILMN/2006/page_57.pdf-1,finqa,ILMN,1.0,0.67,1.0,0.8336,0.6717,0.622,0.89,0.7091,False,none,True,False,True
+C/2008/page_212.pdf-3,finqa,C,1.0,1.0,1.0,0.809,0.7425,0.8375,1.0,0.7963,False,none,True,True,True
+LMT/2012/page_46.pdf-2,finqa,LMT,1.0,1.0,1.0,0.9038,0.8971,0.864,1.0,0.8883,False,none,True,True,True
+ETR/2004/page_216.pdf-4,finqa,ETR,1.0,0.67,1.0,0.6641,0.7802,0.614,0.89,0.6861,False,none,False,False,False
+DRE/2008/page_29.pdf-3,finqa,DRE,1.0,0.67,0.67,0.7619,0.5791,0.6882,0.78,0.6764,True,ratio,True,False,False
+HWM/2015/page_95.pdf-2,finqa,HWM,1.0,0.67,1.0,0.7016,0.7187,0.8632,0.89,0.7612,True,ratio,True,False,True
+CME/2012/page_100.pdf-3,finqa,CME,1.0,1.0,1.0,0.9141,0.7092,0.9006,1.0,0.8413,False,none,True,True,True
+AWK/2012/page_118.pdf-3,finqa,AWK,1.0,1.0,0.67,0.8418,0.7598,0.7811,0.89,0.7942,True,absolute,True,True,False
+APD/2019/page_53.pdf-2,finqa,APD,1.0,1.0,1.0,0.8753,0.8506,0.8325,1.0,0.8528,False,none,True,True,True
+ETR/2016/page_24.pdf-4,finqa,ETR,1.0,1.0,1.0,0.7262,0.865,0.7572,1.0,0.7828,False,none,True,True,True
+ETR/2016/page_403.pdf-3,finqa,ETR,1.0,1.0,1.0,0.7779,0.8693,0.7869,1.0,0.8114,False,none,True,True,False
+INTC/2018/page_50.pdf-1,finqa,INTC,1.0,0.67,1.0,0.8421,0.5237,0.6289,0.89,0.6649,True,absolute,True,False,True
+JPM/2010/page_144.pdf-3,finqa,JPM,1.0,1.0,1.0,0.6799,0.6255,0.7644,1.0,0.6899,False,none,True,True,True
+LMT/2012/page_43.pdf-4,finqa,LMT,1.0,1.0,1.0,0.8458,0.8143,0.7273,1.0,0.7958,False,none,True,True,True
+C/2008/page_111.pdf-4,finqa,C,1.0,1.0,1.0,0.9112,0.8687,0.8743,1.0,0.8847,False,none,True,True,True
+AES/2017/page_168.pdf-3,finqa,AES,1.0,0.67,1.0,0.814,0.7158,0.8612,0.89,0.797,True,ratio,True,False,True
+STT/2013/page_71.pdf-1,finqa,STT,1.0,1.0,1.0,0.9364,0.6749,0.9031,1.0,0.8381,False,none,True,True,True
+ADI/2019/page_77.pdf-2,finqa,ADI,1.0,1.0,1.0,0.6835,0.86,0.7447,1.0,0.7627,False,none,True,True,True
+ADI/2009/page_59.pdf-2,finqa,ADI,1.0,1.0,1.0,0.8996,0.8968,0.9141,1.0,0.9035,False,none,True,True,True
+AON/2014/page_45.pdf-3,finqa,AON,0.67,0.0,1.0,0.8423,0.8977,0.8198,0.5567,0.8533,True,relative,False,False,True
+ETR/2016/page_315.pdf-2,finqa,ETR,1.0,1.0,1.0,0.8616,0.8546,0.8776,1.0,0.8646,False,none,True,True,True
+C/2009/page_195.pdf-1,finqa,C,0.67,0.67,1.0,0.9268,0.7121,0.9141,0.78,0.851,True,ratio,False,False,True
+KIM/2010/page_103.pdf-2,finqa,KIM,1.0,0.67,1.0,0.7444,0.8098,0.8551,0.89,0.8031,False,none,False,False,False
+MMM/2007/page_39.pdf-2,finqa,MMM,1.0,1.0,1.0,0.8718,0.8687,0.5854,1.0,0.7753,False,none,True,True,True
+DISCA/2013/page_45.pdf-3,finqa,DISCA,0.67,1.0,1.0,0.7868,0.8501,0.6705,0.89,0.7691,False,none,False,True,True
+HIG/2012/page_132.pdf-2,finqa,HIG,1.0,1.0,1.0,0.7247,0.6893,0.9126,1.0,0.7755,False,none,True,True,True
+HWM/2016/page_53.pdf-1,finqa,HWM,1.0,1.0,1.0,0.7309,0.6961,0.7754,1.0,0.7341,False,none,False,False,False
+JPM/2016/page_140.pdf-1,finqa,JPM,1.0,1.0,1.0,0.8485,0.9283,0.8994,1.0,0.8921,False,none,True,True,True
+LMT/2016/page_52.pdf-3,finqa,LMT,1.0,0.67,1.0,0.8166,0.7995,0.699,0.89,0.7717,True,ratio,True,False,True
+EW/2016/page_92.pdf-2,finqa,EW,1.0,1.0,1.0,0.7567,0.8032,0.6429,1.0,0.7343,False,none,False,False,False
+GS/2013/page_193.pdf-1,finqa,GS,1.0,1.0,1.0,0.8788,0.7671,0.9133,1.0,0.8531,False,none,True,True,True
+ETR/2011/page_377.pdf-2,finqa,ETR,0.67,0.0,1.0,0.8961,0.8356,0.9446,0.5567,0.8921,True,absolute,False,False,True
+ETR/2016/page_324.pdf-1,finqa,ETR,1.0,0.67,0.67,0.84,0.8793,0.5979,0.78,0.7724,True,absolute,True,False,False
+STT/2013/page_175.pdf-3,finqa,STT,1.0,1.0,1.0,0.8233,0.792,0.8262,1.0,0.8138,False,none,True,True,True
+V/2016/page_132.pdf-2,finqa,V,1.0,1.0,1.0,0.8931,0.707,0.7562,1.0,0.7854,False,none,True,True,True
+CE/2009/page_35.pdf-2,finqa,CE,1.0,1.0,1.0,0.7677,0.7725,0.8933,1.0,0.8112,False,none,True,True,True
+SLB/2011/page_41.pdf-1,finqa,SLB,1.0,1.0,1.0,0.696,0.721,0.893,1.0,0.77,False,none,True,True,True
+ETR/2008/page_356.pdf-2,finqa,ETR,0.67,0.67,0.67,0.7603,0.7329,0.7715,0.67,0.7549,True,ratio,False,False,False
+BLL/2007/page_75.pdf-2,finqa,BLL,0.67,0.67,1.0,0.7379,0.7632,0.856,0.78,0.7857,True,ratio,False,False,True
+VNO/2010/page_173.pdf-1,finqa,VNO,0.67,0.67,1.0,0.5534,0.762,0.7692,0.78,0.6949,True,relative,False,False,True
+ETFC/2007/page_135.pdf-1,finqa,ETFC,1.0,1.0,1.0,0.8634,0.8873,0.8726,1.0,0.8744,False,none,True,True,True
+LMT/2016/page_83.pdf-4,finqa,LMT,1.0,1.0,1.0,0.8599,0.83,0.8199,1.0,0.8366,False,none,True,True,True
+UNP/2012/page_29.pdf-1,finqa,UNP,1.0,1.0,1.0,0.8298,0.8861,0.9123,1.0,0.8761,False,none,True,True,True
+PNC/2009/page_31.pdf-4,finqa,PNC,1.0,1.0,1.0,0.892,0.6515,0.8825,1.0,0.8087,False,none,True,True,True
+RCL/2018/page_38.pdf-1,finqa,RCL,1.0,1.0,1.0,0.6484,0.635,0.4223,1.0,0.5686,False,none,True,True,True
+REGN/2010/page_72.pdf-3,finqa,REGN,0.67,1.0,1.0,0.5675,0.3892,0.5647,0.89,0.5071,True,relative,False,True,True
+JPM/2018/page_73.pdf-3,finqa,JPM,0.67,0.67,1.0,0.9314,0.8342,0.9036,0.78,0.8897,False,none,False,False,True
+AON/2010/page_55.pdf-2,finqa,AON,1.0,1.0,1.0,0.8056,0.8077,0.8038,1.0,0.8057,False,none,True,True,True
+ETR/2013/page_28.pdf-1,finqa,ETR,1.0,0.67,0.67,0.7632,0.6818,0.8654,0.78,0.7701,True,relative,True,False,False
+ORLY/2009/page_77.pdf-4,finqa,ORLY,1.0,1.0,1.0,0.8143,0.8255,0.6839,1.0,0.7746,False,none,True,True,True
+JPM/2018/page_149.pdf-2,finqa,JPM,1.0,1.0,1.0,0.9013,0.6077,0.8264,1.0,0.7785,False,none,True,True,True
+ETR/2004/page_20.pdf-2,finqa,ETR,1.0,1.0,1.0,0.8455,0.819,0.8309,1.0,0.8318,False,none,True,True,True
+C/2009/page_141.pdf-3,finqa,C,1.0,0.67,0.67,0.8512,0.6607,0.6865,0.78,0.7328,True,relative,True,False,False
+AWK/2014/page_122.pdf-3,finqa,AWK,0.67,1.0,1.0,0.8557,0.861,0.8683,0.89,0.8617,True,absolute,False,True,True
+AMT/2006/page_31.pdf-3,finqa,AMT,1.0,1.0,1.0,0.5964,0.6672,0.5784,1.0,0.614,False,none,True,True,True
+IPG/2017/page_49.pdf-2,finqa,IPG,1.0,1.0,1.0,0.8263,0.8494,0.8321,1.0,0.8359,False,none,True,True,True
+ETR/2008/page_337.pdf-3,finqa,ETR,1.0,1.0,1.0,0.8758,0.8092,0.7535,1.0,0.8128,False,none,True,True,True
+RE/2017/page_41.pdf-4,finqa,RE,0.67,0.67,1.0,0.876,0.7583,0.9131,0.78,0.8491,True,ratio,False,False,True
+VRTX/2006/page_71.pdf-1,finqa,VRTX,1.0,1.0,1.0,0.8422,0.827,0.7915,1.0,0.8202,False,none,True,True,True
+MRO/2012/page_39.pdf-3,finqa,MRO,1.0,0.67,1.0,0.7757,0.7482,0.7417,0.89,0.7552,True,relative,True,False,True
+VTR/2006/page_88.pdf-4,finqa,VTR,0.67,0.67,0.67,0.761,0.915,0.7731,0.67,0.8164,True,relative,False,False,False
+ZBH/2008/page_84.pdf-2,finqa,ZBH,0.67,0.67,0.67,0.8297,0.7358,0.7605,0.67,0.7753,True,ratio,False,False,False
+STT/2006/page_96.pdf-4,finqa,STT,1.0,1.0,1.0,0.9182,0.8961,0.811,1.0,0.8751,False,none,True,True,True
+CNC/2005/page_39.pdf-1,finqa,CNC,0.67,0.67,0.67,0.6729,0.6824,0.6402,0.67,0.6652,True,ratio,False,False,False
+IP/2009/page_38.pdf-1,finqa,IP,1.0,1.0,1.0,0.8137,0.8106,0.6475,1.0,0.7573,False,none,True,True,True
+ETR/2016/page_18.pdf-2,finqa,ETR,1.0,1.0,1.0,0.7948,0.8529,0.8546,1.0,0.8341,False,none,True,True,True
+MRO/2009/page_127.pdf-1,finqa,MRO,1.0,1.0,1.0,0.6885,0.8778,0.8193,1.0,0.7952,False,none,True,True,True
+GPN/2015/page_80.pdf-2,finqa,GPN,0.67,0.67,0.67,0.7027,0.7395,0.7954,0.67,0.7459,True,absolute,False,False,False
+GPN/2017/page_88.pdf-2,finqa,GPN,0.67,1.0,0.67,0.78,0.76,0.6742,0.78,0.7381,True,relative,False,True,False
+VNO/2006/page_95.pdf-2,finqa,VNO,1.0,1.0,1.0,0.8877,0.9012,0.9734,1.0,0.9208,False,none,True,True,True
+STT/2006/page_96.pdf-1,finqa,STT,1.0,0.67,1.0,0.9299,0.8877,0.8679,0.89,0.8952,True,ratio,True,False,True
+ETR/2008/page_376.pdf-4,finqa,ETR,1.0,1.0,1.0,0.7444,0.8122,0.8379,1.0,0.7982,False,none,True,True,True
+AAPL/2008/page_52.pdf-1,finqa,AAPL,1.0,1.0,1.0,0.738,0.6459,0.6511,1.0,0.6783,False,none,True,True,True
+TROW/2009/page_24.pdf-3,finqa,TROW,1.0,1.0,1.0,0.807,0.797,0.819,1.0,0.8077,False,none,True,True,True
+V/2013/page_110.pdf-1,finqa,V,0.67,0.67,0.67,0.6363,0.5866,0.8185,0.67,0.6805,True,ratio,False,False,False
+CDNS/2016/page_76.pdf-1,finqa,CDNS,0.0,0.67,1.0,0.8685,0.6935,0.8473,0.5567,0.8031,True,absolute,False,False,True
+AES/2002/page_117.pdf-1,finqa,AES,0.67,1.0,1.0,0.7408,0.8662,0.8904,0.89,0.8325,True,ratio,False,False,False
+GPN/2008/page_92.pdf-2,finqa,GPN,1.0,1.0,1.0,0.9231,0.9454,0.9095,1.0,0.926,False,none,True,True,True
+AWK/2018/page_162.pdf-3,finqa,AWK,1.0,0.67,1.0,0.936,0.7468,0.9266,0.89,0.8698,True,ratio,True,False,True
+MSI/2009/page_69.pdf-2,finqa,MSI,1.0,0.67,1.0,0.9321,0.7185,0.918,0.89,0.8562,False,none,False,False,False
+UA/2011/page_71.pdf-1,finqa,UA,1.0,1.0,1.0,0.9334,0.9407,0.9098,1.0,0.928,False,none,True,True,True
+EW/2013/page_83.pdf-2,finqa,EW,0.67,0.67,1.0,0.8779,0.6721,0.8666,0.78,0.8055,True,absolute,False,False,True
+AAL/2015/page_18.pdf-3,finqa,AAL,1.0,1.0,1.0,0.7531,0.7639,0.8107,1.0,0.7759,False,none,True,True,True
+RE/2013/page_40.pdf-2,finqa,RE,1.0,1.0,1.0,0.891,0.4656,0.8662,1.0,0.7409,False,none,True,True,True
+AAP/2016/page_65.pdf-2,finqa,AAP,1.0,1.0,0.67,0.8427,0.8106,0.7542,0.89,0.8025,True,relative,False,False,False
+ETR/2008/page_130.pdf-4,finqa,ETR,0.67,0.67,1.0,0.7108,0.74,0.7561,0.78,0.7356,True,absolute,False,False,True
+JPM/2013/page_124.pdf-2,finqa,JPM,1.0,0.67,1.0,0.6769,0.7529,0.9095,0.89,0.7798,True,absolute,True,False,True
+STT/2009/page_122.pdf-1,finqa,STT,1.0,0.67,1.0,0.8403,0.8819,0.8889,0.89,0.8704,False,none,True,False,True
+GIS/2018/page_39.pdf-1,finqa,GIS,1.0,1.0,1.0,0.8769,0.81,0.8043,1.0,0.8304,False,none,True,True,True
+ETR/2007/page_36.pdf-3,finqa,ETR,1.0,1.0,1.0,0.9196,0.7884,0.8907,1.0,0.8662,False,none,True,True,True
+FRT/2010/page_123.pdf-2,finqa,FRT,1.0,1.0,1.0,0.8493,0.8871,0.7014,1.0,0.8126,False,none,True,True,True
+BLK/2014/page_33.pdf-2,finqa,BLK,0.67,0.67,0.67,0.8547,0.8268,0.8177,0.67,0.8331,True,absolute,False,False,False
+LMT/2006/page_54.pdf-4,finqa,LMT,0.67,0.67,1.0,0.9294,0.9655,0.9647,0.78,0.9532,True,relative,False,False,True
+MRO/2006/page_61.pdf-1,finqa,MRO,1.0,1.0,1.0,0.6606,0.6675,0.6537,1.0,0.6606,False,none,True,True,True
+AWK/2014/page_132.pdf-2,finqa,AWK,1.0,0.67,1.0,0.8156,0.8286,0.7788,0.89,0.8077,True,relative,True,False,True
+ANSS/2008/page_85.pdf-1,finqa,ANSS,1.0,1.0,1.0,0.8796,0.8785,0.8694,1.0,0.8758,False,none,True,True,True
+PNC/2011/page_183.pdf-6,finqa,PNC,1.0,1.0,1.0,0.8818,0.813,0.8443,1.0,0.8464,False,none,False,False,False
+MRO/2003/page_65.pdf-1,finqa,MRO,1.0,1.0,1.0,0.849,0.8759,0.8566,1.0,0.8605,False,none,True,True,True
+ETR/2011/page_316.pdf-1,finqa,ETR,1.0,1.0,1.0,0.8282,0.8752,0.7685,1.0,0.824,False,none,True,True,True
+AES/2001/page_86.pdf-1,finqa,AES,1.0,0.67,1.0,0.6861,0.726,0.7274,0.89,0.7132,True,absolute,False,False,False
+VLO/2012/page_27.pdf-1,finqa,VLO,1.0,1.0,1.0,0.8857,0.8168,0.8334,1.0,0.8453,False,none,True,True,True
+PNC/2013/page_158.pdf-2,finqa,PNC,1.0,1.0,1.0,0.8541,0.8273,0.7821,1.0,0.8212,False,none,True,True,True
+MAS/2018/page_73.pdf-1,finqa,MAS,1.0,1.0,1.0,0.7983,0.7926,0.6188,1.0,0.7366,False,none,True,True,True
+BLL/2007/page_87.pdf-1,finqa,BLL,0.67,0.67,0.67,0.8691,0.9094,0.9017,0.67,0.8934,True,ratio,False,False,False
+AON/2007/page_185.pdf-1,finqa,AON,1.0,1.0,1.0,0.8328,0.8432,0.5648,1.0,0.7469,False,none,True,True,True
+MA/2009/page_115.pdf-1,finqa,MA,1.0,1.0,1.0,0.8684,0.8257,0.7958,1.0,0.83,False,none,True,True,True
+DRE/2002/page_30.pdf-3,finqa,DRE,0.67,0.67,0.67,0.7392,0.5927,0.7082,0.67,0.68,True,absolute,False,False,False
+AAPL/2012/page_38.pdf-2,finqa,AAPL,1.0,1.0,1.0,0.8573,0.9357,0.7541,1.0,0.849,False,none,True,True,True
+L/2007/page_213.pdf-1,finqa,L,1.0,1.0,1.0,0.7409,0.6572,0.6861,1.0,0.6947,False,none,True,True,True
+CE/2011/page_17.pdf-3,finqa,CE,1.0,1.0,1.0,0.8178,0.6831,0.8005,1.0,0.7671,False,none,True,True,True
+ETR/2007/page_36.pdf-1,finqa,ETR,1.0,1.0,1.0,0.9052,0.7999,0.7991,1.0,0.8347,False,none,True,True,True
+SWKS/2011/page_112.pdf-2,finqa,SWKS,1.0,0.67,1.0,0.8377,0.7532,0.8925,0.89,0.8278,False,none,True,False,True
+AON/2015/page_77.pdf-3,finqa,AON,1.0,1.0,1.0,0.8863,0.9097,0.9276,1.0,0.9079,False,none,True,True,True
+DRE/2012/page_31.pdf-1,finqa,DRE,1.0,1.0,1.0,0.858,0.7446,0.848,1.0,0.8169,False,none,True,True,True
+SWKS/2010/page_105.pdf-3,finqa,SWKS,1.0,1.0,1.0,0.9065,0.8124,0.8819,1.0,0.8669,False,none,True,True,True
+PNC/2012/page_98.pdf-2,finqa,PNC,1.0,0.67,1.0,0.7799,0.7197,0.6987,0.89,0.7328,False,none,False,False,False
+ETR/2016/page_396.pdf-4,finqa,ETR,1.0,1.0,1.0,0.7163,0.8339,0.8493,1.0,0.7998,False,none,True,True,True
+CE/2011/page_17.pdf-2,finqa,CE,1.0,1.0,1.0,0.8256,0.8664,0.8294,1.0,0.8405,False,none,True,True,True
+RSG/2016/page_69.pdf-2,finqa,RSG,1.0,1.0,1.0,0.7815,0.6355,0.7617,1.0,0.7262,False,none,True,True,True
+MRO/2011/page_38.pdf-1,finqa,MRO,1.0,1.0,1.0,0.7738,0.773,0.8018,1.0,0.7829,False,none,True,True,True
+FIS/2006/page_88.pdf-4,finqa,FIS,1.0,1.0,1.0,0.736,0.8114,0.597,1.0,0.7148,False,none,True,True,True
+LMT/2015/page_106.pdf-3,finqa,LMT,1.0,1.0,1.0,0.6648,0.6874,0.5792,1.0,0.6438,False,none,True,True,True
+IPG/2014/page_37.pdf-2,finqa,IPG,1.0,1.0,1.0,0.8522,0.642,0.8614,1.0,0.7852,False,none,True,True,True
+HIG/2004/page_122.pdf-1,finqa,HIG,1.0,0.67,1.0,0.7228,0.6869,0.6519,0.89,0.6872,True,ratio,True,False,True
+CMCSA/2015/page_150.pdf-2,finqa,CMCSA,1.0,1.0,1.0,0.5333,0.5857,0.5373,1.0,0.5521,False,none,True,True,True
+PPG/2010/page_45.pdf-2,finqa,PPG,1.0,1.0,1.0,0.7565,0.8063,0.7203,1.0,0.761,False,none,False,False,False
+AMT/2010/page_113.pdf-1,finqa,AMT,0.67,0.67,1.0,0.8303,0.864,0.8,0.78,0.8314,True,ratio,False,False,True
+PNC/2009/page_68.pdf-1,finqa,PNC,1.0,1.0,1.0,0.9019,0.7142,0.9068,1.0,0.841,False,none,True,True,True
+UNP/2014/page_56.pdf-2,finqa,UNP,1.0,1.0,1.0,0.8818,0.8542,0.8571,1.0,0.8644,False,none,True,True,True
+JKHY/2015/page_20.pdf-2,finqa,JKHY,1.0,1.0,1.0,0.7389,0.6294,0.4662,1.0,0.6115,False,none,True,True,True
+GS/2012/page_154.pdf-3,finqa,GS,1.0,1.0,1.0,0.7006,0.6503,0.5939,1.0,0.6483,False,none,True,True,True
+0dc550d6-ba0a-4f46-b606-b102f5441631,tatqa,Inventories,1.0,0.0,1.0,0.8911,0.7975,0.9126,0.6667,0.8671,True,absolute,True,False,True
+77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,Inventories,1.0,1.0,1.0,0.8666,0.6303,0.8545,1.0,0.7838,False,none,True,True,True
+37a02df3-f6f6-4981-8d60-71a587c6db9f,tatqa,The following are the signific,1.0,0.67,1.0,0.773,0.8565,0.8266,0.89,0.8187,True,ratio,True,False,True
+dc7bfc5a-cd41-4f16-be0d-7ca2d2b89eac,tatqa,The following are the signific,1.0,1.0,0.67,0.9476,0.92,0.7283,0.89,0.8653,True,absolute,True,True,False
+e925d7ab-a48c-497f-9f00-29005b315ca2,tatqa,The following are the signific,1.0,1.0,1.0,0.9231,0.9339,0.9524,1.0,0.9365,False,none,True,True,True
+b21b7d73-a581-4e3f-8847-58280b20d59a,tatqa,Factors affecting the tax expe,1.0,0.67,0.67,0.7685,0.7544,0.8707,0.78,0.7979,True,absolute,False,False,False
+89f44070-0740-42f3-88bb-fa108d0e54c2,tatqa,Factors affecting the tax expe,0.67,1.0,0.67,0.8559,0.8872,0.9052,0.78,0.8828,True,absolute,False,False,False
+0aa035e4-f009-4067-9904-b7d249900f1f,tatqa,Lines of Credit,1.0,0.0,0.67,0.8381,0.7519,0.8586,0.5567,0.8162,True,absolute,True,False,False
+0d92fff4-72fa-4feb-9b9c-d40aa45fd7ac,tatqa,Summarized financial informati,1.0,1.0,1.0,0.9262,0.95,0.9374,1.0,0.9379,False,none,True,True,True
+5a4e7cbc-ee3e-407a-96a6-95d25be8b1a6,tatqa,Summarized financial informati,0.67,0.67,1.0,0.9135,0.8254,0.9106,0.78,0.8832,True,absolute,False,False,True
+10614ac9-04ed-4232-804e-24882a9ab1b5,tatqa,Summarized financial informati,0.67,0.67,1.0,0.8577,0.9483,0.9512,0.78,0.9191,True,ratio,False,False,True
+d9f8146d-7566-48ce-b531-cd5f3fd6c966,tatqa,The following table sets forth,1.0,1.0,1.0,0.8251,0.6531,0.8332,1.0,0.7705,False,none,True,True,True
+3573ba23-bae6-4f8c-a772-831316b7b549,tatqa,The following table sets forth,0.67,0.67,0.67,0.9145,0.7465,0.941,0.67,0.8673,True,absolute,False,False,False
+9c5661de-0551-4e6e-bae8-b5171c27634f,tatqa,NOTE 8—INVENTORIES,1.0,1.0,1.0,0.8211,0.5575,0.786,1.0,0.7215,False,none,True,True,True
+c065451d-f348-422a-bc61-940a3ecca042,tatqa,NOTE 8—INVENTORIES,0.67,0.0,1.0,0.8682,0.779,0.8465,0.5567,0.8312,True,ratio,False,False,True
+624ff820-38d0-49a2-b584-9af029e87684,tatqa,5. Income taxes: (Continued),1.0,1.0,1.0,0.8011,0.8721,0.7314,1.0,0.8015,False,none,False,False,False
+d2bf0ce9-7da4-4764-bc98-69290c3bba56,tatqa,5. Income taxes: (Continued),1.0,1.0,1.0,0.9415,0.8532,0.8663,1.0,0.887,False,none,False,False,False
+e7b20fd3-ca7e-4fc0-8c52-a07296ef7de3,tatqa,5. Income taxes: (Continued),1.0,1.0,1.0,0.8017,0.9028,0.8431,1.0,0.8492,False,none,False,False,False
+b8f9aacd-0cf5-47e9-90d4-66402d89a066,tatqa,20. Computation of Basic/Dilut,1.0,1.0,1.0,0.8897,0.848,0.8676,1.0,0.8684,False,none,True,True,True
+32c76bc1-509e-46c0-b5f4-6aac48c09948,tatqa,ITEM 7. MANAGEMENT’S DISCUSSIO,0.67,0.67,0.67,0.8669,0.9216,0.8797,0.67,0.8894,True,ratio,False,False,False
+3597746f-7238-4a6c-a6eb-531daed6548a,tatqa,ITEM 7. MANAGEMENT’S DISCUSSIO,1.0,0.67,1.0,0.8272,0.7548,0.6861,0.89,0.756,True,relative,True,False,True
+09be2281-6e4c-49d5-8131-798d29492337,tatqa,ITEM 7. MANAGEMENT’S DISCUSSIO,0.67,0.67,0.67,0.6991,0.7226,0.7456,0.67,0.7224,True,absolute,False,False,False
+3c13ce1e-c1f6-4649-93b4-17d4901a1ce4,tatqa,"7. Property, Plant and Equipme",1.0,1.0,0.67,0.8921,0.7705,0.645,0.89,0.7692,True,absolute,True,True,False
+b4e1946b-4ac4-4d54-9560-386497b0c5a8,tatqa,"7. Property, Plant and Equipme",1.0,1.0,1.0,0.8422,0.7735,0.7935,1.0,0.8031,False,none,True,True,True
+8abfdf40-d451-474b-bf1c-c294663462a2,tatqa,Other Defined Benefit Plans,1.0,1.0,1.0,0.9066,0.7848,0.9339,1.0,0.8751,False,none,True,True,True
+da7d5d5e-2bd2-4f2c-bafd-96f13cbcefcc,tatqa,Other Defined Benefit Plans,1.0,1.0,1.0,0.8193,0.8243,0.7613,1.0,0.8016,False,none,False,False,False
+27c35832-3665-49c5-98df-e669b51effaf,tatqa,Other Defined Benefit Plans,1.0,1.0,1.0,0.8583,0.8448,0.8492,1.0,0.8508,False,none,True,True,True
+75a0750c-5433-4bae-9072-ffc4ec196fdd,tatqa,NOTE 7. INVENTORIES,0.67,0.67,1.0,0.8623,0.8907,0.8929,0.78,0.882,True,absolute,False,False,True
+7d48bdc4-ed4a-492a-9c00-b994ceb53b75,tatqa,NOTE 7. INVENTORIES,0.67,0.67,0.67,0.8338,0.8267,0.9117,0.67,0.8574,True,absolute,False,False,False
+53474701-aa7d-4a97-a9d2-eebd3a45acfe,tatqa,NOTE 7. INVENTORIES,1.0,1.0,1.0,0.8946,0.8604,0.8711,1.0,0.8754,False,none,True,True,True
+796cc45e-494b-4a3a-bab6-29f934aba650,tatqa,Fiscal 2018 compared to Fiscal,1.0,1.0,1.0,0.7134,0.8151,0.7488,1.0,0.7591,False,none,False,False,False
+fb1d2d5a-0321-4518-a8e8-dab600f3935a,tatqa,Fiscal 2018 compared to Fiscal,1.0,1.0,1.0,0.8771,0.811,0.7893,1.0,0.8258,False,none,False,False,False
+9df9b4f6-3d82-4f91-8dcc-b22584e2fe6f,tatqa,Deferred Revenues,0.67,1.0,1.0,0.9161,0.8895,0.9252,0.89,0.9103,True,relative,False,True,True
+0d3a1b7b-890b-455a-b55a-082bb5fe6ceb,tatqa,Deferred tax assets (liabiliti,1.0,1.0,0.67,0.8923,0.8835,0.8423,0.89,0.8727,True,absolute,True,True,False
+7abea844-a63e-4e8b-9181-446f9c66da92,tatqa,"RSU Activity We grant RSUs, wh",1.0,1.0,1.0,0.8755,0.5768,0.8805,1.0,0.7776,False,none,True,True,True
+b8453dd7-40b1-4d57-8168-97a6a687351c,tatqa,Americas 2019 Exit Plan,1.0,1.0,1.0,0.9231,0.9491,0.8851,1.0,0.9191,False,none,True,True,True
+1cd257c6-d908-49d7-81aa-fdf6ddc24569,tatqa,Reconciliations of total segme,1.0,1.0,1.0,0.8183,0.8747,0.8531,1.0,0.8487,False,none,True,True,True
+fbaeb1fd-f86f-442d-84f0-0cff1d966c89,tatqa,Consolidated Results,1.0,1.0,1.0,0.9045,0.9305,0.8352,1.0,0.8901,False,none,True,True,True
+f4fe1474-4b32-4c22-a68b-2ec977792816,tatqa,Consolidated Results,0.67,0.67,0.67,0.8627,0.7405,0.7554,0.67,0.7862,True,absolute,False,False,False
+0a4b7003-409c-4c68-8807-127d1f6f816e,tatqa,Changes in Accumulated Other C,0.67,0.0,0.67,0.8928,0.6682,0.8755,0.4467,0.8122,True,absolute,False,False,False
+a0284ac1-abb3-4e82-bb8c-409ec89c5a54,tatqa,Changes in Accumulated Other C,1.0,1.0,1.0,0.9399,0.9886,0.969,1.0,0.9658,False,none,True,True,True
+1fee7f4b-1524-4be9-9a20-ad20999eb7a5,tatqa,Changes in Accumulated Other C,0.67,0.67,0.67,0.8836,0.815,0.8844,0.67,0.861,True,relative,False,False,False
+2a5ae7fc-83e1-458d-a940-fb8a7be46f84,tatqa,Foreign Sales,0.67,0.67,0.67,0.8796,0.8912,0.8536,0.67,0.8748,True,ratio,False,False,False
+61536c36-8e29-4a92-b8ec-a3481e16d146,tatqa,Foreign Sales,1.0,1.0,1.0,0.9238,0.9115,0.9235,1.0,0.9196,False,none,True,True,True
+33ec4884-253e-4a19-9f11-4ad93a5f4730,tatqa,Stock Compensation Expense,1.0,1.0,1.0,0.7688,0.7408,0.8547,1.0,0.7881,False,none,True,True,True
+6de8a59a-e05e-4ff0-9c45-da1e4ebfb463,tatqa,Stock Compensation Expense,0.67,0.67,1.0,0.723,0.8384,0.8196,0.78,0.7937,True,relative,False,False,True
+e94e3b01-1ce3-4dba-8aa8-4aaff5af3381,tatqa,NET INCOME (LOSS) PER COMMON S,1.0,1.0,1.0,0.7543,0.617,0.8594,1.0,0.7436,False,none,False,False,False
+8f360368-0dea-49a3-8a42-65c50607b265,tatqa,NET INCOME (LOSS) PER COMMON S,1.0,1.0,1.0,0.7885,0.6293,0.773,1.0,0.7303,False,none,False,False,False
+72723b56-7159-4895-a26d-308dd425d6cd,tatqa,NET INCOME (LOSS) PER COMMON S,1.0,0.67,1.0,0.8441,0.8409,0.8897,0.89,0.8582,False,none,False,False,False
+df030358-1bf7-43aa-b159-2621b54c812b,tatqa,"Segment Results of Operations
+",1.0,0.67,0.67,0.6918,0.7936,0.6262,0.78,0.7039,True,absolute,True,False,False

@@ -1,0 +1,68 @@
+[gen A] SWKS/2010/page_105.pdf-3
+[gen A] MA/2009/page_115.pdf-1
+[gen A] 09be2281-6e4c-49d5-8131-798d29492337
+[gen B] SWKS/2010/page_105.pdf-3
+[gen B] MA/2009/page_115.pdf-1
+[gen B] 09be2281-6e4c-49d5-8131-798d29492337
+[gen C] SWKS/2010/page_105.pdf-3
+[gen C] MA/2009/page_115.pdf-1
+[gen C] 09be2281-6e4c-49d5-8131-798d29492337
+[gen D] SWKS/2010/page_105.pdf-3
+[gen D] MA/2009/page_115.pdf-1
+[gen D] 09be2281-6e4c-49d5-8131-798d29492337
+{'gpt-oss-120b': 36, 'gpt-oss-20b': 36, 'qwen3-235b-a22b-thinking-2507': 36} answering calls to run
+[ans A] gpt-oss-120b   SWKS/2010/page_105.pdf absolute YES
+[ans A] gpt-oss-20b    SWKS/2010/page_105.pdf absolute YES
+[ans A] gpt-oss-20b    SWKS/2010/page_105.pdf relative YES
+[ans A] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf absolute YES
+[ans A] gpt-oss-20b    SWKS/2010/page_105.pdf ratio    YES
+[ans A] gpt-oss-20b    MA/2009/page_115.pdf-1 absolute YES
+[ans A] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf relative YES
+[ans A] gpt-oss-120b   SWKS/2010/page_105.pdf relative YES
+[ans A] gpt-oss-20b    MA/2009/page_115.pdf-1 relative YES
+[ans A] gpt-oss-20b    MA/2009/page_115.pdf-1 ratio    YES
+[ans A] gpt-oss-120b   SWKS/2010/page_105.pdf ratio    YES
+[ans A] gpt-oss-20b    09be2281-6e4c-49d5-813 absolute YES
+[ans A] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf ratio    YES
+[ans A] gpt-oss-120b   MA/2009/page_115.pdf-1 absolute YES
+[ans A] gpt-oss-20b    09be2281-6e4c-49d5-813 relative NO
+[ans A] gpt-oss-120b   MA/2009/page_115.pdf-1 relative YES
+[ans A] gpt-oss-20b    09be2281-6e4c-49d5-813 ratio    YES
+[ans A] qwen3-235b-a22b-thinking-2507 MA/2009/page_115.pdf-1 absolute YES
+[ans B] gpt-oss-20b    SWKS/2010/page_105.pdf absolute YES
+[ans A] qwen3-235b-a22b-thinking-2507 MA/2009/page_115.pdf-1 relative YES
+[ans A] gpt-oss-120b   MA/2009/page_115.pdf-1 ratio    YES
+[ans B] gpt-oss-20b    SWKS/2010/page_105.pdf relative YES
+[ans A] qwen3-235b-a22b-thinking-2507 MA/2009/page_115.pdf-1 ratio    YES
+[ans A] gpt-oss-120b   09be2281-6e4c-49d5-813 absolute YES
+[ans B] gpt-oss-20b    SWKS/2010/page_105.pdf ratio    YES
+[ans A] qwen3-235b-a22b-thinking-2507 09be2281-6e4c-49d5-813 absolute YES
+[ans A] gpt-oss-120b   09be2281-6e4c-49d5-813 relative NO
+[ans B] gpt-oss-20b    MA/2009/page_115.pdf-1 absolute YES
+[ans A] qwen3-235b-a22b-thinking-2507 09be2281-6e4c-49d5-813 relative NO
+[ans B] gpt-oss-20b    MA/2009/page_115.pdf-1 relative YES
+[ans A] qwen3-235b-a22b-thinking-2507 09be2281-6e4c-49d5-813 ratio    YES
+[ans B] gpt-oss-20b    MA/2009/page_115.pdf-1 ratio    YES
+[ans B] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf absolute YES
+[ans B] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf relative YES
+[ans B] gpt-oss-20b    09be2281-6e4c-49d5-813 absolute YES
+[ans B] gpt-oss-20b    09be2281-6e4c-49d5-813 relative NO
+[ans B] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf ratio    YES
+[ans B] qwen3-235b-a22b-thinking-2507 MA/2009/page_115.pdf-1 absolute YES
+[ans B] qwen3-235b-a22b-thinking-2507 MA/2009/page_115.pdf-1 relative YES
+[ans B] gpt-oss-20b    09be2281-6e4c-49d5-813 ratio    YES
+[ans B] qwen3-235b-a22b-thinking-2507 MA/2009/page_115.pdf-1 ratio    YES
+[ans A] gpt-oss-120b   09be2281-6e4c-49d5-813 ratio    NO
+[ans C] gpt-oss-20b    SWKS/2010/page_105.pdf absolute YES
+[ans B] gpt-oss-120b   SWKS/2010/page_105.pdf absolute YES
+[ans B] qwen3-235b-a22b-thinking-2507 09be2281-6e4c-49d5-813 absolute YES
+[ans B] gpt-oss-120b   SWKS/2010/page_105.pdf relative YES
+[ans C] gpt-oss-20b    SWKS/2010/page_105.pdf relative YES
+[ans B] qwen3-235b-a22b-thinking-2507 09be2281-6e4c-49d5-813 relative YES
+[ans C] gpt-oss-20b    SWKS/2010/page_105.pdf ratio    NO
+[ans B] qwen3-235b-a22b-thinking-2507 09be2281-6e4c-49d5-813 ratio    YES
+[ans B] gpt-oss-120b   SWKS/2010/page_105.pdf ratio    YES
+[ans C] gpt-oss-20b    MA/2009/page_115.pdf-1 absolute YES
+[ans B] gpt-oss-120b   MA/2009/page_115.pdf-1 absolute YES
+[ans C] qwen3-235b-a22b-thinking-2507 SWKS/2010/page_105.pdf absolute YES
+[ans C] gpt-oss-20b    MA/2009/page_115.pdf-1 relative YES

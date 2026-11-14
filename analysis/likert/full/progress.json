@@ -1,0 +1,15 @@
+{
+ "stage": "full",
+ "finished": 1296,
+ "planned": 1296,
+ "percent": 100.0,
+ "per_model": {
+  "gpt-oss-120b": "432/432",
+  "gpt-oss-20b": "432/432",
+  "Qwen3-235B-thinking-2507": "432/432"
+ },
+ "elapsed": "2h45m",
+ "eta": "0m00s",
+ "cost_usd": 2.6272,
+ "updated": "2026-10-27T01:18:02"
+}

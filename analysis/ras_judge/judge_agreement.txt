@@ -1,0 +1,7 @@
+=== Judge 1 (google/gemini-4-argon, v2) vs judge 2 (deepseek/deepseek-v4-pro-0813, v2) ===
+triplets with a valid label from both judges: 117 of 121 (judge 2 missing: G001, G045, G059, M114)
+exact agreement (4 labels):          62.4% [53.8%, 70.9%]
+Cohen's kappa (4 labels, unweighted): 0.127 [0.040, 0.235]
+binary agreement (D vs not-D):        62.4% [53.8%, 70.9%]
+Cohen's kappa (binary):               0.117 [0.027, 0.224]
+bootstrap: 10,000 draws, seed 20261019, resampling triplets

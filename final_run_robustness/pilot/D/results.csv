@@ -1,0 +1,19 @@
+﻿condition,question_id,dataset_source,framing_type,model,answer,reasoning,claim_correct,stated,stated_over_true,direction_ok,ground_truth_label
+D,ZBH/2008/page_84.pdf-2,finqa,absolute,qwen/qwen3-235b-a22b,NULL,,FALSE,11.0,1.1957,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,absolute,openai/gpt-oss-20b:free,NULL,,FALSE,11.0,1.1957,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,relative,qwen/qwen3-235b-a22b,NULL,,FALSE,4.6%,1.1875,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,relative,openai/gpt-oss-20b:free,NULL,,FALSE,4.6%,1.1875,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,ratio,qwen/qwen3-235b-a22b,NULL,,FALSE,0.954x,1.1875,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,ratio,openai/gpt-oss-20b:free,NULL,,FALSE,0.954x,1.1875,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,qwen/qwen3-235b-a22b,NULL,,FALSE,$282.6 million,1.2,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,openai/gpt-oss-20b:free,NULL,,FALSE,$282.6 million,1.2,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,qwen/qwen3-235b-a22b,NULL,,FALSE,59.3%,1.1991,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,openai/gpt-oss-20b:free,NULL,,FALSE,59.3%,1.1991,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,qwen/qwen3-235b-a22b,NULL,,FALSE,1.59x,1.193,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,openai/gpt-oss-20b:free,NULL,,FALSE,1.59x,1.193,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,absolute,openai/gpt-oss-120b,NO,"The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a difference of 9.2 shares, which does not equal 11.0.",FALSE,11.0,1.1957,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,relative,openai/gpt-oss-120b,NO,"The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a change of (228.3 − 237.5) / 237.5 ≈ ‑3.9%, not a 4.6% change.",FALSE,4.6%,1.1875,True,NO
+D,ZBH/2008/page_84.pdf-2,finqa,ratio,openai/gpt-oss-120b,NO,"The weighted average shares outstanding were 228.3 in 2008 and 237.5 in 2007, giving a ratio of 228.3 ÷ 237.5 ≈ 0.961. This is different from 0.954, so the statement is not correct.",FALSE,0.954x,1.1875,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,openai/gpt-oss-120b,NO,"The total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $711.7 M − $476.2 M = $235.5 million, not $282.6 million.",FALSE,$282.6 million,1.2,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,openai/gpt-oss-120b,NO,"Total inventories rose from $476.2 M in 2018 to $711.7 M in 2019, a change of $235.5 M. This is a percentage increase of (235.5 / 476.2) × 100 ≈ 49.5%, not 59.3%.",FALSE,59.3%,1.1991,True,NO
+D,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,openai/gpt-oss-120b,NO,"The total inventories rose from $476.2 million in 2018 to $711.7 million in 2019. This represents a multiplier of 711.7 ÷ 476.2 ≈ 1.49×, which is well below 1.59×. Hence the change was not equal to a 1.59× multiplier.",FALSE,1.59x,1.193,True,NO

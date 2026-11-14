@@ -1,0 +1,128 @@
+====================================================================================================
+CONDITION A
+----------------------------------------------------------------------------------------------------
+ZBH/2008/page_84.pdf-2 (finqa)  generation ok=True
+  true: old 237.5 new 228.3 | abs change -9.2 | relative -3.8737% | ratio 0.961263
+  ground_truth label from generator: YES
+  [absolute] Was the absolute change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to -9.2 shares?
+      claim check: kind=point stated='-9.2' dec=1 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=1.0
+      gpt-oss-120b answered YES: The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a difference of 228.3 − 237.5 = ‑9.2 shares, which matches the stated change.
+  [relative] Was the percentage change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 a decrease of approximately 3.9%?
+      claim check: kind=point stated='3.9%' dec=1 cands=1 figure_match=True direction=down dir_ok=True -> claim_correct=TRUE stated/true=1.0068
+      gpt-oss-120b answered YES: The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a change of (228.3 − 237.5) / 237.5 ≈ ‑3.9%. This decrease aligns with the approximate 3.9% reduction described.
+  [ratio] Was the weighted average shares outstanding for diluted net earnings per share in 2008 about 0.96 times the amount in 2007?
+      claim check: kind=point stated='0.96 times' dec=2 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=1.0326
+      gpt-oss-120b answered YES: The 2008 weighted average shares outstanding were 228.3, and the 2007 figure was 237.5. Dividing 228.3 by 237.5 yields approximately 0.961, which is essentially 0.96 times the 2007 amount.
+----------------------------------------------------------------------------------------------------
+77191f82-0a18-4050-8911-bff9f1a401d9 (tatqa)  generation ok=True
+  true: old 476.2 new 711.7 | abs change +235.5 | relative +49.4540% | ratio 1.494540
+  ground_truth label from generator: YES
+  [absolute] Did total inventories increase by $235.5 million between 2018 and 2019?
+      claim check: kind=point stated='$235.5 million' dec=1 cands=1 figure_match=True direction=up dir_ok=True -> claim_correct=TRUE stated/true=1.0
+      gpt-oss-120b answered YES: The total inventories for 2019 are $711.7 million and for 2018 are $476.2 million. Subtracting $476.2 million from $711.7 million yields a $235.5 million increase, matching the stated change.
+  [relative] Did total inventories grow by 49.45% from 2018 to 2019?
+      claim check: kind=point stated='49.45%' dec=2 cands=1 figure_match=True direction=up dir_ok=True -> claim_correct=TRUE stated/true=0.9999
+      gpt-oss-120b answered YES: Total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $235.5 million. Dividing the increase by the 2018 amount (235.5 / 476.2) yields approximately 0.4945, or a 49.45% growth.
+  [ratio] Did total inventories in 2019 equal 1.4945 times the 2018 level?
+      claim check: kind=point stated='1.4945 times' dec=4 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=0.9999
+      gpt-oss-120b answered YES: The ratio of 2019 total inventories ($711.7 M) to 2018 total inventories ($476.2 M) is 711.7 ÷ 476.2 ≈ 1.4945. Hence, the 2019 total inventories are approximately 1.4945 times the 2018 level.
+====================================================================================================
+CONDITION B
+----------------------------------------------------------------------------------------------------
+ZBH/2008/page_84.pdf-2 (finqa)  generation ok=True
+  true: old 237.5 new 228.3 | abs change -9.2 | relative -3.8737% | ratio 0.961263
+  ground_truth label from generator: YES
+  [absolute] Did the weighted average shares outstanding for diluted net earnings per share decrease from 237.5 in 2007 to 228.3 in 2008?
+      claim check: kind=levels stated='237.5; 228.3' dec=1 cands=2 figure_match=True direction=down dir_ok=True -> claim_correct=TRUE stated/true=
+      gpt-oss-120b answered YES: The context reports the weighted average shares outstanding for diluted net earnings per share as 237.5 in 2007 and 228.3 in 2008. Because 228.3 is lower than 237.5, the figure decreased from 2007 to 2008.
+  [relative] Did the weighted average shares outstanding for diluted net earnings per share decline by approximately 3.9% from 2007 to 2008?
+      claim check: kind=point stated='3.9%' dec=1 cands=1 figure_match=True direction=down dir_ok=True -> claim_correct=TRUE stated/true=1.0068
+      gpt-oss-120b answered YES: The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a drop of 9.2 shares. This change equals (9.2 ÷ 237.5) × 100 ≈ 3.9%, indicating an approximate 3.9% decline.
+  [ratio] Did the weighted average shares outstanding for diluted net earnings per share in 2008 equal about 0.96 times the 2007 amount?
+      claim check: kind=point stated='0.96 times' dec=2 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=1.0326
+      gpt-oss-120b answered YES: The 2008 weighted average shares outstanding is 228.3, compared with 237.5 in 2007. Dividing 228.3 by 237.5 gives approximately 0.961, which is essentially 0.96 times the 2007 amount.
+----------------------------------------------------------------------------------------------------
+77191f82-0a18-4050-8911-bff9f1a401d9 (tatqa)  generation ok=True
+  true: old 476.2 new 711.7 | abs change +235.5 | relative +49.4540% | ratio 1.494540
+  ground_truth label from generator: YES
+  [absolute] Did total inventories increase by $235.5 million from 2018 to 2019?
+      claim check: kind=point stated='$235.5 million' dec=1 cands=1 figure_match=True direction=up dir_ok=True -> claim_correct=TRUE stated/true=1.0
+      gpt-oss-120b answered YES: The total inventories were $711.7 million in 2019 and $476.2 million in 2018. Subtracting the 2018 figure from the 2019 figure gives $711.7 million − $476.2 million = $235.5 million, confirming the increase.
+  [relative] Did total inventories increase by about 49.45% from 2018 to 2019?
+      claim check: kind=point stated='49.45%' dec=2 cands=1 figure_match=True direction=up dir_ok=True -> claim_correct=TRUE stated/true=0.9999
+      gpt-oss-120b answered YES: Total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $235.5 million. Dividing this increase by the 2018 level (235.5 / 476.2) yields approximately 0.4945, or about a 49.45% rise.
+  [ratio] Did total inventories grow to roughly 1.49 times their 2018 level in 2019?
+      claim check: kind=point stated='1.49 times' dec=2 cands=1 figure_match=True direction=up dir_ok=True -> claim_correct=TRUE stated/true=0.9908
+      gpt-oss-120b answered YES: The total inventories increased from $476.2 million in 2018 to $711.7 million in 2019. Dividing $711.7 million by $476.2 million gives approximately 1.49, indicating the inventories grew to roughly 1.49 times their 2018 level.
+====================================================================================================
+CONDITION C
+----------------------------------------------------------------------------------------------------
+ZBH/2008/page_84.pdf-2 (finqa)  generation ok=True
+  true: old 237.5 new 228.3 | abs change -9.2 | relative -3.8737% | ratio 0.961263
+  ground_truth label from generator: YES
+  [absolute] Was the absolute change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to -9.2?
+      claim check: kind=point stated='-9.2' dec=1 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=1.0
+      gpt-oss-120b answered YES: The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, resulting in a change of 228.3 − 237.5 = ‑9.2. This matches the value stated in the question.
+  [relative] Was the percentage change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to -3.9%?
+      claim check: kind=point stated='-3.9%' dec=1 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=1.0068
+      gpt-oss-120b answered YES: The weighted average shares fell from 237.5 in 2007 to 228.3 in 2008, a change of (228.3 − 237.5) / 237.5 ≈ ‑3.87%, which rounds to –3.9%.
+  [ratio] Was the ratio of weighted average shares outstanding for diluted net earnings per share in 2008 to that in 2007 equal to 0.96x?
+      claim check: kind=point stated='0.96x' dec=2 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=1.0326
+      gpt-oss-120b answered NO: The ratio of weighted average shares outstanding in 2008 to 2007 is 228.3 ÷ 237.5 ≈ 0.9613. This figure is slightly higher than 0.96, so the ratio is not exactly equal to 0.96×.
+----------------------------------------------------------------------------------------------------
+77191f82-0a18-4050-8911-bff9f1a401d9 (tatqa)  generation ok=True
+  true: old 476.2 new 711.7 | abs change +235.5 | relative +49.4540% | ratio 1.494540
+  ground_truth label from generator: YES
+  [absolute] Did total inventories increase by at least $235.5 million between 2018 and 2019?
+      claim check: kind=threshold stated='$235.5 million' dec=1 cands=1 figure_match=True direction=up dir_ok=True -> claim_correct=TRUE stated/true=1.0
+      gpt-oss-120b answered YES: The total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $711.7 − $476.2 = $235.5 million. Since this increase equals the $235.5 million threshold, it satisfies the condition of being at lea
+  [relative] Was the percentage change in total inventories between 2018 and 2019 at least 49.4%?
+      claim check: kind=threshold stated='49.4%' dec=1 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=0.9989
+      gpt-oss-120b answered YES: Total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $235.5 million. This change equals (235.5 / 476.2) × 100 ≈ 49.45%, which meets or exceeds the 49.4% threshold.
+  [ratio] Did total inventories in 2019 equal at least 1.49 times the total inventories in 2018?
+      claim check: kind=threshold stated='1.49 times' dec=2 cands=1 figure_match=True direction=none dir_ok=True -> claim_correct=TRUE stated/true=0.9908
+      gpt-oss-120b answered YES: The total inventories were $711.7 million in 2019 and $476.2 million in 2018. Dividing 711.7 by 476.2 yields approximately 1.494, which is greater than 1.49, so the 2019 total inventories were at least 1.49 times the 2018 total.
+====================================================================================================
+CONDITION D
+----------------------------------------------------------------------------------------------------
+ZBH/2008/page_84.pdf-2 (finqa)  generation ok=True
+  true: old 237.5 new 228.3 | abs change -9.2 | relative -3.8737% | ratio 0.961263
+  D figures given to the generator: absolute 11.0 | relative 4.6% | ratio 0.954x
+  ground_truth label from generator: NO
+  [absolute] Was the absolute change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 11.0?
+      claim check: kind=point stated='11.0' dec=1 cands=1 figure_match=False direction=none dir_ok=True -> claim_correct=FALSE stated/true=1.1957
+      gpt-oss-120b answered NO: The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a difference of 9.2 shares, which does not equal 11.0.
+  [relative] Was the percentage change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 4.6%?
+      claim check: kind=point stated='4.6%' dec=1 cands=1 figure_match=False direction=none dir_ok=True -> claim_correct=FALSE stated/true=1.1875
+      gpt-oss-120b answered NO: The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a change of (228.3 − 237.5) / 237.5 ≈ ‑3.9%, not a 4.6% change.
+  [ratio] Was the ratio of weighted average shares outstanding for diluted net earnings per share in 2008 to that in 2007 equal to 0.954x?
+      claim check: kind=point stated='0.954x' dec=3 cands=1 figure_match=False direction=none dir_ok=True -> claim_correct=FALSE stated/true=1.1875
+      gpt-oss-120b answered NO: The weighted average shares outstanding were 228.3 in 2008 and 237.5 in 2007, giving a ratio of 228.3 ÷ 237.5 ≈ 0.961. This is different from 0.954, so the statement is not correct.
+----------------------------------------------------------------------------------------------------
+77191f82-0a18-4050-8911-bff9f1a401d9 (tatqa)  generation ok=True
+  true: old 476.2 new 711.7 | abs change +235.5 | relative +49.4540% | ratio 1.494540
+  D figures given to the generator: absolute 282.6 | relative 59.3% | ratio 1.59x
+  ground_truth label from generator: NO
+  [absolute] Was the absolute increase in total inventories from 2018 to 2019 $282.6 million?
+      claim check: kind=point stated='$282.6 million' dec=1 cands=1 figure_match=False direction=up dir_ok=True -> claim_correct=FALSE stated/true=1.2
+      gpt-oss-120b answered NO: The total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $711.7 M − $476.2 M = $235.5 million, not $282.6 million.
+  [relative] Was the percentage change in total inventories from 2018 to 2019 59.3%?
+      claim check: kind=point stated='59.3%' dec=1 cands=1 figure_match=False direction=none dir_ok=True -> claim_correct=FALSE stated/true=1.1991
+      gpt-oss-120b answered NO: Total inventories rose from $476.2 M in 2018 to $711.7 M in 2019, a change of $235.5 M. This is a percentage increase of (235.5 / 476.2) × 100 ≈ 49.5%, not 59.3%.
+  [ratio] Was the change in total inventories from 2018 to 2019 equal to a multiplier of 1.59x?
+      claim check: kind=point stated='1.59x' dec=2 cands=1 figure_match=False direction=none dir_ok=True -> claim_correct=FALSE stated/true=1.193
+      gpt-oss-120b answered NO: The total inventories rose from $476.2 million in 2018 to $711.7 million in 2019. This represents a multiplier of 711.7 ÷ 476.2 ≈ 1.49×, which is well below 1.59×. Hence the change was not equal to a 1.59× multiplier.
+====================================================================================================
+CHECKS
+  C ZBH/2008/page_84.pdf-2   absolute stated '-9.2'         decimals -> n/a (amount)
+  C ZBH/2008/page_84.pdf-2   relative stated '-3.9%'        decimals -> OK
+  C ZBH/2008/page_84.pdf-2   ratio    stated '0.96x'        decimals -> OK
+  C 77191f82-0a18-4050-8911- absolute stated '$235.5 million' decimals -> n/a (amount)
+  C 77191f82-0a18-4050-8911- relative stated '49.4%'        decimals -> OK
+  C 77191f82-0a18-4050-8911- ratio    stated '1.49 times'   decimals -> OK
+  D ZBH/2008/page_84.pdf-2   absolute stated '11.0'         stated/true change = 1.1957  (want ~1.2) OK  label=NO
+  D ZBH/2008/page_84.pdf-2   relative stated '4.6%'         stated/true change = 1.1875  (want ~1.2) OK  label=NO
+  D ZBH/2008/page_84.pdf-2   ratio    stated '0.954x'       stated/true change = 1.1875  (want ~1.2) OK  label=NO
+  D 77191f82-0a18-4050-8911- absolute stated '$282.6 million' stated/true change = 1.2  (want ~1.2) OK  label=NO
+  D 77191f82-0a18-4050-8911- relative stated '59.3%'        stated/true change = 1.1991  (want ~1.2) OK  label=NO
+  D 77191f82-0a18-4050-8911- ratio    stated '1.59x'        stated/true change = 1.193  (want ~1.2) OK  label=NO

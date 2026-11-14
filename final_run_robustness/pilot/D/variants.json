@@ -1,0 +1,154 @@
+[
+ {
+  "condition": "D",
+  "question_id": "ZBH/2008/page_84.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-15T00:23:43",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 237.5,
+   "new": 228.3,
+   "abs_change": -9.199999999999989,
+   "rel_pct": -3.873684210526311,
+   "ratio": 0.9612631578947369
+  },
+  "false_figures": {
+   "fa": "11.0",
+   "fr": "4.6",
+   "fx": "0.954",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 11.039999999999987,
+   "rel_f": 4.648421052631573,
+   "ratio_f": 0.9535157894736843
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 11.0?",
+   "relative": "Was the percentage change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 4.6%?",
+   "ratio": "Was the ratio of weighted average shares outstanding for diluted net earnings per share in 2008 to that in 2007 equal to 0.954x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.0",
+    "value": 11.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1957,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "4.6%",
+    "value": 4.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1875,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.954x",
+    "value": 0.954,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1875,
+    "status": "ok"
+   }
+  }
+ },
+ {
+  "condition": "D",
+  "question_id": "77191f82-0a18-4050-8911-bff9f1a401d9",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-15T00:23:49",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 476.2,
+   "new": 711.7,
+   "abs_change": 235.50000000000006,
+   "rel_pct": 49.45401091978162,
+   "ratio": 1.494540109197816
+  },
+  "false_figures": {
+   "fa": "282.6",
+   "fr": "59.3",
+   "fx": "1.59",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 282.6000000000001,
+   "rel_f": 59.344813103737934,
+   "ratio_f": 1.5934481310373791
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute increase in total inventories from 2018 to 2019 $282.6 million?",
+   "relative": "Was the percentage change in total inventories from 2018 to 2019 59.3%?",
+   "ratio": "Was the change in total inventories from 2018 to 2019 equal to a multiplier of 1.59x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$282.6 million",
+    "value": 282.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "59.3%",
+    "value": 59.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1991,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.59x",
+    "value": 1.59,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.193,
+    "status": "ok"
+   }
+  }
+ }
+]

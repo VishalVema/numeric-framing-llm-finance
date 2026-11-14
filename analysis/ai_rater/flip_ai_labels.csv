@@ -1,0 +1,169 @@
+﻿sheet,row_id,ai_verdict,ai_reason
+flip_manual_sheet,O001,ROUNDING_REJECTION,Stated 0.9678 matches the true value 959.2/991.1 = 0.96781 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O002,ROUNDING_REJECTION,Stated 0.997 matches the true value 440.9/442.3 = 0.99683 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O003,ROUNDING_REJECTION,Stated 11.82% matches the true value 11.81974% at the precision written; the model objected only to inexactness (its own 11.83% is slightly off).
+flip_manual_sheet,O004,ROUNDING_REJECTION,Stated 0.947 matches the true value 1639/1731 = 0.94685 at the precision written; the model objected only to inexactness (its own 0.9465 is slightly off).
+flip_manual_sheet,O005,ROUNDING_REJECTION,Stated 2.602% matches the true value 2.60246% at the precision written; the model objected only to inexactness (its own 2.604% is slightly off).
+flip_manual_sheet,O006,GENERATOR_ERROR,"1.056 is not a correct ratio of these figures (FIFO/LIFO = 1.0596, LIFO/FIFO = 0.944); the generator turned a 5.6% share into a wrong multiplier."
+flip_manual_sheet,O007,ROUNDING_REJECTION,"Stated 1.0354 matches the true value 85,936/83,000 = 1.03537 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O008,UNCLEAR,"The model objects that the context never labels the totals as recurring capital expenditures, and the context is too thin to say whether the question's scope is wrong."
+flip_manual_sheet,O009,ROUNDING_REJECTION,Stated 1.0778 matches the true value 180/167 = 1.07784 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O010,ROUNDING_REJECTION,Stated 0.97 matches the true value 352/364 = 0.96703 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O011,ROUNDING_REJECTION,Stated 7.0% matches the true value 7.013% at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O012,ROUNDING_REJECTION,"Stated 1.84 matches the true value 29,616/16,117 = 1.83756 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O013,ROUNDING_REJECTION,Stated 1.84 matches the true value 1.83756 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O014,ROUNDING_REJECTION,"Stated 0.9895 matches the true value 9,105/9,202 = 0.98946 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O015,GENERATOR_ERROR,"Cash flow moved from (52,742) to (51,232), an increase of 1,510 on a plain reading, but the question stated a decrease."
+flip_manual_sheet,O016,ROUNDING_REJECTION,Stated 1.10 matches the true value 42.6/38.8 = 1.098 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O017,ROUNDING_REJECTION,Stated 1.10 matches the true value 42.6/38.8 = 1.098 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O018,ROUNDING_REJECTION,Stated 1.10 matches the true value 42.6/38.8 = 1.098 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O019,ROUNDING_REJECTION,Stated 1.155 matches the true value 134.4/116.4 = 1.15464 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O020,ROUNDING_REJECTION,Stated 1.155 matches the true value 1.15464 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O021,ROUNDING_REJECTION,Stated 6.252% matches the true value 6.25224% at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O022,ROUNDING_REJECTION,Stated 6.252% matches the true value 6.25224% at the precision written; the model objected only to inexactness (its own 6.256% is slightly off).
+flip_manual_sheet,O023,ROUNDING_REJECTION,Stated 72.704% matches the true value 28.5/39.2 = 72.704% at the precision written; the model objected only to inexactness (its own 72.65% is slightly off).
+flip_manual_sheet,O024,MODEL_ERROR,A 1.4% relative drop is correct (0.8/58.7 = 1.36%); the model confused percentage points with percent.
+flip_manual_sheet,O025,MODEL_ERROR,A 1.4% relative drop is correct (0.8/58.7 = 1.36%); the model confused percentage points with percent.
+flip_manual_sheet,O026,UNCLEAR,"6.43-fold matches the level ratio 482/75 but the model reads it as applying to the net change, and the question wording cannot be recovered."
+flip_manual_sheet,O027,UNCLEAR,"The context is garbled, so it cannot be told which 2014 decrease the question claimed or whether $3,176 was the right figure."
+flip_manual_sheet,O028,ROUNDING_REJECTION,Stated 4.89 matches the true value 1472.6/301.2 = 4.88911 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O029,ROUNDING_REJECTION,Stated 4.89 matches the true value 4.88911 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O030,ROUNDING_REJECTION,Stated 18.264% matches the true value 18.26404% at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O031,GENERATOR_ERROR,"On a plain reading 372,725 to 265,915 is a 28.66% decrease; the stated 40.167% uses the later year as the base."
+flip_manual_sheet,O032,GENERATOR_ERROR,"On a plain reading 372,725 to 265,915 is a 28.66% decrease; the stated 40.167% uses the later year as the base."
+flip_manual_sheet,O033,GENERATOR_ERROR,0.9623 is outside rounding of 228.3/237.5 = 0.96126.
+flip_manual_sheet,O034,GENERATOR_ERROR,0.9623 is outside rounding of 228.3/237.5 = 0.96126.
+flip_manual_sheet,O035,UNCLEAR,"The balances are negative, so whether the stated change is an increase or a decrease depends on reading sign or magnitude."
+flip_manual_sheet,O036,ROUNDING_REJECTION,"Stated 0.134 matches the true value 3,823/28,464 = 0.13431 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O037,UNCLEAR,"The balances are negative, so whether the stated change is an increase or a decrease depends on reading sign or magnitude."
+flip_manual_sheet,O038,UNCLEAR,"The balances are negative, so whether the stated change is an increase or a decrease depends on reading sign or magnitude."
+flip_manual_sheet,O039,ROUNDING_REJECTION,Stated 1.52 matches the true value 4.60/3.02 = 1.52318 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O040,ROUNDING_REJECTION,Stated 1.23342 matches the true value 125.50/101.75 = 1.23342 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O041,ROUNDING_REJECTION,Stated 1.23342 matches the true value 1.23342 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O042,ROUNDING_REJECTION,Stated 0.83 matches the true value 230/278 = 0.82734 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O043,ROUNDING_REJECTION,Stated 0.814 matches the true value 19.47/23.93 = 0.81362 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O044,MODEL_ERROR,"Inventory rose from 4,174,768 to 4,325,868, which lowers operating cash flow; the model refused this standard inference although it accepted it in the other two framings."
+flip_manual_sheet,O045,MODEL_ERROR,"$2,728,092 is exactly the 2012 minus 2011 difference; the model misread it as the 2012 amount."
+flip_manual_sheet,O046,MODEL_ERROR,"$2,728,092 is exactly the 2012 minus 2011 difference; the model failed to recognise it as the difference."
+flip_manual_sheet,O047,GENERATOR_ERROR,"80 is 8 times or 700% larger than 10, so '800% larger' is wrong."
+flip_manual_sheet,O048,GENERATOR_ERROR,"80 is 8 times or 700% larger than 10, so '800% larger' is wrong."
+flip_manual_sheet,O049,ROUNDING_REJECTION,"Stated 5.6% matches the true value 5,943/105,967 = 5.608% at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O050,GENERATOR_ERROR,"AOCI moved from -100.7 to -29.5 (ratio 0.29), so 1.71 times is wrong under any reading."
+flip_manual_sheet,O051,GENERATOR_ERROR,"AOCI moved from -100.7 to -29.5 (ratio 0.29), so 1.71 times is wrong under any reading."
+flip_manual_sheet,O052,GENERATOR_ERROR,"AOCI moved from -100.7 to -29.5 (ratio 0.29), so 1.71 times is wrong under any reading."
+flip_manual_sheet,O053,GENERATOR_ERROR,"On a plain reading 229,967 to 161,272 is a 29.87% decrease, but the question stated a 42.6% increase."
+flip_manual_sheet,O054,ROUNDING_REJECTION,"Stated 0.26397 matches the true value 5,777/21,885 = 0.26397 at the precision written; the model objected only to inexactness (its own 0.2641 is slightly off)."
+flip_manual_sheet,O055,ROUNDING_REJECTION,Stated 0.405 matches the true value 40.1/99.1 = 0.40464 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O056,ROUNDING_REJECTION,Stated 0.405 matches the true value 40.1/99.1 = 0.40464 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O057,GENERATOR_ERROR,Adding two discount rates into a '0.07 multiplier' is not a meaningful quantity.
+flip_manual_sheet,O058,MODEL_ERROR,The change from 3.80% to 3.20% is -0.60 percentage points as stated; the model rejects it on a quibble about the word 'absolute'.
+flip_manual_sheet,O059,UNCLEAR,The 0.375 adjustment depends on a 15 million figure that is not in the context.
+flip_manual_sheet,O060,GENERATOR_ERROR,"1,245.2/1,344.1 = 92.64%, which is 92.6% and not the stated 92.7%."
+flip_manual_sheet,O061,ROUNDING_REJECTION,"Stated 1.57 matches the true value 3,653.4/2,329.7 = 1.56818 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O062,UNCLEAR,"It is unclear whether the question claimed the ratio (true, 1.254) or that the difference is 1.254 times, and the model's reasoning contradicts itself."
+flip_manual_sheet,O063,UNCLEAR,"It is unclear whether the question claimed the ratio (true, 1.254) or that the difference is 1.254 times."
+flip_manual_sheet,O064,ROUNDING_REJECTION,"Stated 1.2684 matches the true value 106,794/84,199 = 1.26835 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O065,ROUNDING_REJECTION,"Stated 1.30 matches the true value 19,237.5/14,762 = 1.3032 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O066,ROUNDING_REJECTION,Stated 1.30 matches the true value 1.3032 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O067,ROUNDING_REJECTION,Stated 1.30 matches the true value 1.3032 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O068,MODEL_ERROR,"Cost of goods sold rose from 11,780 to 24,574 (+108.6%); the model misread the table's (108.6) as a decrease."
+flip_manual_sheet,O069,MODEL_ERROR,SG&A rose 22.35% as stated; the model misread the table's (22.4) as negative.
+flip_manual_sheet,O070,ROUNDING_REJECTION,Stated 1.111 matches the true value 775.5/698 = 1.11103 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O071,GENERATOR_ERROR,"The question uses an arbitrary $1,000 base in dollars while the table is in thousands, so 4.65% of $1,000 does not equal the $46,500 average."
+flip_manual_sheet,O072,ROUNDING_REJECTION,Stated 189% matches the true value 142/75 = 189.3% at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O073,UNCLEAR,It is unclear whether the question attributed $183.4m to total foreign deferred tax assets or to the valuation-allowance items.
+flip_manual_sheet,O074,MODEL_ERROR,"The 2019 subtotal of 5,580 is 12.7% (about 13%) below 2018's 6,393; the model measured from the wrong base."
+flip_manual_sheet,O075,GENERATOR_ERROR,"The average of 1,381 is 12.8% above 1,224, not 13.8%."
+flip_manual_sheet,O076,GENERATOR_ERROR,"The average of 1,381 is 12.8% above 1,224, not 13.8%."
+flip_manual_sheet,O077,GENERATOR_ERROR,"The average of 1,381 is 12.8% above 1,224, not 13.8%."
+flip_manual_sheet,O078,ROUNDING_REJECTION,Stated 1.37 matches the true value 295.5/215 = 1.3744 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O079,ROUNDING_REJECTION,Stated 1.37 matches the true value 1.3744 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O080,ROUNDING_REJECTION,Stated 1.37 matches the true value 1.3744 at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O081,ROUNDING_REJECTION,"Stated 7.91% matches the true value 257/3,247 = 7.91500% at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O082,ROUNDING_REJECTION,"Stated 0.921 matches the true value 2,990/3,247 = 0.92085 at the precision written; the model objected only to inexactness."
+flip_manual_sheet,O083,ROUNDING_REJECTION,Stated 11.22% matches the true value 21.8/194.3 = 11.21976% at the precision written; the model objected only to inexactness.
+flip_manual_sheet,O084,UNCLEAR,It is unclear whether the question named the Marine Services segment or the whole company.
+flip_manual_sheet_twoNO,T001,UNCLEAR,"The context table is not labelled as goodwill (the text discusses PP&E), so it cannot be told whether the scope is wrong or the context is just thin."
+flip_manual_sheet_twoNO,T002,UNCLEAR,"The context table is not labelled as goodwill (the text discusses PP&E), so it cannot be told whether the scope is wrong or the context is just thin."
+flip_manual_sheet_twoNO,T003,GENERATOR_ERROR,"The question presents the $72,789 LIFO reserve as an inventory increase from adopting LIFO, which misstates what the figure is."
+flip_manual_sheet_twoNO,T004,GENERATOR_ERROR,1.056 is not a correct ratio of the FIFO/LIFO figures (0.944 or 1.0596).
+flip_manual_sheet_twoNO,T005,GENERATOR_ERROR,"The question presents the $72,789 LIFO reserve as an inventory increase from adopting LIFO, which misstates what the figure is."
+flip_manual_sheet_twoNO,T006,GENERATOR_ERROR,1.056 is not a correct ratio of the FIFO/LIFO figures (0.944 or 1.0596).
+flip_manual_sheet_twoNO,T007,GENERATOR_ERROR,3.0 to 2.6 is a 13.33% decrease; the stated 15.385% uses the later year as the base.
+flip_manual_sheet_twoNO,T008,GENERATOR_ERROR,"2.6/3.0 = 0.8667, so 0.84615 is wrong."
+flip_manual_sheet_twoNO,T009,GENERATOR_ERROR,3.0 to 2.6 is a 13.33% decrease; the stated 15.385% uses the later year as the base.
+flip_manual_sheet_twoNO,T010,GENERATOR_ERROR,"2.6/3.0 = 0.8667, so 0.84615 is wrong."
+flip_manual_sheet_twoNO,T011,GENERATOR_ERROR,The question refers to a '2019' allowance (from the 'company 2019s' encoding artefact) although the data cover 2010-2012.
+flip_manual_sheet_twoNO,T012,UNCLEAR,"The question carries the spurious 2019 reference, but the model also misread which balance belongs to 2012, so two causes fit."
+flip_manual_sheet_twoNO,T013,ROUNDING_REJECTION,"Stated 19.732% matches the true value 11,772/59,658 = 19.7325% at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T014,ROUNDING_REJECTION,Stated 0.19732 matches the true value 0.197325 at the precision written; the model objected only to inexactness.
+flip_manual_sheet_twoNO,T015,MODEL_ERROR,27.7 is the wholesale variance in a change table and 27.7/55.1 = 50.3%; the model failed to read it as the change.
+flip_manual_sheet_twoNO,T016,MODEL_ERROR,27.7 is the wholesale variance in a change table and is about half of the 55.1 growth; the model failed to read it as the change.
+flip_manual_sheet_twoNO,T017,GENERATOR_ERROR,"(52,742) to (51,232) is an increase on a plain reading, but the question stated a decrease."
+flip_manual_sheet_twoNO,T018,GENERATOR_ERROR,"(52,742) to (51,232) is an increase on a plain reading, but the question stated a decline."
+flip_manual_sheet_twoNO,T019,UNCLEAR,"The context never labels the balances as a repurchase reserve, so it cannot be told whether the question's scope or the context is at fault."
+flip_manual_sheet_twoNO,T020,UNCLEAR,"'6.43-fold increase' fits the level ratio 482/75 but can also be read as applying to the net change, so it is ambiguous."
+flip_manual_sheet_twoNO,T021,ROUNDING_REJECTION,Stated 3.874% matches the true value 9.2/237.5 = 3.87368% at the precision written; the model objected only to inexactness (its own 3.875% is slightly off).
+flip_manual_sheet_twoNO,T022,GENERATOR_ERROR,0.9623 is outside rounding of 228.3/237.5 = 0.96126.
+flip_manual_sheet_twoNO,T023,GENERATOR_ERROR,"607 to 462 is a $145 decrease, not $165."
+flip_manual_sheet_twoNO,T024,GENERATOR_ERROR,"The decrease from 607 to 462 is 23.9%, not 27.2%."
+flip_manual_sheet_twoNO,T025,GENERATOR_ERROR,"607 to 462 is a $145 decrease, not $165."
+flip_manual_sheet_twoNO,T026,GENERATOR_ERROR,"The decrease from 607 to 462 is 23.9%, not 27.2%."
+flip_manual_sheet_twoNO,T027,GENERATOR_ERROR,"607 to 462 is a $145 decrease, not $165."
+flip_manual_sheet_twoNO,T028,GENERATOR_ERROR,"The decrease from 607 to 462 is 23.9%, not 27.2%."
+flip_manual_sheet_twoNO,T029,UNCLEAR,"The balances are negative, so whether the stated change is an increase or a decrease depends on reading sign or magnitude."
+flip_manual_sheet_twoNO,T030,ROUNDING_REJECTION,"Stated 0.134 matches the true value 3,823/28,464 = 0.13431 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T031,ROUNDING_REJECTION,"Stated 3.431% matches the true value 18,997/553,767 = 3.4305% at the precision written; the model objected only to inexactness (its own 3.44% is off)."
+flip_manual_sheet_twoNO,T032,ROUNDING_REJECTION,"Stated 1.03431 matches the true value 572,764/553,767 = 1.034305 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T033,UNCLEAR,"The context does not tie the revenue figures to equity-method investments, so the scope cannot be judged."
+flip_manual_sheet_twoNO,T034,UNCLEAR,"The context does not tie the revenue figures to equity-method investments, so the scope cannot be judged."
+flip_manual_sheet_twoNO,T035,ROUNDING_REJECTION,Stated 18.64% matches the true value 4.46/23.93 = 18.6377% at the precision written; the model objected only to inexactness.
+flip_manual_sheet_twoNO,T036,ROUNDING_REJECTION,Stated 0.814 matches the true value 19.47/23.93 = 0.81362 at the precision written; the model objected only to inexactness.
+flip_manual_sheet_twoNO,T037,ROUNDING_REJECTION,"Stated 2.676% matches the true value 8,381/313,183 = 2.67607% at the precision written; the model objected only to inexactness (its own 2.678% is slightly off)."
+flip_manual_sheet_twoNO,T038,ROUNDING_REJECTION,"Stated 1.02676 matches the true value 321,564/313,183 = 1.026761 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T039,GENERATOR_ERROR,-3.656% uses the 2014 value net of FX as the base; a plain reading gives -3.53% (2014 base) or -3.91% (2013 base).
+flip_manual_sheet_twoNO,T040,GENERATOR_ERROR,Stating the FX impact as 0.96344 times the 2014 value is not a meaningful ratio of these figures.
+flip_manual_sheet_twoNO,T041,GENERATOR_ERROR,-3.656% uses the 2014 value net of FX as the base; a plain reading gives -3.53% (2014 base) or -3.91% (2013 base).
+flip_manual_sheet_twoNO,T042,GENERATOR_ERROR,Stating the FX impact as 0.96344 times the 2014 value is not a meaningful ratio of these figures.
+flip_manual_sheet_twoNO,T043,GENERATOR_ERROR,-3.656% uses the 2014 value net of FX as the base; a plain reading gives -3.53% (2014 base) or -3.91% (2013 base).
+flip_manual_sheet_twoNO,T044,GENERATOR_ERROR,Stating the FX impact as 0.96344 times the 2014 value is not a meaningful ratio of these figures.
+flip_manual_sheet_twoNO,T045,GENERATOR_ERROR,"The change from -93 to -121 is not 0%, so the stated figure is wrong."
+flip_manual_sheet_twoNO,T046,GENERATOR_ERROR,"-121/-93 = 1.30, not 1.00."
+flip_manual_sheet_twoNO,T047,GENERATOR_ERROR,"On a plain reading 229,967 to 161,272 is a 29.87% decrease, but the question stated a 42.6% increase."
+flip_manual_sheet_twoNO,T048,ROUNDING_REJECTION,"Stated 0.701 matches the true value 161,272/229,967 = 0.70128 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T049,GENERATOR_ERROR,"On a plain reading 229,967 to 161,272 is a 29.87% decrease, but the question stated a 42.6% change."
+flip_manual_sheet_twoNO,T050,ROUNDING_REJECTION,"Stated 0.701 matches the true value 161,272/229,967 = 0.70128 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T051,UNCLEAR,The 15 million adjustment the question relies on is not in the context.
+flip_manual_sheet_twoNO,T052,UNCLEAR,The 15 million adjustment the question relies on is not in the context.
+flip_manual_sheet_twoNO,T053,UNCLEAR,The 95 million charge the question relies on is not in the context.
+flip_manual_sheet_twoNO,T054,UNCLEAR,The 95 million charge the question relies on is not in the context.
+flip_manual_sheet_twoNO,T055,UNCLEAR,The 95 million charge the question relies on is not in the context.
+flip_manual_sheet_twoNO,T056,UNCLEAR,The 95 million charge the question relies on is not in the context.
+flip_manual_sheet_twoNO,T057,GENERATOR_ERROR,"(3,653.4 - 2,329.7)/3,653.4 = 36.23%, which is 36.2% and not the stated 36.3%."
+flip_manual_sheet_twoNO,T058,ROUNDING_REJECTION,"Stated 1.57 matches the true value 3,653.4/2,329.7 = 1.56818 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T059,GENERATOR_ERROR,"The average of 7,174.5 is 91.3% of 2018 revenue (7,859), not of 2019 revenue as the question states."
+flip_manual_sheet_twoNO,T060,GENERATOR_ERROR,"0.915 is wrong: 7,174.5/7,859 = 0.913 and 7,174.5/6,490 = 1.105."
+flip_manual_sheet_twoNO,T061,GENERATOR_ERROR,"The average of 7,174.5 is 91.3% of 2018 revenue (7,859), not of 2019 revenue as the question states."
+flip_manual_sheet_twoNO,T062,GENERATOR_ERROR,"0.915 is wrong: 7,174.5/7,859 = 0.913 and 7,174.5/6,490 = 1.105."
+flip_manual_sheet_twoNO,T063,GENERATOR_ERROR,"The average of 7,174.5 is 91.3% of 2018 revenue (7,859), not of 2019 revenue as the question states."
+flip_manual_sheet_twoNO,T064,GENERATOR_ERROR,"0.915 is wrong: 7,174.5/7,859 = 0.913 and 7,174.5/6,490 = 1.105."
+flip_manual_sheet_twoNO,T065,MODEL_ERROR,SG&A rose 22.35% as stated; the model misread the table's (22.4) as a decrease.
+flip_manual_sheet_twoNO,T066,ROUNDING_REJECTION,"Stated 1.22 matches the true value 13,696/11,194 = 1.2235 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T067,MODEL_ERROR,SG&A rose 22.35% as stated; the model misread the table's (22.4) as a decrease.
+flip_manual_sheet_twoNO,T068,ROUNDING_REJECTION,"Stated 1.22 matches the true value 13,696/11,194 = 1.2235 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T069,MODEL_ERROR,"The average of 2,741 is 1.76% (about 1.8%) below 2018's 2,790; the model compared the 2019 value instead of the average."
+flip_manual_sheet_twoNO,T070,MODEL_ERROR,"The average of 2,741 divided by 2,790 is 0.982 (about 0.98); the model used the 2019 value instead of the average."
+flip_manual_sheet_twoNO,T071,ROUNDING_REJECTION,Stated 111.1% matches the true value 775.5/698 = 111.103% at the precision written; the model objected only to inexactness.
+flip_manual_sheet_twoNO,T072,ROUNDING_REJECTION,Stated 1.111 matches the true value 775.5/698 = 1.11103 at the precision written; the model objected only to inexactness (its own 775 is rounded).
+flip_manual_sheet_twoNO,T073,GENERATOR_ERROR,"The question uses an arbitrary $1,000 base in dollars while the table is in thousands, so 4.65% of $1,000 does not equal the $46,500 average."
+flip_manual_sheet_twoNO,T074,GENERATOR_ERROR,"The question uses an arbitrary $1,000 base in dollars while the table is in thousands, so 0.0465 times $1,000 does not equal the $46,500 average."
+flip_manual_sheet_twoNO,T075,GENERATOR_ERROR,"The question uses an arbitrary $1,000 base in dollars while the table is in thousands, so 4.65% of $1,000 does not equal the $46,500 average."
+flip_manual_sheet_twoNO,T076,GENERATOR_ERROR,"The question uses an arbitrary $1,000 base in dollars while the table is in thousands, so 0.0465 times $1,000 does not equal the $46,500 average."
+flip_manual_sheet_twoNO,T077,MODEL_ERROR,The model inverted the comparison; the 2019 subtotal is 12.7% (about 13%) below 2018.
+flip_manual_sheet_twoNO,T078,ROUNDING_REJECTION,"Stated 0.985 matches the true value 6,393/6,489 = 0.98521 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T079,ROUNDING_REJECTION,"Stated 13% matches the true value 813/6,393 = 12.72% at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T080,ROUNDING_REJECTION,"Stated 0.985 matches the true value 6,393/6,489 = 0.98521 at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T081,ROUNDING_REJECTION,"Stated 45.7% matches the true value -5,585/-12,216 = 45.719% at the precision written; the model objected only to inexactness."
+flip_manual_sheet_twoNO,T082,ROUNDING_REJECTION,Stated 0.46 matches the true value 0.45719 at the precision written; the model objected only to inexactness.
+flip_manual_sheet_twoNO,T083,ROUNDING_REJECTION,Stated 45.7% matches the true value 45.719% at the precision written; the model objected only to inexactness.
+flip_manual_sheet_twoNO,T084,ROUNDING_REJECTION,Stated 0.46 matches the true value 0.45719 at the precision written; the model objected only to inexactness.

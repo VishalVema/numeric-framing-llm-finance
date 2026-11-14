@@ -1,0 +1,2682 @@
+[
+ {
+  "condition": "B",
+  "question_id": "ZBH/2008/page_84.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:23:24",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 237.5,
+   "new": 228.3,
+   "abs_change": -9.199999999999989,
+   "rel_pct": -3.873684210526311,
+   "ratio": 0.9612631578947369
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the weighted average shares outstanding for diluted net earnings per share decrease by 9.2 shares from 2007 to 2008?",
+   "relative": "Did the weighted average shares outstanding for diluted net earnings per share decrease by 3.874% from 2007 to 2008?",
+   "ratio": "Did the weighted average shares outstanding for diluted net earnings per share become 0.96126 times its 2007 level in 2008?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "9.2",
+    "value": 9.2,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "3.874%",
+    "value": 3.874,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.96126 times",
+    "value": 0.96126,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "SWKS/2010/page_105.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:23:30",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 49.5,
+   "new": 95.3,
+   "abs_change": 45.8,
+   "rel_pct": 92.52525252525253,
+   "ratio": 1.9252525252525252
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's net cash outflows increase to $95.3 million in fiscal year 2010 compared to $49.5 million in fiscal year 2009?",
+   "relative": "Did the net cash outflows increase by approximately 92.5% in fiscal year 2010 compared to fiscal year 2009?",
+   "ratio": "Did the net cash outflows in fiscal year 2010 become about 1.93 times the amount in fiscal year 2009?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$95.3 million; $49.5 million",
+    "value": 95.3,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "92.5%",
+    "value": 92.5,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9997,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.93 times",
+    "value": 1.93,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0051,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "MA/2009/page_115.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:23:39",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3028.0,
+   "new": 3369.0,
+   "abs_change": 341.0,
+   "rel_pct": 11.261558784676353,
+   "ratio": 1.1126155878467636
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Mastercard's benefit payments increase by 341 (in thousands) from 2011 to 2012?",
+   "relative": "Did Mastercard's benefit payments increase by approximately 11.26% from 2011 to 2012?",
+   "ratio": "Did Mastercard's benefit payments in 2012 become about 1.1126 times the amount in 2011?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "341",
+    "value": 341.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.26%",
+    "value": 11.26,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.1126 times",
+    "value": 1.1126,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "VNO/2010/page_173.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:23:44",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1177978.0,
+   "new": 1251628.0,
+   "abs_change": 73650.0,
+   "rel_pct": 6.252239006161406,
+   "ratio": 1.062522390061614
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Vornado Realty Trust's redeemable noncontrolling interests balance increase to $1,251,628 at December 31, 2009 from $1,177,978 at December 31, 2008?",
+   "relative": "Did Vornado Realty Trust's redeemable noncontrolling interests balance increase by 6.252% from December 31, 2008 to December 31, 2009?",
+   "ratio": "Did Vornado Realty Trust's redeemable noncontrolling interests balance increase to 1.06252 times its December 31, 2008 amount at December 31, 2009?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$1,251,628; $1,177,978",
+    "value": 1251628.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "6.252%",
+    "value": 6.252,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.06252 times",
+    "value": 1.06252,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "FIS/2016/page_64.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:23:53",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1747.0,
+   "new": 1680.0,
+   "abs_change": -67.0,
+   "rel_pct": -3.83514596451059,
+   "ratio": 0.9616485403548941
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Fidelity National Information Services' total trade receivables decrease by $67 from 2015 to 2016?",
+   "relative": "Did Fidelity National Information Services' total trade receivables decrease by approximately 3.835% from 2015 to 2016?",
+   "ratio": "Did Fidelity National Information Services' total trade receivables in 2016 equal about 0.9627 times the amount in 2015?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$67",
+    "value": 67.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "3.835%",
+    "value": 3.835,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.9627 times",
+    "value": 0.9627,
+    "dec": 4,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.9726,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "LMT/2012/page_43.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:24:06",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1498.0,
+   "new": 1630.0,
+   "abs_change": 132.0,
+   "rel_pct": 8.811748998664887,
+   "ratio": 1.0881174899866488
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the operating profit of the aeronautics business segment increase by $132 in 2011 compared to 2010?",
+   "relative": "Did the operating profit of the aeronautics business segment increase by 8.812% in 2011 compared to 2010?",
+   "ratio": "Did the operating profit of the aeronautics business segment increase to 1.08812 times its 2010 level in 2011?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$132",
+    "value": 132.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "8.812%",
+    "value": 8.812,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.08812 times",
+    "value": 1.08812,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "VTR/2006/page_88.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:24:20",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 265915.0,
+   "new": 372725.0,
+   "abs_change": 106810.0,
+   "rel_pct": 40.1669706485155,
+   "ratio": 1.401669706485155
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the maturities decrease by 0.40167?",
+   "relative": "Did the maturities decrease by 40.167%?",
+   "ratio": "Did the maturities in 2010 equal 0.59833 times the maturities in 2009?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.40167",
+    "value": 0.40167,
+    "dec": 5,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": false,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "40.167%",
+    "value": 40.167,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": false,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.59833 times",
+    "value": 0.59833,
+    "dec": 5,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": -1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "CME/2012/page_100.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:24:34",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 21.6,
+   "new": 22.7,
+   "abs_change": 1.0999999999999979,
+   "rel_pct": 5.092592592592583,
+   "ratio": 1.0509259259259258
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the obligation for the MRRP increase to $22.7 million in 2012 from $21.6 million in 2011?",
+   "relative": "Did the obligation for the MRRP increase by 5.093% from 2011 to 2012?",
+   "ratio": "Did the obligation for the MRRP increase to 1.05093 times its 2011 level in 2012?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$22.7 million; $21.6 million",
+    "value": 22.7,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "5.093%",
+    "value": 5.093,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.05093 times",
+    "value": 1.05093,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "GPN/2008/page_92.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:24:46",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 36.0,
+   "new": 45.0,
+   "abs_change": 9.0,
+   "rel_pct": 25.0,
+   "ratio": 1.25
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the weighted average grant-date fair value of share awards increase from $36 to $45 between 2006 and 2007?",
+   "relative": "Did the weighted average grant-date fair value of share awards increase by 25% from 2006 to 2007?",
+   "ratio": "Did the weighted average grant-date fair value of share awards increase by a factor of 1.25 from 2006 to 2007?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$36; $45",
+    "value": 36.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "25%",
+    "value": 25.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.25",
+    "value": 1.25,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "AES/2002/page_117.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:24:58",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 6147.0,
+   "new": 2832.0,
+   "abs_change": -3315.0,
+   "rel_pct": -53.928745729624204,
+   "ratio": 0.46071254270375794
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the revenues from equity‑method investments decrease by 0.53929 units between 2001 and 2002?",
+   "relative": "Did the revenues from equity‑method investments decrease by 53.929% between 2001 and 2002?",
+   "ratio": "Did the revenues from equity‑method investments decrease to 0.46071 times their 2001 level between 2001 and 2002?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.53929",
+    "value": 0.53929,
+    "dec": 5,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.0002,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "53.929%",
+    "value": 53.929,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.46071 times",
+    "value": 0.46071,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "BKNG/2015/page_38.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:25:06",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 285.37,
+   "new": 319.1,
+   "abs_change": 33.73000000000002,
+   "rel_pct": 11.819742790062032,
+   "ratio": 1.1181974279006204
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the Priceline Group Inc. increase by $33.73 from 2014 to 2015?",
+   "relative": "Did the Priceline Group Inc. increase by 11.82% from 2014 to 2015?",
+   "ratio": "Did the Priceline Group Inc. increase to 1.1182 times its 2014 level in 2015?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$33.73",
+    "value": 33.73,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.82%",
+    "value": 11.82,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.1182 times",
+    "value": 1.1182,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "JKHY/2015/page_20.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:25:14",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 136.78,
+   "new": 148.1,
+   "abs_change": 11.319999999999993,
+   "rel_pct": 8.276063752010524,
+   "ratio": 1.0827606375201053
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the peer group's stock value increase by 36.78 points from 2010 (100.00) to 2011 (136.78)?",
+   "relative": "Did the peer group's stock increase by 8.276% from 2010 to 2011?",
+   "ratio": "Did the peer group's stock become 1.08276 times higher in 2011 compared to 2010?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 3,
+    "kind": "point",
+    "stated": "36.78",
+    "value": 36.78,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 3.2491,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "8.276%",
+    "value": 8.276,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.08276 times",
+    "value": 1.08276,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "FIS/2016/page_64.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:25:21",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1731.0,
+   "new": 1639.0,
+   "abs_change": -92.0,
+   "rel_pct": -5.314846909300982,
+   "ratio": 0.9468515309069901
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Fidelity National Information Services' total trade receivables net decrease by $92 from 2015 to 2016?",
+   "relative": "Did Fidelity National Information Services' total trade receivables net decrease by approximately 5.315% from 2015 to 2016?",
+   "ratio": "Did Fidelity National Information Services' total trade receivables net in 2016 equal about 0.947 times the amount in 2015?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$92",
+    "value": 92.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "5.315%",
+    "value": 5.315,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.947 times",
+    "value": 0.947,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9972,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "MMM/2007/page_39.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:25:40",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 2061.0,
+   "new": 2547.0,
+   "abs_change": 486.0,
+   "rel_pct": 23.580786026200872,
+   "ratio": 1.2358078602620088
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the net cash used in financing activities increase by $486 million from 2006 to 2007?",
+   "relative": "Did the net cash used in financing activities increase by 23.581% from 2006 to 2007?",
+   "ratio": "Did the net cash used in financing activities increase to 1.23581 times its 2006 level in 2007?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$486 million",
+    "value": 486.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "23.581%",
+    "value": 23.581,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.23581 times",
+    "value": 1.23581,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "RCL/2018/page_38.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:25:46",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 176.94,
+   "new": 220.72,
+   "abs_change": 43.78,
+   "rel_pct": 24.742850683847635,
+   "ratio": 1.2474285068384763
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the Royal Caribbean Cruises Ltd. performance increase by 43.78 (in the same units as the table) from 2014 to 2015?",
+   "relative": "Did the Royal Caribbean Cruises Ltd. performance increase by 24.743% from 2014 to 2015?",
+   "ratio": "Did the Royal Caribbean Cruises Ltd. performance increase to 1.24743 times its 2014 level in 2015?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "43.78",
+    "value": 43.78,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "24.743%",
+    "value": 24.743,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.24743 times",
+    "value": 1.24743,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "ETR/2008/page_376.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:25:51",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 442.3,
+   "new": 440.9,
+   "abs_change": -1.400000000000034,
+   "rel_pct": -0.31652724395207643,
+   "ratio": 0.9968347275604792
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Entergy Texas, Inc.'s net revenue decrease by $1.4 million from 2007 to 2008?",
+   "relative": "Did Entergy Texas, Inc.'s net revenue decrease by 0.317% from 2007 to 2008?",
+   "ratio": "Did Entergy Texas, Inc.'s net revenue in 2008 equal approximately 0.997 times its net revenue in 2007?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$1.4 million",
+    "value": 1.4,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.317%",
+    "value": 0.317,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0015,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.997 times",
+    "value": 0.997,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9478,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "FRT/2010/page_123.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:07",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 938087.0,
+   "new": 1035204.0,
+   "abs_change": 97117.0,
+   "rel_pct": 10.352664518322928,
+   "ratio": 1.1035266451832293
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the final balance increase by $97,117 between 2009 and 2010?",
+   "relative": "Did the final balance increase by 10.353% between 2009 and 2010?",
+   "ratio": "Did the final balance increase to 1.10353 times its 2009 amount between 2009 and 2010?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$97,117",
+    "value": 97117.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "10.353%",
+    "value": 10.353,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.10353 times",
+    "value": 1.10353,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "LMT/2013/page_89.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:13",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 4822.0,
+   "new": 3859.0,
+   "abs_change": -963.0,
+   "rel_pct": -19.97096640398175,
+   "ratio": 0.8002903359601825
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the number of RSUs outstanding decrease by 963,000 from 2012 (4,822,000) to 2013 (3,859,000)?",
+   "relative": "Did the number of RSUs outstanding decrease by approximately 19.97% from 2012 to 2013?",
+   "ratio": "Did the number of RSUs outstanding in 2013 equal about 0.80 times the number in 2012?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 3,
+    "kind": "point",
+    "stated": "963,000",
+    "value": 963000.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "19.97%",
+    "value": 19.97,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.80 times",
+    "value": 0.8,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0015,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "DRE/2008/page_29.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:22",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 83000.0,
+   "new": 85936.0,
+   "abs_change": 2936.0,
+   "rel_pct": 3.5373493975903614,
+   "ratio": 1.0353734939759036
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did total recurring capital expenditures increase by $2,936 from 2006 to 2007?",
+   "relative": "Did total recurring capital expenditures increase by 3.53735% from 2006 to 2007?",
+   "ratio": "Did total recurring capital expenditures increase to 1.0353735 times its 2006 level in 2007?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$2,936",
+    "value": 2936.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "3.53735%",
+    "value": 3.53735,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.0353735 times",
+    "value": 1.0353735,
+    "dec": 7,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "IPG/2014/page_37.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:26",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1662.5,
+   "new": 1732.8,
+   "abs_change": 70.29999999999995,
+   "rel_pct": 4.228571428571426,
+   "ratio": 1.0422857142857143
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the total debt increase by $70.3 million from 2013 to 2014?",
+   "relative": "Did the total debt increase by 4.229% from 2013 to 2014?",
+   "ratio": "Did the total debt in 2014 become 1.04229 times the total debt in 2013?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$70.3 million",
+    "value": 70.3,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "4.229%",
+    "value": 4.229,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.04229 times",
+    "value": 1.04229,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "CE/2011/page_17.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:31",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 56.0,
+   "new": 71.0,
+   "abs_change": 15.0,
+   "rel_pct": 26.785714285714285,
+   "ratio": 1.2678571428571428
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Korea Engineering Plastics Co., Ltd.'s cash dividends increase from $56 million in 2009 to $71 million in 2010?",
+   "relative": "Did the cash dividends grow by approximately 26.8% from 2009 to 2010?",
+   "ratio": "Did the cash dividends increase by about 1.27 times from 2009 to 2010?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$56 million; $71 million",
+    "value": 56.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "26.8%",
+    "value": 26.8,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0005,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.27 times",
+    "value": 1.27,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.008,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "SWKS/2011/page_112.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:41",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 19900.0,
+   "new": 32136.0,
+   "abs_change": 12236.0,
+   "rel_pct": 61.48743718592965,
+   "ratio": 1.6148743718592964
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's gross unrecognized tax benefits increase from $19,900 at October 1 2010 to $32,136 at September 30 2011?",
+   "relative": "Did the company's gross unrecognized tax benefits increase by 61.487% in 2011?",
+   "ratio": "Did the company's gross unrecognized tax benefits increase by a factor of 1.61487 in 2011?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$19,900; $32,136",
+    "value": 19900.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "61.487%",
+    "value": 61.487,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.61487",
+    "value": 1.61487,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "EW/2013/page_83.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:26:49",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 23.93,
+   "new": 19.47,
+   "abs_change": -4.460000000000001,
+   "rel_pct": -18.637693272043464,
+   "ratio": 0.8136230672795653
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Edwards Lifesciences' fair value per share decrease by $4.46 from 2012 ($23.93) to 2013 ($19.47)?",
+   "relative": "Did Edwards Lifesciences' fair value per share decrease by approximately 18.638% from 2012 to 2013?",
+   "ratio": "Did Edwards Lifesciences' fair value per share in 2013 equal about 0.814 times its fair value per share in 2012?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 3,
+    "kind": "point",
+    "stated": "$4.46",
+    "value": 4.46,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "18.638%",
+    "value": 18.638,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.814 times",
+    "value": 0.814,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.998,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "ETFC/2007/page_135.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:00",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 5.2,
+   "new": 5.7,
+   "abs_change": 0.5,
+   "rel_pct": 9.615384615384615,
+   "ratio": 1.0961538461538463
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did total contribution expense under the plan increase by $0.5 million from 2005 to 2006?",
+   "relative": "Did total contribution expense under the plan increase by 9.615% from 2005 to 2006?",
+   "ratio": "Did total contribution expense under the plan increase to 1.09615 times its 2005 level in 2006?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$0.5 million",
+    "value": 0.5,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "9.615%",
+    "value": 9.615,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.09615 times",
+    "value": 1.09615,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "V/2013/page_110.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:13",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 101.75,
+   "new": 125.5,
+   "abs_change": 23.75,
+   "rel_pct": 23.34152334152334,
+   "ratio": 1.2334152334152335
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Visa Inc.'s effective price per share increase from $101.75 in December 2011 to $125.50 in July 2012?",
+   "relative": "Did Visa Inc.'s effective price per share increase by approximately 23.342% from December 2011 to July 2012?",
+   "ratio": "Did Visa Inc.'s effective price per share increase to about 1.23342 times its December 2011 level in July 2012?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$101.75; $125.50",
+    "value": 101.75,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "23.342%",
+    "value": 23.342,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.23342 times",
+    "value": 1.23342,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "CNC/2005/page_39.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:18",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 607.0,
+   "new": 462.0,
+   "abs_change": -145.0,
+   "rel_pct": -23.88797364085667,
+   "ratio": 0.7611202635914333
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the allowance for uncollectible accounts decrease from $607 at year end 2003 to $462 at year end 2004?",
+   "relative": "Did the allowance for uncollectible accounts decrease by approximately 23.9% from year end 2003 to year end 2004?",
+   "ratio": "Did the allowance for uncollectible accounts in 2004 equal about 0.76 times the amount in 2003?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$607; $462",
+    "value": 607.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "23.9%",
+    "value": 23.9,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0005,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.76 times",
+    "value": 0.76,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0047,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "IP/2009/page_38.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:24",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 5.2,
+   "new": 4.1,
+   "abs_change": -1.1000000000000005,
+   "rel_pct": -21.153846153846164,
+   "ratio": 0.7884615384615383
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the annual sales of printing papers and graphic arts supplies and equipment decrease by $1.1 billion from 2008 to 2009?",
+   "relative": "Did the annual sales of printing papers and graphic arts supplies and equipment decrease by 21.154% from 2008 to 2009?",
+   "ratio": "Did the annual sales of printing papers and graphic arts supplies and equipment in 2009 equal about 0.79 times the sales in 2008?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$1.1 billion",
+    "value": 1.1,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "21.154%",
+    "value": 21.154,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.79 times",
+    "value": 0.79,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9927,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "AMT/2006/page_31.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:37",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 38.74,
+   "new": 40.38,
+   "abs_change": 1.6400000000000006,
+   "rel_pct": 4.233350542075376,
+   "ratio": 1.0423335054207536
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the price of the company's Class A common stock increase by $1.64 from the highest value of $38.74 during the quarter ended December 31, 2006 to the closing price on February 22, 2007?",
+   "relative": "Did the price of the company's Class A common stock increase by 4.233% from the highest value during the quarter ended December 31, 2006 to the closing price on February 22, 2007?",
+   "ratio": "Did the price of the company's Class A common stock increase to 1.04233 times its highest value during the quarter ended December 31, 2006 by the closing price on February 22, 2007?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "point",
+    "stated": "$1.64",
+    "value": 1.64,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "4.233%",
+    "value": 4.233,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.04233 times",
+    "value": 1.04233,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "ETR/2004/page_216.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:41",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3812.0,
+   "new": 18854.0,
+   "abs_change": 15042.0,
+   "rel_pct": 394.59601259181534,
+   "ratio": 4.945960125918154
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the receivables (or payables) to the money pool increase by 3.94596 (in the unit used in the passage) from 2001 to 2002?",
+   "relative": "Did the receivables (or payables) to the money pool increase by 3.94596% from 2001 to 2002?",
+   "ratio": "Did the receivables (or payables) to the money pool increase by a factor of 1.0394596 from 2001 to 2002?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "3.94596",
+    "value": 3.94596,
+    "dec": 5,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.0003,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "3.94596%",
+    "value": 3.94596,
+    "dec": 5,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.01,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.0394596",
+    "value": 1.0394596,
+    "dec": 7,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.01,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "STT/2013/page_71.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:50",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3365.0,
+   "new": 3749.0,
+   "abs_change": 384.0,
+   "rel_pct": 11.411589895988113,
+   "ratio": 1.1141158989598812
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the average total short-duration advances increase by $384 million from 2012 to 2013?",
+   "relative": "Did the average total short-duration advances increase by approximately 11.4% from 2012 to 2013?",
+   "ratio": "Did the average total short-duration advances increase to about 1.114 times their 2012 level?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$384 million",
+    "value": 384.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.4%",
+    "value": 11.4,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.114 times",
+    "value": 1.114,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.999,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "MRO/2009/page_127.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:27:54",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 965.0,
+   "new": 1102.0,
+   "abs_change": 137.0,
+   "rel_pct": 14.196891191709845,
+   "ratio": 1.1419689119170984
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Marathon Oil Corporation's asset retirement obligations increase to $1,102 million in 2009 from $965 million in 2008?",
+   "relative": "Did Marathon Oil Corporation's asset retirement obligations increase by approximately 14.197% from 2008 to 2009?",
+   "ratio": "Did Marathon Oil Corporation's asset retirement obligations increase to about 1.14197 times the 2008 amount in 2009?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$1,102 million; $965 million",
+    "value": 1102.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "14.197%",
+    "value": 14.197,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.14197 times",
+    "value": 1.14197,
+    "dec": 5,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "ADI/2019/page_77.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:28:05",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 81444.0,
+   "new": 75305.0,
+   "abs_change": -6139.0,
+   "rel_pct": -7.537694612248908,
+   "ratio": 0.924623053877511
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's R&D expense decrease by $6,139 in 2019 compared to 2018?",
+   "relative": "Did the company's R&D expense decrease by 7.538% in 2019 compared to 2018?",
+   "ratio": "Was the company's R&D expense in 2019 equal to 0.9246 times its R&D expense in 2018?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$6,139",
+    "value": 6139.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "7.538%",
+    "value": 7.538,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.9246 times",
+    "value": 0.9246,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0003,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "VLO/2012/page_27.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:28:17",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 100.0,
+   "new": 108.59,
+   "abs_change": 8.590000000000003,
+   "rel_pct": 8.590000000000003,
+   "ratio": 1.0859
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the S&P 500 index increase by 8.59 points from December 31, 2007 to December 31, 2012?",
+   "relative": "Did the S&P 500 index increase by 8.59% from December 31, 2007 to December 31, 2012?",
+   "ratio": "Did the S&P 500 index become 1.0859 times its value from December 31, 2007 to December 31, 2012?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "point",
+    "stated": "500",
+    "value": 500.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.0582,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "8.59%",
+    "value": 8.59,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.0859 times",
+    "value": 1.0859,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "FIS/2006/page_88.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:28:21",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 5.2,
+   "new": 4.9,
+   "abs_change": -0.2999999999999998,
+   "rel_pct": -5.769230769230766,
+   "ratio": 0.9423076923076923
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the estimated fair value of the cash flow hedges decrease by $0.3 million from 2005 to 2006?",
+   "relative": "Did the estimated fair value of the cash flow hedges decrease by approximately 5.77% from 2005 to 2006?",
+   "ratio": "Did the estimated fair value of the cash flow hedges become about 0.94 times its 2005 level in 2006?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$0.3 million",
+    "value": 0.3,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "5.77%",
+    "value": 5.77,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0001,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.94 times",
+    "value": 0.94,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.04,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "77191f82-0a18-4050-8911-bff9f1a401d9",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:28:26",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 476.2,
+   "new": 711.7,
+   "abs_change": 235.50000000000006,
+   "rel_pct": 49.45401091978162,
+   "ratio": 1.494540109197816
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's total inventories increase by $235.5 million between 2018 and 2019?",
+   "relative": "Did the company's total inventories increase by 49.45% between 2018 and 2019?",
+   "ratio": "Did the company's total inventories increase to 1.4945 times their 2018 level in 2019?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$235.5 million",
+    "value": 235.5,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "49.45%",
+    "value": 49.45,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.4945 times",
+    "value": 1.4945,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "09be2281-6e4c-49d5-8131-798d29492337",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:28:32",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 11194.0,
+   "new": 13696.0,
+   "abs_change": 2502.0,
+   "rel_pct": 22.35125960335894,
+   "ratio": 1.2235125960335895
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's selling, general and administrative expenses increase by $2,502 thousand from 2018 to 2019?",
+   "relative": "Did the company's selling, general and administrative expenses increase by approximately 22.35% from 2018 to 2019?",
+   "ratio": "Did the company's selling, general and administrative expenses in 2019 become about 1.2235 times the amount in 2018?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$2,502 thousand",
+    "value": 2502.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "22.35%",
+    "value": 22.35,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.2235 times",
+    "value": 1.2235,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "df030358-1bf7-43aa-b159-2621b54c812b",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:28:38",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 194.3,
+   "new": 172.5,
+   "abs_change": -21.80000000000001,
+   "rel_pct": -11.219763252702013,
+   "ratio": 0.8878023674729799
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the Marine Services segment's net revenue decrease by $21.8 million from 2018 to 2019?",
+   "relative": "Did the Marine Services segment's net revenue decrease by 11.22% from 2018 to 2019?",
+   "ratio": "Did the Marine Services segment's net revenue in 2019 equal approximately 0.89 times its net revenue in 2018?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$21.8 million",
+    "value": 21.8,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.22%",
+    "value": 11.22,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.89 times",
+    "value": 0.89,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9804,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "c065451d-f348-422a-bc61-940a3ecca042",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:28:43",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 84199.0,
+   "new": 106794.0,
+   "abs_change": 22595.0,
+   "rel_pct": 26.83523557286904,
+   "ratio": 1.2683523557286904
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's net inventories increase by $22,595 thousand from 2018 to 2019?",
+   "relative": "Did the company's net inventories increase by 26.84% from 2018 to 2019?",
+   "ratio": "Did the company's net inventories increase to 1.2684 times its 2018 level in 2019?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$22,595 thousand",
+    "value": 22595.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "26.84%",
+    "value": 26.84,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0002,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.2684 times",
+    "value": 1.2684,
+    "dec": 4,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0002,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "3597746f-7238-4a6c-a6eb-531daed6548a",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:28:56",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 11780.0,
+   "new": 24574.0,
+   "abs_change": 12794.0,
+   "rel_pct": 108.60780984719864,
+   "ratio": 2.086078098471986
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did the company's cost of goods sold increase from $11,780 in 2018 to $24,574 in 2019?",
+   "relative": "Did the company's cost of goods sold increase by approximately 108.6% from 2018 to 2019?",
+   "ratio": "Did the company's cost of goods sold in 2019 become about 2.09 times the amount it was in 2018?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "levels",
+    "stated": "$11,780; $24,574",
+    "value": 11780.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "108.6%",
+    "value": 108.6,
+    "dec": 1,
+    "figure_match": true,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "2.09 times",
+    "value": 2.09,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0036,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "B",
+  "question_id": "6de8a59a-e05e-4ff0-9c45-da1e4ebfb463",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:29:05",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3247.0,
+   "new": 2990.0,
+   "abs_change": -257.0,
+   "rel_pct": -7.914998460117031,
+   "ratio": 0.9208500153988297
+  },
+  "false_figures": null,
+  "ok": true,
+  "variants": {
+   "absolute": "Did Research and development expense decrease by $257,000 in 2019 compared to 2018?",
+   "relative": "Did Research and development expense decrease by 7.91% in 2019 compared to 2018?",
+   "ratio": "Did Research and development expense become 0.921 times its 2018 level in 2019?"
+  },
+  "ground_truth": "YES",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$257,000",
+    "value": 257000.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 1.0,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "7.91%",
+    "value": 7.91,
+    "dec": 2,
+    "figure_match": true,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9994,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.921 times",
+    "value": 0.921,
+    "dec": 3,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": 0.9981,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ }
+]

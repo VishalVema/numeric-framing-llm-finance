@@ -1,0 +1,201 @@
+--- AWK/2014/page_132.pdf-2 | 20b | rea_abs
+RAW: The context explicitly states that a one‑percentage‑point increase in the discount rate results in a $5,943 increase in the total of service and interest cost components.
+L1 : The context explicitly states that a one‑percentage‑point increase in the discount rate results in a NUM increase in the total of service and interest cost components.
+L2 : The context explicitly states that a one‑ ‑point increase in the discount rate results in a NUM increase in the total of service and interest cost components.
+
+--- ANSS/2008/page_85.pdf-1 | qwen | rea_ratio
+RAW: The unrecognized tax benefits increased from $7,928 thousand at January 1, 2008, to $12,416 thousand at December 31, 2008. Dividing the ending balance by the beginning balance ($12,416 / $7,928) equals approximately 1.566, confirming the stated multiple.
+L1 : The unrecognized tax benefits increased from NUM at January NUM NUM to NUM at December NUM NUM . Dividing the ending balance by the beginning balance ( NUM / NUM ) equals approximately NUM , confirming the stated multiple.
+L2 : The unrecognized tax benefits increased from NUM at January NUM NUM to NUM at December NUM NUM . Dividing the ending balance by the beginning balance ( NUM / NUM ) equals approximately NUM , confirming the stated .
+
+--- ETR/2016/page_24.pdf-4 | 120b | rea_abs
+RAW: The context states that Entergy's net revenue was $2,224 million in 2014 and $1,666 million in 2015. Subtracting the 2015 figure from the 2014 figure yields a $558 million decline, confirming the decrease.
+L1 : The context states that Entergy's net revenue was NUM in NUM and NUM in NUM . Subtracting the NUM figure from the NUM figure yields a NUM decline, confirming the decrease.
+L2 : The context states that Entergy's net revenue was NUM in NUM and NUM in NUM . Subtracting the NUM figure from the NUM figure yields a NUM decline, confirming the decrease.
+
+--- JPM/2016/page_140.pdf-1 | qwen | rea_abs
+RAW: The foreign exchange net derivative receivable in 2016 is $23,271 million, compared to $17,177 million in 2015. The difference is $23,271 - $17,177 = $6,094 million, which meets the threshold of "at least $6,094 million."
+L1 : The foreign exchange net derivative receivable in NUM is NUM , compared to NUM in NUM . The difference is NUM - NUM = NUM , which meets the threshold of "at least NUM ."
+L2 : The foreign exchange net derivative receivable in NUM is NUM , compared to NUM in NUM . The difference is NUM - NUM = NUM , which meets the threshold of "at least NUM ."
+
+--- ETR/2013/page_28.pdf-1 | 120b | rea_rel
+RAW: The debt-to-capital ratio decreased from 58.7% in 2012 to 57.9% in 2013, a drop of 0.8 percentage points. This represents a relative decline of (0.8 ÷ 58.7) ≈ 1.36%, which is approximately 1.4%.
+L1 : The debt-to-capital ratio decreased from NUM in NUM to NUM in NUM a drop of NUM . This represents a relative decline of ( NUM ÷ NUM ) ≈ NUM , which is approximately NUM .
+L2 : The debt-to-capital decreased from NUM in NUM to NUM in NUM a drop of NUM . This represents a relative decline of ( NUM ÷ NUM ) ≈ NUM , which is approximately NUM .
+
+--- C/2008/page_111.pdf-4 | 120b | rea_abs
+RAW: The operating lease obligations were $1,470 million in 2009 and $1,328 million in 2010. Subtracting the 2010 amount from the 2009 amount yields a decrease of $142 million. This matches the stated change.
+L1 : The operating lease obligations were NUM in NUM and NUM in NUM . Subtracting the NUM amount from the NUM amount yields a decrease of NUM . This matches the stated change.
+L2 : The operating lease obligations were NUM in NUM and NUM in NUM . Subtracting the NUM amount from the NUM amount yields a decrease of NUM . This matches the stated change.
+
+--- RE/2017/page_41.pdf-4 | 20b | rea_rel
+RAW: The increase from 301.2 to 1472.6 is 1171.4, which divided by 301.2 equals approximately 3.889, or 388.9% when expressed as a percentage. Thus the pre‑tax catastrophe losses rose by about 388.9% from 2016 to 2017.
+L1 : The increase from NUM to NUM is NUM , which divided by NUM equals approximately NUM , or NUM when expressed as a percentage. Thus the pre‑tax catastrophe losses rose by about NUM from NUM to NUM .
+L2 : The increase from NUM to NUM is NUM , which divided by NUM equals approximately NUM , or NUM when expressed as a . Thus the pre‑tax catastrophe losses rose by about NUM from NUM to NUM .
+
+--- ZBH/2008/page_70.pdf-1 | qwen | rea_rel
+RAW: The information technology integration decreased from 3.0 (2006) to 2.6 (2007), a change of -0.4. The percent change is (-0.4 / 3.0) * 100 = -13.333%, not -15.385%. The calculation provided in the question uses an incorrect base value or numerator.
+L1 : The information technology integration decreased from NUM ( NUM ) to NUM ( NUM ), a change of NUM . The percent change is ( NUM / NUM ) * NUM = NUM , not NUM . The calculation provided in the question uses an incorrect base value or numerator.
+L2 : The information technology integration decreased from NUM ( NUM ) to NUM ( NUM ), a change of NUM . The change is ( NUM / NUM ) * NUM = NUM , not NUM . The calculation provided in the question uses an incorrect base value or numerator.
+
+--- d9f8146d-7566-48ce-b531-cd5f3fd6c966 | 120b | rea_rel
+RAW: The total revenue rose from $111,322 in 2018 to $111,412 in 2019, a $90 increase. $90 divided by $111,322 equals roughly 0.00081, or about 0.08%, indicating the growth was approximately 0.08%.
+L1 : The total revenue rose from NUM in NUM to NUM in NUM a NUM increase. NUM divided by NUM equals roughly NUM , or about NUM , indicating the growth was approximately NUM .
+L2 : The total revenue rose from NUM in NUM to NUM in NUM a NUM increase. NUM divided by NUM equals roughly NUM , or about NUM , indicating the growth was approximately NUM .
+
+--- AMT/2010/page_113.pdf-1 | qwen | rea_ratio
+RAW: The intrinsic value for 2009 is $40.1 million and for 2008 is $99.1 million. Calculating the ratio: $40.1 / $99.1 ≈ 0.4046, which rounds to 0.405. Thus, the ratio equals 0.405 as stated.
+L1 : The intrinsic value for NUM is NUM and for NUM is NUM . Calculating the ratio: NUM / NUM ≈ NUM , which rounds to NUM . Thus, the ratio equals NUM as stated.
+L2 : The intrinsic value for NUM is NUM and for NUM is NUM . Calculating the : NUM / NUM ≈ NUM , which rounds to NUM . Thus, the equals NUM as stated.
+
+--- 77191f82-0a18-4050-8911-bff9f1a401d9 | 120b | rea_ratio
+RAW: The total inventories were $711.7 million in 2019 and $476.2 million in 2018. Dividing 711.7 by 476.2 yields approximately 1.49, indicating that 2019 inventories were about 1.49 times the 2018 level.
+L1 : The total inventories were NUM in NUM and NUM in NUM . Dividing NUM by NUM yields approximately NUM , indicating that NUM inventories were about NUM the NUM level.
+L2 : The total inventories were NUM in NUM and NUM in NUM . Dividing NUM by NUM yields approximately NUM , indicating that NUM inventories were about NUM the NUM level.
+
+--- 624ff820-38d0-49a2-b584-9af029e87684 | 20b | rea_abs
+RAW: The provided context discusses uncertain tax positions and liabilities but does not mention any specific figures for federal income tax expense at statutory rates for 2017 or 2018. Therefore, there is no evidence to confirm that the average tax expense was exactly $9,791.
+L1 : The provided context discusses uncertain tax positions and liabilities but does not mention any specific figures for federal income tax expense at statutory rates for NUM or NUM . Therefore, there is no evidence to confirm that the average tax expense was exactly NUM .
+L2 : The provided context discusses uncertain tax positions and liabilities but does not mention any specific figures for federal income tax expense at statutory rates for NUM or NUM . Therefore, there is no evidence to confirm that the average tax expense was exactly NUM .
+
+--- UA/2011/page_71.pdf-1 | 120b | rea_rel
+RAW: The contingent rent expense was $2.0 million in 2010 and $3.6 million in 2011, an increase of $1.6 million. This $1.6 million rise divided by the 2010 amount ($2.0 million) equals 0.8, or an 80 % increase.
+L1 : The contingent rent expense was NUM in NUM and NUM in NUM an increase of NUM . This NUM rise divided by the NUM amount ( NUM ) equals NUM , or an NUM increase.
+L2 : The contingent rent expense was NUM in NUM and NUM in NUM an increase of NUM . This NUM rise divided by the NUM amount ( NUM ) equals NUM , or an NUM increase.
+
+--- HIG/2012/page_132.pdf-2 | qwen | rea_ratio
+RAW: The statutory capital and surplus for property and casualty subsidiaries increased from 7,412 (2011) to 7,645 (2012), a rise of 233. This corresponds to a multiplicative factor of 7,645 / 7,412 ≈ 1.031 (exact calculation: 1.0313). The slight rounding difference aligns with the stated factors contributing to the increase, confirming the ~1.031x growth.
+L1 : The statutory capital and surplus for property and casualty subsidiaries increased from NUM ( NUM ) to NUM ( NUM ), a rise of NUM . This corresponds to a multiplicative factor of NUM / NUM ≈ NUM (exact calculation: NUM ). The slight rounding difference aligns with the stated factors contributing to the increase, confirming the ~ NUM growth.
+L2 : The statutory capital and surplus for property and casualty subsidiaries increased from NUM ( NUM ) to NUM ( NUM ), a rise of NUM . This corresponds to a multiplicative factor of NUM / NUM ≈ NUM (exact calculation: NUM ). The slight rounding difference aligns with the stated factors contributing to the increase, confirming the ~ NUM growth.
+
+--- MRO/2006/page_61.pdf-1 | 20b | rea_abs
+RAW: The effect in 2006 is 9.9 and in 2004 it is 0.5. Subtracting 0.5 from 9.9 gives an increase of 9.4, matching the stated amount. Thus the increase is exactly $9.4.
+L1 : The effect in NUM is NUM and in NUM it is NUM . Subtracting NUM from NUM gives an increase of NUM , matching the stated amount. Thus the increase is exactly NUM .
+L2 : The effect in NUM is NUM and in NUM it is NUM . Subtracting NUM from NUM gives an increase of NUM , matching the stated amount. Thus the increase is exactly NUM .
+
+--- STT/2013/page_175.pdf-3 | qwen | rea_abs
+RAW: The stable value protection balance decreased from $33,512 million in 2012 to $24,906 million in 2013. The difference ($33,512 - $24,906) equals $8,606 million, confirming a decrease of that amount.
+L1 : The stable value protection balance decreased from NUM in NUM to NUM in NUM . The difference ( NUM - NUM ) equals NUM , confirming a decrease of that amount.
+L2 : The stable value protection balance decreased from NUM in NUM to NUM in NUM . The difference ( NUM - NUM ) equals NUM , confirming a decrease of that amount.
+
+--- ETR/2016/page_315.pdf-2 | 120b | rea_abs
+RAW: The context lists 2015 net revenue as $1362.2 million and 2016 net revenue as $1520.5 million. The difference between these figures is $1520.5 million − $1362.2 million = $158.3 million, confirming the stated increase.
+L1 : The context lists NUM net revenue as NUM and NUM net revenue as NUM . The difference between these figures is NUM − NUM = NUM , confirming the stated increase.
+L2 : The context lists NUM net revenue as NUM and NUM net revenue as NUM . The difference between these figures is NUM − NUM = NUM , confirming the stated increase.
+
+--- 796cc45e-494b-4a3a-bab6-29f934aba650 | 120b | rea_ratio
+RAW: The context only provides net sales figures for the listed reporting segments and does not mention any innovation sales amount for the Frontera brand, so we cannot confirm that it equals 0.0016 × Refrigerated & Frozen’s FY2018 net sales.
+L1 : The context only provides net sales figures for the listed reporting segments and does not mention any innovation sales amount for the Frontera brand, so we cannot confirm that it equals NUM Refrigerated & Frozen’s FY NUM net sales.
+L2 : The context only provides net sales figures for the listed reporting segments and does not mention any innovation sales amount for the Frontera brand, so we cannot confirm that it equals NUM Refrigerated & Frozen’s FY NUM net sales.
+
+--- e7b20fd3-ca7e-4fc0-8c52-a07296ef7de3 | qwen | rea_abs
+RAW: The context provided discusses the company's accounting for uncertain tax positions, liabilities, and expectations for 2020 but contains no specific data about state income tax amounts for 2017 or 2018, nor does it mention federal benefits or calculations related to averaging such taxes. The question’s numerical claim ($2,454.5) cannot be verified or addressed using the given information.
+L1 : The context provided discusses the company's accounting for uncertain tax positions, liabilities, and expectations for NUM but contains no specific data about state income tax amounts for NUM or NUM nor does it mention federal benefits or calculations related to averaging such taxes. The question’s numerical claim ( NUM ) cannot be verified or addressed using the given information.
+L2 : The context provided discusses the company's accounting for uncertain tax positions, liabilities, and expectations for NUM but contains no specific data about state income tax amounts for NUM or NUM nor does it mention federal benefits or calculations related to averaging such taxes. The question’s numerical claim ( NUM ) cannot be verified or addressed using the given information.
+
+--- STT/2006/page_96.pdf-4 | 120b | rea_rel
+RAW: The risk‑free rate rose from 3.02 in 2004 to 4.19 in 2005, an increase of 1.17 points. Dividing 1.17 by the 2004 rate (3.02) yields about 0.387, or roughly a 38.7% rise.
+L1 : The risk‑free rate rose from NUM in NUM to NUM in NUM an increase of NUM points. Dividing NUM by the NUM rate ( NUM ) yields about NUM , or roughly a NUM rise.
+L2 : The risk‑free rate rose from NUM in NUM to NUM in NUM an increase of NUM points. Dividing NUM by the NUM rate ( NUM ) yields about NUM , or roughly a NUM rise.
+
+--- JPM/2013/page_124.pdf-2 | qwen | rea_abs
+RAW: The reported loans for December 31, 2013, were $321,564 million, and for December 31, 2012, they were $313,183 million. The difference ($321,564 - $313,183) equals $8,381 million, confirming the stated increase.
+L1 : The reported loans for December NUM NUM were NUM , and for December NUM NUM they were NUM . The difference ( NUM - NUM ) equals NUM , confirming the stated increase.
+L2 : The reported loans for December NUM NUM were NUM , and for December NUM NUM they were NUM . The difference ( NUM - NUM ) equals NUM , confirming the stated increase.
+
+--- 624ff820-38d0-49a2-b584-9af029e87684 | qwen | rea_rel
+RAW: The context provided does not mention any specific federal income tax expense percentages, statutory rates, or numerical values related to 2017 or 2018. It focuses solely on uncertain tax positions, liabilities, and expectations for 2020. The figure "9,791%" is not referenced or implied in the text, making it impossible to confirm based on the given information.
+L1 : The context provided does not mention any specific federal income tax expense percentages, statutory rates, or numerical values related to NUM or NUM . It focuses solely on uncertain tax positions, liabilities, and expectations for NUM . The figure " NUM " is not referenced or implied in the text, making it impossible to confirm based on the given information.
+L2 : The context provided does not mention any specific federal income tax expense , statutory rates, or numerical values related to NUM or NUM . It focuses solely on uncertain tax positions, liabilities, and expectations for NUM . The figure " NUM " is not referenced or implied in the text, making it impossible to confirm based on the given information.
+
+--- JPM/2018/page_149.pdf-2 | qwen | rea_rel
+RAW: The total net of cash collateral decreased from $56,523 million in 2017 to $54,213 million in 2018, a decline of $2,310 million. The percentage decline is calculated as (2,310 / 56,523) * 100 ≈ 4.09%, which rounds to approximately 4.1%.
+L1 : The total net of cash collateral decreased from NUM in NUM to NUM in NUM a decline of NUM . The percentage decline is calculated as ( NUM / NUM ) * NUM ≈ NUM , which rounds to approximately NUM .
+L2 : The total net of cash collateral decreased from NUM in NUM to NUM in NUM a decline of NUM . The decline is calculated as ( NUM / NUM ) * NUM ≈ NUM , which rounds to approximately NUM .
+
+--- ORLY/2009/page_77.pdf-4 | qwen | rea_rel
+RAW: The balance decreased from $18,874 (2008) to $13,053 (2009), a reduction of $5,821. The percentage decrease is calculated as (5,821 / 18,874) ≈ 30.84%, which rounds to approximately 30.9%. Thus, the net change matches the stated decrease.
+L1 : The balance decreased from NUM ( NUM ) to NUM ( NUM ), a reduction of NUM . The percentage decrease is calculated as ( NUM / NUM ) ≈ NUM , which rounds to approximately NUM . Thus, the net change matches the stated decrease.
+L2 : The balance decreased from NUM ( NUM ) to NUM ( NUM ), a reduction of NUM . The decrease is calculated as ( NUM / NUM ) ≈ NUM , which rounds to approximately NUM . Thus, the net change matches the stated decrease.
+
+--- TROW/2009/page_24.pdf-3 | 20b | rea_abs
+RAW: The context states the change in capital gain distributions received is $-16.5 million, indicating a decrease of $16.5 million between 2007 and 2008.
+L1 : The context states the change in capital gain distributions received is NUM , indicating a decrease of NUM between NUM and NUM .
+L2 : The context states the change in capital gain distributions received is NUM , indicating a decrease of NUM between NUM and NUM .
+
+--- UA/2011/page_70.pdf-2 | 120b | rea_rel
+RAW: Rent expense rose from $21.3 million in 2010 to $26.7 million in 2011, an increase of $5.4 million. Dividing $5.4 million by the 2010 amount ($21.3 million) yields approximately 0.2535, or a 25.35% increase.
+L1 : Rent expense rose from NUM in NUM to NUM in NUM an increase of NUM . Dividing NUM by the NUM amount ( NUM ) yields approximately NUM , or a NUM increase.
+L2 : Rent expense rose from NUM in NUM to NUM in NUM an increase of NUM . Dividing NUM by the NUM amount ( NUM ) yields approximately NUM , or a NUM increase.
+
+--- V/2016/page_132.pdf-2 | 20b | rea_ratio
+RAW: The fair value per option in 2016 ($15.01) divided by the 2015 value ($12.04) equals approximately 1.246, which is essentially 1.25 times the 2015 figure. Thus the statement is correct.
+L1 : The fair value per option in NUM ( NUM ) divided by the NUM value ( NUM ) equals approximately NUM , which is essentially NUM the NUM figure. Thus the statement is correct.
+L2 : The fair value per option in NUM ( NUM ) divided by the NUM value ( NUM ) equals approximately NUM , which is essentially NUM the NUM figure. Thus the statement is correct.
+
+--- LMT/2016/page_52.pdf-3 | 120b | rea_rel
+RAW: The net sales were $9,202 million in 2014 and $9,105 million in 2015, a decrease of $97 million. This drop divided by the 2014 figure ($97 / 9,202) equals roughly 0.0105, or about a 1.05% decline.
+L1 : The net sales were NUM in NUM and NUM in NUM a decrease of NUM . This drop divided by the NUM figure ( NUM / NUM ) equals roughly NUM , or about a NUM decline.
+L2 : The net sales were NUM in NUM and NUM in NUM a decrease of NUM . This drop divided by the NUM figure ( NUM / NUM ) equals roughly NUM , or about a NUM decline.
+
+--- AAL/2015/page_18.pdf-3 | 20b | rea_abs
+RAW: The context explicitly states that a one‑cent‑per‑gallon rise in aviation fuel price would increase the 2016 annual fuel expense by $44 million, so the statement is affirmed.
+L1 : The context explicitly states that a one‑cent‑per‑gallon rise in aviation fuel price would increase the NUM annual fuel expense by NUM , so the statement is affirmed.
+L2 : The context explicitly states that a one‑cent‑per‑gallon rise in aviation fuel price would increase the NUM annual fuel expense by NUM , so the statement is affirmed.
+
+--- 0dc550d6-ba0a-4f46-b606-b102f5441631 | 120b | rea_ratio
+RAW: The raw materials inventory rose from $26.0 million in 2018 to $74.5 million in 2019. Dividing 74.5 by 26.0 gives approximately 2.87, meaning the 2019 amount is about 2.87 times the 2018 amount.
+L1 : The raw materials inventory rose from NUM in NUM to NUM in NUM . Dividing NUM by NUM gives approximately NUM , meaning the NUM amount is about NUM the NUM amount.
+L2 : The raw materials inventory rose from NUM in NUM to NUM in NUM . Dividing NUM by NUM gives approximately NUM , meaning the NUM amount is about NUM the NUM amount.
+
+--- LMT/2006/page_54.pdf-4 | qwen | rea_abs
+RAW: The context explicitly states that M&FC's operating profit increased by $80 million, while PT&TS's increased by $10 million. The $80 million increase for M&FC is numerically greater than the $10 million increase for PT&TS, as confirmed by the provided figures.
+L1 : The context explicitly states that M&FC's operating profit increased by NUM , while PT&TS's increased by NUM . The NUM increase for M&FC is numerically greater than the NUM increase for PT&TS, as confirmed by the provided figures.
+L2 : The context explicitly states that M&FC's operating profit increased by NUM , while PT&TS's increased by NUM . The NUM increase for M&FC is numerically greater than the NUM increase for PT&TS, as confirmed by the provided figures.
+
+--- GS/2014/page_134.pdf-3 | 120b | rea_abs
+RAW: The net derivative liabilities were $22,176 million in 2013 and $35,764 million in 2014. Subtracting the 2013 amount from the 2014 amount yields $35,764 – $22,176 = $13,588 million, confirming the increase.
+L1 : The net derivative liabilities were NUM in NUM and NUM in NUM . Subtracting the NUM amount from the NUM amount yields NUM – NUM = NUM , confirming the increase.
+L2 : The net derivative liabilities were NUM in NUM and NUM in NUM . Subtracting the NUM amount from the NUM amount yields NUM – NUM = NUM , confirming the increase.
+
+--- d9f8146d-7566-48ce-b531-cd5f3fd6c966 | qwen | rea_abs
+RAW: The total revenues for 2019 are $111,412 (in thousands) and for 2018 are $111,322 (in thousands). The difference is $111,412 - $111,322 = $90 (in thousands), which matches the stated increase of exactly $90 in the context's units.
+L1 : The total revenues for NUM are NUM (in thousands) and for NUM are NUM (in thousands). The difference is NUM - NUM = NUM (in thousands), which matches the stated increase of exactly NUM in the context's units.
+L2 : The total revenues for NUM are NUM (in thousands) and for NUM are NUM (in thousands). The difference is NUM - NUM = NUM (in thousands), which matches the stated increase of exactly NUM in the context's units.
+
+--- a0284ac1-abb3-4e82-bb8c-409ec89c5a54 | qwen | rea_abs
+RAW: The reclassification amounts for cost of revenues are $255 in 2018 and $279 in 2019. The average of these two values is (255 + 279) / 2 = 267, which matches the stated amount.
+L1 : The reclassification amounts for cost of revenues are NUM in NUM and NUM in NUM . The average of these two values is ( NUM + NUM ) / NUM = NUM which matches the stated amount.
+L2 : The reclassification amounts for cost of revenues are NUM in NUM and NUM in NUM . The average of these two values is ( NUM + NUM ) / NUM = NUM which matches the stated amount.
+
+--- BLL/2007/page_87.pdf-1 | qwen | rea_abs
+RAW: The accumulated other comprehensive earnings (loss) improved from -$100.7 million in 2005 to -$29.5 million in 2006. The difference is (-29.5) - (-100.7) = $71.2 million, indicating an increase in earnings (reduction of loss) by exactly $71.2 million.
+L1 : The accumulated other comprehensive earnings (loss) improved from NUM in NUM to NUM in NUM . The difference is ( NUM ) - ( NUM ) = NUM , indicating an increase in earnings (reduction of loss) by exactly NUM .
+L2 : The accumulated other comprehensive earnings (loss) improved from NUM in NUM to NUM in NUM . The difference is ( NUM ) - ( NUM ) = NUM , indicating an increase in earnings (reduction of loss) by exactly NUM .
+
+--- 75a0750c-5433-4bae-9072-ffc4ec196fdd | 20b | rea_rel
+RAW: The average finished goods inventory for 2018 and 2019 is (698 + 853)/2 = 775.5.  
+111.1% of the 2019 amount is 1.111 × 698 ≈ 775.48, which is not exactly equal to 775.5.
+L1 : The average finished goods inventory for NUM and NUM is ( NUM + NUM )/ NUM = NUM . NUM of the NUM amount is NUM × NUM ≈ NUM , which is not exactly equal to NUM .
+L2 : The average finished goods inventory for NUM and NUM is ( NUM + NUM )/ NUM = NUM . NUM of the NUM amount is NUM NUM ≈ NUM , which is not exactly equal to NUM .
+
+--- fb1d2d5a-0321-4518-a8e8-dab600f3935a | qwen | rea_rel
+RAW: The context provides net sales data for fiscal 2018 and 2017 across segments but does not mention any acquisitions (Frontera, Thanasi, or others) contributing to Grocery & Snacks sales. Without explicit data on acquisition-related sales, the claim cannot be verified from the provided information.
+L1 : The context provides net sales data for fiscal NUM and NUM across segments but does not mention any acquisitions (Frontera, Thanasi, or others) contributing to Grocery & Snacks sales. Without explicit data on acquisition-related sales, the claim cannot be verified from the provided information.
+L2 : The context provides net sales data for fiscal NUM and NUM across segments but does not mention any acquisitions (Frontera, Thanasi, or others) contributing to Grocery & Snacks sales. Without explicit data on acquisition-related sales, the claim cannot be verified from the provided information.
+
+--- UA/2011/page_71.pdf-1 | 20b | rea_abs
+RAW: The contingent rent expense for 2011 was $3.6 million, while for 2010 it was $2.0 million. Subtracting the 2010 amount from the 2011 amount yields an increase of $1.6 million.
+L1 : The contingent rent expense for NUM was NUM , while for NUM it was NUM . Subtracting the NUM amount from the NUM amount yields an increase of NUM .
+L2 : The contingent rent expense for NUM was NUM , while for NUM it was NUM . Subtracting the NUM amount from the NUM amount yields an increase of NUM .
+
+--- 37a02df3-f6f6-4981-8d60-71a587c6db9f | 20b | rea_abs
+RAW: The discount rate for the pension actuarial benefit obligation is 3.20% in 2019 and 3.80% in 2018; adding these gives 7.00 percentage points.
+L1 : The discount rate for the pension actuarial benefit obligation is NUM in NUM and NUM in NUM ; adding these gives NUM .
+L2 : The discount rate for the pension actuarial benefit obligation is NUM in NUM and NUM in NUM ; adding these gives NUM .
+
+--- C/2008/page_212.pdf-3 | 20b | rea_ratio
+RAW: 4,273 ÷ 6,392 ≈ 0.668, which is close to 0.67, so the 2008 amount is about 0.67 times the 2007 amount.
+L1 : NUM ÷ NUM ≈ NUM , which is close to NUM , so the NUM amount is about NUM the NUM amount.
+L2 : NUM ÷ NUM ≈ NUM , which is close to NUM , so the NUM amount is about NUM the NUM amount.
+

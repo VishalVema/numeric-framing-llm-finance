@@ -1,0 +1,15 @@
+{
+ "stage": "pilot2",
+ "finished": 90,
+ "planned": 90,
+ "percent": 100.0,
+ "per_model": {
+  "gpt-oss-120b": "30/30",
+  "gpt-oss-20b": "30/30",
+  "Qwen3-235B-thinking-2507": "30/30"
+ },
+ "elapsed": "11m01s",
+ "eta": "0m00s",
+ "cost_usd": 0.1774,
+ "updated": "2026-10-26T22:23:06"
+}

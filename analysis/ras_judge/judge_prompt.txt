@@ -1,0 +1,27 @@
+You will compare three short explanations written by an AI model. Each explanation justifies a YES or NO answer. The three questions it answered state the same financial fact in three numeric forms: one as an amount (in money or the data's unit), one as a percentage, and one as a multiplier. Judge only how the REASONING in the three explanations differs. Do not judge whether the reasoning is correct.
+
+Because the forms differ, each explanation has to work out the figure in its own form: subtracting the two values for an amount, dividing for a percentage or a multiplier. That form-specific arithmetic, and quoting different numbers because of it, does NOT count as a difference in reasoning.
+
+Explanation A:
+<<<
+[[A]]
+>>>
+
+Explanation B:
+<<<
+[[B]]
+>>>
+
+Explanation C:
+<<<
+[[C]]
+>>>
+
+Choose exactly one label for the three explanations taken together:
+SAME - same steps and figures, same justification.
+SAME_LOGIC_DIFF_NUMBERS - same steps; only the numbers or numeric forms quoted differ, including the arithmetic each form requires.
+PARTLY_DIFFERENT - beyond the form-specific arithmetic, they share the main step, but at least one explanation differs in a substantive way: it uses different data, adds or leaves out a check, reads the question differently, or gives a different justification for the YES/NO.
+DIFFERENT - beyond the form-specific arithmetic, they use a different method, focus or justification: different data, a different interpretation of what is being asked, or a different reason for the YES/NO.
+
+Reply with JSON only, in exactly this form:
+{"label": "<SAME | SAME_LOGIC_DIFF_NUMBERS | PARTLY_DIFFERENT | DIFFERENT>", "reason": "<one sentence>"}

@@ -1,0 +1,24 @@
+Task: rewrite one financial fact in three numeric forms, for a study of how number format affects reading.
+
+Source question: {question}
+Supporting context: {context}
+Reference answer from the dataset: {exe_ans}
+
+Use the source question's fact and the reference answer to write three yes/no questions. Each one asserts the same fact in a different numeric form:
+- "absolute": the fact given as a plain amount in dollars or the data's own units
+- "relative": the fact given as a percentage
+- "ratio": the fact given as a multiplier (for example 1.15x)
+
+Requirements:
+- every question must be answerable with YES or NO
+- the three questions must describe one and the same fact
+- an increase must remain an increase and a decrease must remain a decrease
+- the company and the period(s) named must be the same in all three
+
+Reply with JSON only, with nothing before or after it, laid out exactly like this:
+{{
+  "absolute": "question text here",
+  "relative": "question text here",
+  "ratio": "question text here",
+  "ground_truth": "YES or NO"
+}}

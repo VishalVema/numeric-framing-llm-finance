@@ -1,0 +1,12 @@
+{
+ "stage": "full",
+ "models": [
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b",
+  "qwen/qwen3-235b-a22b-thinking-2507"
+ ],
+ "variants_sha256": "5304540068119c96779c906a75fe435cabec5ac9965b3747cfdd44be4a8c3ce7",
+ "prereg_sha256_at_start": "d3eb0dcbc35ddb45c8ead0feb3a256807bef13ee4ce7f4492d18f956960e334c",
+ "fake": false,
+ "started": "2026-10-26T22:32:31"
+}

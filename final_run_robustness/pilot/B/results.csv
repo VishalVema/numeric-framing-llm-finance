@@ -1,0 +1,19 @@
+﻿condition,question_id,dataset_source,framing_type,model,answer,reasoning,claim_correct,stated,stated_over_true,direction_ok,ground_truth_label
+B,ZBH/2008/page_84.pdf-2,finqa,absolute,qwen/qwen3-235b-a22b,NULL,,FALSE,237.5,25.8152,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,absolute,openai/gpt-oss-20b:free,NULL,,FALSE,237.5,25.8152,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,relative,qwen/qwen3-235b-a22b,NULL,,TRUE,3.9%,1.0068,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,relative,openai/gpt-oss-20b:free,NULL,,TRUE,3.9%,1.0068,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,ratio,qwen/qwen3-235b-a22b,NULL,,TRUE,0.96 times,1.0326,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,ratio,openai/gpt-oss-20b:free,NULL,,TRUE,0.96 times,1.0326,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,qwen/qwen3-235b-a22b,NULL,,TRUE,$235.5 million,1.0,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,openai/gpt-oss-20b:free,NULL,,TRUE,$235.5 million,1.0,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,qwen/qwen3-235b-a22b,NULL,,TRUE,49.45%,0.9999,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,openai/gpt-oss-20b:free,NULL,,TRUE,49.45%,0.9999,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,qwen/qwen3-235b-a22b,NULL,,TRUE,1.49 times,0.9908,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,openai/gpt-oss-20b:free,NULL,,TRUE,1.49 times,0.9908,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,absolute,openai/gpt-oss-120b,YES,"The context reports the weighted average shares outstanding for diluted net earnings per share as 237.5 in 2007 and 228.3 in 2008. Because 228.3 is lower than 237.5, the figure decreased from 2007 to 2008.",FALSE,237.5,25.8152,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,relative,openai/gpt-oss-120b,YES,"The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a drop of 9.2 shares. This change equals (9.2 ÷ 237.5) × 100 ≈ 3.9%, indicating an approximate 3.9% decline.",TRUE,3.9%,1.0068,True,YES
+B,ZBH/2008/page_84.pdf-2,finqa,ratio,openai/gpt-oss-120b,YES,"The 2008 weighted average shares outstanding is 228.3, compared with 237.5 in 2007. Dividing 228.3 by 237.5 gives approximately 0.961, which is essentially 0.96 times the 2007 amount.",TRUE,0.96 times,1.0326,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,openai/gpt-oss-120b,YES,"The total inventories were $711.7 million in 2019 and $476.2 million in 2018. Subtracting the 2018 figure from the 2019 figure gives $711.7 million − $476.2 million = $235.5 million, confirming the increase.",TRUE,$235.5 million,1.0,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,openai/gpt-oss-120b,YES,"Total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $235.5 million. Dividing this increase by the 2018 level (235.5 / 476.2) yields approximately 0.4945, or about a 49.45% rise.",TRUE,49.45%,0.9999,True,YES
+B,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,openai/gpt-oss-120b,YES,"The total inventories increased from $476.2 million in 2018 to $711.7 million in 2019. Dividing $711.7 million by $476.2 million gives approximately 1.49, indicating the inventories grew to roughly 1.49 times their 2018 level.",TRUE,1.49 times,0.9908,True,YES

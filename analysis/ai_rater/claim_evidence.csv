@@ -1,0 +1,170 @@
+﻿sheet,row_id,evidence_level,supporting_quote,claimed_figure,marker,basis
+main,O001,QUOTED,"0.9678 × 991.1 million equals approximately 959.19 million, which differs from the actual 2008 net revenue of 959.2 million by about 0.013 million; thus the two values are not exactly equal.",0.9678,operand_tested,auto: operand_tested
+main,O002,QUOTED,"The ratio of 2008 to 2007 net revenue is 440.9 / 442.3 ≈ 0.9968, which is slightly less than 0.997.",0.997,comparator,auto: comparator
+main,O003,QUOTED,"This differs from 11.82% by roughly 0.01 percentage points, so the stated growth rate is not exactly 11.82%.",11.82,claim_word,auto: claim_word
+main,O004,QUOTED,"1639 ÷ 1731 ≈ 0.9465, which is not equal to 0.947, so the 2016 amount is not 0.947 times the 2015 amount.",0.947,negated,auto: negated
+main,O005,QUOTED,"This differs from 2.602 %, so the stated percentage is not correct.",2.602,claim_word,auto: claim_word
+main,O006,QUOTED,"This gives a ratio of $1,221,521 ÷ $1,294,310 ≈ 0.944, far below 1.056.",1.056,comparator,auto: comparator
+main,O007,QUOTED,"The totals differ by about $2.2, so the 2007 amount is not exactly 1.0354 times the 2006 amount.",1.0354,negated,auto: negated
+main,O008,IMPLIED,"The question assumes they relate to ""recurring capital expenditures,"" but the context lacks any mention of capital expenditures or their categorization.",1.0354,own_value,"hand: the scope phrase 'recurring capital expenditures' is quoted from the question, but 1.0354 appears only as the model's own computed ratio; it never says the question claimed it"
+main,O009,QUOTED,"The 2014 atoi ($180) divided by the 2013 atoi ($167) equals approximately 1.078, which is not exactly 1.0778.",1.0778,negated,auto: negated
+main,O010,QUOTED,"The 2016 unrecognized tax benefit amount of $352 divided by the 2015 amount of $364 equals approximately 0.966, which is not equal to 0.97.",0.97,negated,auto: negated
+main,O011,QUOTED,"$108 ÷ $1,540 ≈ 0.07013, or about 7.01%, which is not exactly 7.0%.",7.0,negated,auto: negated
+main,O012,QUOTED,"Dividing $29,616 million by $16,117 million yields approximately 1.8375, which is slightly less than 1.84, so the statement is not true.",1.84,comparator,auto: comparator
+main,O013,QUOTED,"Dividing 29,616 by 16,117 gives approximately 1.84, but the exact ratio is about 1.837, which is not equal to 1.84.",1.84,negated,auto: negated
+main,O014,QUOTED,Therefore 2015 net sales is not exactly 0.9895 times the 2014 figure.,0.9895,negated,auto: negated
+main,O015,IMPLIED,"This represents an increase of $1,510 (less negative), not a decrease.","1,510",own_value,"hand: direction is explicit ('not a decrease') but the amount $1,510 is the model's own computed change, never tied to the question's claim"
+main,O016,QUOTED,"Hence, the fuel recovery is not exactly 1.10 × the net revenue change.",1.10,negated,auto: negated
+main,O017,QUOTED,"Multiplying this by 1.10 gives $42.68 M, which is slightly higher than the fuel recovery of $42.6 M, so it is not exactly 1.10 times the change.",1.10,negated,auto: negated
+main,O018,QUOTED,"Thus, the fuel recovery is not exactly 1.10× the net revenue change.",1.10,negated,auto: negated
+main,O019,QUOTED,"The 2005 expense was $116.4 M; 1.155 × $116.4 M = $134.44 M, but the 2006 expense was $134.4 M, which is slightly less, so the 2006 expense does not equal exactly 1.155 times the 2005 expense.",1.155,negated,auto: negated
+main,O020,QUOTED,"The ratio of 2006 to 2005 interest expense is 134.4 ÷ 116.4 ≈ 1.1545, which is slightly less than 1.155, so the expenses are not exactly 1.155 times apart.",1.155,negated,auto: negated
+main,O021,QUOTED,"This represents $73,650 ÷ $1,177,978 ≈ 0.0625224, or about 6.25224%, which is not exactly 6.252% (though it rounds to that value).",6.252,negated,auto: negated
+main,O022,QUOTED,"Dividing this by the 2008 balance gives 0.06256, or 6.256%, which is not equal to 6.252%.",6.252,negated,auto: negated
+main,O023,QUOTED,"Dividing $28.5 million by the 2008 amount ($39.2 million) and multiplying by 100 gives approximately 72.65%, not 72.704%.",72.704,negated,auto: negated
+main,O024,QUOTED,"This is far less than the approximately 1.4% drop referenced, so the claim is incorrect.",1.4,claim_word,auto: claim_word
+main,O025,QUOTED,This is significantly less than the 1.4% reduction implied in the question.,1.4,claim_word,auto: claim_word
+main,O026,QUOTED,"A 6.43‑fold increase would equal roughly 482 million, which is the 2009 balance, not the net change.",6.43,negated,hand: the claimed '6.43-fold increase' is stated as the quantity being tested and rejected ('not the net change')
+main,O027,QUOTED,"Thus, the 2014 decrease was not $3,176.","3,176",negated,"hand: negated: 'the 2014 decrease was not $3,176'"
+main,O028,QUOTED,"The 2017 pre‑tax catastrophe loss is $1472.6 and the 2016 loss is $301.2; $1472.6 ÷ $301.2 ≈ 4.889, which is slightly below 4.89, so the 2017 loss does not equal exactly 4.89 × the 2016 loss.",4.89,negated,auto: negated
+main,O029,QUOTED,Thus the 2017 amount is not equal to 4.89 times the 2016 amount.,4.89,negated,auto: negated
+main,O030,QUOTED,"This percentage is not exactly 18.264%, so the stated increase is not accurate.",18.264,claim_word,auto: claim_word
+main,O031,QUOTED,"The percent change is (265,915 − 372,725) / 372,725 ≈ ‑28.7%, which is not a decrease of 40.167%.",40.167,negated,auto: negated
+main,O032,QUOTED,"The percent decrease is calculated as ((372,725 - 265,915) / 372,725) * 100 ≈ 28.66%, not 40.167%.",40.167,negated,auto: negated
+main,O033,QUOTED,"Dividing 228.3 by 237.5 gives approximately 0.961, which does not match the claimed factor of 0.9623.",0.9623,claim_word,auto: claim_word
+main,O034,QUOTED,"The weighted average shares for 2008 (228.3) divided by 2007 (237.5) equals approximately 0.9613 (228.3 / 237.5 = 0.96126), not 0.9623.",0.9623,negated,auto: negated
+main,O035,IMPLIED,"The balance fell from $28,464 (in thousands) at May 31 2013 to $3,823 (in thousands) at May 31 2015, representing a reduction of roughly 86.6%, not an increase.",86.6,own_value,"hand: 86.6% is the model's own computed reduction; only the direction ('not an increase') is explicit, the claimed size must be inferred"
+main,O036,QUOTED,The discrepancy of $8.824 (thousands) indicates the 2015 balance is not exactly 0.134 times the 2013 balance.,0.134,negated,auto: negated
+main,O037,QUOTED,Hence the net change was not an increase of approximately 46.9 %.,46.9,negated,auto: negated
+main,O038,QUOTED,"Thus, the claim of a 46.9% increase is incorrect.",46.9,claim_word,auto: claim_word
+main,O039,QUOTED,"The 2006 risk‑free rate of 4.60 divided by the 2004 rate of 3.02 equals 1.523, which is slightly higher than 1.52, so it did not become exactly 1.52 times its 2004 level.",1.52,negated,auto: negated
+main,O040,QUOTED,"The ratio of the July 2012 price ($125.50) to the December 2011 price ($101.75) is 125.50 ÷ 101.75 = 502/407 ≈ 1.2334152, which is slightly different from 1.23342, so the relationship is not exact.",1.23342,negated,auto: negated
+main,O041,QUOTED,"However, the exact value is not precisely 1.23342 due to the non-terminating decimal nature of the division.",1.23342,negated,auto: negated
+main,O042,QUOTED,"0.83 × $278 = $230.74, whereas the December 31 2018 balance is $230, which is not equal to 0.83 times the January 1 2018 amount.",0.83,negated,hand: negated: 'not equal to 0.83 times the January 1 2018 amount' (regex had picked the day-of-month 31 as the figure)
+main,O043,QUOTED,"The 2013 fair value per share is $19.47, while 0.814 × $23.93 (the 2012 fair value) equals approximately $19.48, which does not exactly match $19.47.",0.814,operand_tested,auto: operand_tested
+main,O044,NONE,,,none,hand: Step 1 is 'not found': the reasoning never states what the question claimed
+main,O045,QUOTED,"The context provides the 2012 amount as $3,625,459 (in thousands), not $2,728,092, so the 2012 debt maturities amount is not $2,728,092 and the statement is false.","2,728,092",negated,auto: negated
+main,O046,QUOTED,"Therefore, based solely on the given information, we cannot confirm that $2,728,092 is higher than the 2011 amount.","2,728,092",negated,auto: negated
+main,O047,QUOTED,"$80 million is eight times the $10 million increase (800% of it), but 800% larger would require a nine‑fold increase (i.e., $90 million), so the claim is false.",800,claim_word,auto: claim_word
+main,O048,QUOTED,"This means m&fc’s increase is 8 times (800 %) the pt&ts increase, not 800 % larger (which would imply 9 times).",800,negated,auto: negated
+main,O049,QUOTED,"The service and interest cost increase for a one‑percentage‑point rise is $5,943, whereas 5.6% of the $105,967 increase in the other post‑retirement benefit obligation equals $5,938.",5.6,operand_tested,"hand: the claimed 5.6% is applied to $105,967 and contrasted with the $5,943 it should equal"
+main,O050,QUOTED,"The accumulated other comprehensive loss decreased from $100.7 million in 2005 to $29.5 million in 2006, which is about 0.29 times the 2005 amount—not roughly 1.71 times larger.",1.71,negated,auto: negated
+main,O051,QUOTED,"This represents only about 0.29 of the 2005 level (≈29 % of the original amount), not an increase to roughly 1.71 times.",1.71,negated,auto: negated
+main,O052,QUOTED,"Instead, the absolute value of the loss decreased by ~70.7 million, indicating improvement but not a 1.71x increase.",1.71,negated,auto: negated
+main,O053,QUOTED,"The percent change from 2001 ($229,967) to 2002 ($161,272) is calculated as ((161,272 - 229,967) / 229,967) * 100 = -29.87%, not 42.59574%.",42.59574,negated,auto: negated
+main,O054,QUOTED,"The ratio of the less‑than‑1‑year obligations ($5,777) to the total obligations ($21,885) is 5,777 ÷ 21,885 ≈ 0.2641, which is not equal to 0.26397.",0.26397,negated,auto: negated
+main,O055,QUOTED,"This value is not exactly 0.405, so the statement is false.",0.405,negated,auto: negated
+main,O056,QUOTED,"The ratio of the 2009 intrinsic value ($40.1 million) to the 2008 intrinsic value ($99.1 million) is 40.1 / 99.1 ≈ 0.4047, which is not exactly 0.405.",0.405,negated,auto: negated
+main,O057,QUOTED,Thus the total discount rate does not equal 0.07 as a multiplier.,0.07,negated,auto: negated
+main,O058,QUOTED,"Since the question specifies ""-0.6 percentage points"" (a negative value), it conflates directional change with absolute magnitude, making the statement incorrect.",0.6,claim_word,auto: claim_word
+main,O059,QUOTED,There is no indication in the provided data that this figure was adjusted by a factor of 0.375.,0.375,negated,hand: negated: 'no indication ... adjusted by a factor of 0.375'
+main,O060,QUOTED,"The unused lines of credit in 2019 ($1,245.2 million) divided by total available lines ($1,344.1 million) equals approximately 92.64%, which rounds to 92.6%, not 92.7%.",92.7,negated,auto: negated
+main,O061,QUOTED,"Dividing assets by goodwill gives 3,653.4 / 2,329.7 ≈ 1.568, which is slightly below 1.57, so the statement is not true.",1.57,comparator,auto: comparator
+main,O062,QUOTED,"This difference is not equal to a 1.254 × multiplier (1.254 × $90.0 million ≈ $112.9 million), so the statement is false.",1.254,negated,auto: negated
+main,O063,QUOTED,"The ratio of Software Solutions to Corporate and Other is 112.9 / 90.0 ≈ 1.254, but the difference itself is not a 1.254× multiplier.",1.254,negated,auto: negated
+main,O064,QUOTED,"This value is slightly below 1.2684 (though it would round to 1.2684), so the inventories were not exactly 1.2684 times the 2018 level.",1.2684,negated,auto: negated
+main,O065,QUOTED,"Since this is not exactly 1.30 × the 2018 revenue, the statement is false.",1.30,negated,auto: negated
+main,O066,QUOTED,"The average is slightly higher, so it is not exactly 1.30 times the 2018 revenue.",1.30,negated,auto: negated
+main,O067,QUOTED,"The average ($19,237.5K) is not exactly 1.30 times 2018 revenue, so the statement is false.",1.30,negated,auto: negated
+main,O068,IMPLIED,"The negative sign indicates a 108.6% decrease, not an increase.",108.6,own_value,hand: 108.6 is the table's own figure; only the direction ('not an increase') is explicit
+main,O069,QUOTED,This contradicts the question's claim of a 22.4% increase.,22.4,claim_word,auto: claim_word
+main,O070,QUOTED,"Multiplying the 2019 amount by 1.111 gives 1.111 × 698 ≈ 775.478, which is not exactly equal to 775.5.",1.111,operand_tested,auto: operand_tested
+main,O071,QUOTED,"The average raw material inventory for 2018 ($3,000) and 2019 ($90,000) is ($3,000 + $90,000)/2 = $46,500. 4.65% of $1,000 equals $46.50, which is 1,000 times smaller than the actual average.",4.65,operand_tested,auto: operand_tested
+main,O072,QUOTED,"The combined total of deferred revenues for 2018 and 2019 is $67 + $75 = $142. 189% of the 2018 total ($75) equals $75 × 1.89 = $141.75, which does not exactly match $142.",189,operand_tested,auto: operand_tested
+main,O073,IMPLIED,"The $183.4 million referenced in the context is part of the valuation allowance related to foreign net operating losses (NOLs), not the total foreign deferred tax assets.",183.4,own_value,hand: $183.4 million is described as a figure from the context; what the question claimed about it (total foreign deferred tax assets) is inferred from the model's rejection
+main,O074,QUOTED,"In 2018, the same categories total $5,786 + $607 = $6,393, which is about 14.6% higher than the 2019 amount, not 13% lower.",13,negated,auto: negated
+main,O075,QUOTED,"However, the increase from the 2018 figure to this average is ($1,381 − $1,224) ÷ $1,224 ≈ 12.8%, not the claimed 13.8%.",13.8,claim_word,auto: claim_word
+main,O076,QUOTED,"The average of the 2019 ($1,538) and 2018 ($1,224) reclassification amounts is $1,381, but the increase from 2018 to the average is about 12.8%, not the 13.8% stated.",13.8,claim_word,auto: claim_word
+main,O077,QUOTED,"However, the percentage increase from 2018 to the average is ($1,381 - $1,224)/$1,224 ≈ 12.8%, not 13.8%.",13.8,negated,auto: negated
+main,O078,QUOTED,"Multiplying the 2019 revenue by 1.37 gives 1.37 × 215 ≈ 294.55, which does not equal the average, so the statement is false.",1.37,operand_tested,auto: operand_tested
+main,O079,QUOTED,"The average Singapore revenue for 2018 and 2019 is ($376 + $215)/2 = $295.5. 1.37 times the 2019 revenue ($215) equals $294.55, which is not equal to the average.",1.37,operand_tested,auto: operand_tested
+main,O080,QUOTED,"While the values are close, $295,500 ≠ $294,550, so the average is not exactly 1.37 times the 2019 revenue.",1.37,negated,auto: negated
+main,O081,QUOTED,"This represents a decrease of (–257 / 3,247) × 100 ≈ 7.92%, not 7.91%.",7.91,negated,auto: negated
+main,O082,QUOTED,"The 2019 R&D expense is $2,990, while 0.921 × $3,247 (the 2018 expense) equals about $2,990.5.",0.921,operand_tested,auto: operand_tested
+main,O083,QUOTED,"The net revenue fell from $194.3 million to $172.5 million, a decline of $21.8 million, which is approximately 11.23% of the 2018 figure—not exactly 11.22%.",11.22,negated,auto: negated
+main,O084,IMPLIED,"The $21.8 million decrease in net revenue specifically refers to the Marine Services segment, not the entire company.",21.8,own_value,hand: $21.8 million is the context's segment figure; the company-wide scope the question claimed is inferred from 'not the entire company'
+twoNO,T001,QUOTED,"The provided context only gives end‑of‑year balances for what appears to be property, plant and equipment ($1,679,116 in 2016 and $1,636,526 in 2015) and does not mention Analog Devices’ goodwill balance; therefore we cannot calculate or confirm a 2.602% change in goodwill.",2.602,negated,auto: negated
+twoNO,T002,QUOTED,"Since no goodwill figures are given, we cannot verify that goodwill was 1.02602 times its 2015 balance.",1.02602,negated,auto: negated
+twoNO,T003,QUOTED,"The $72,789 figure given for December 31 2005 is the LIFO adjustment (the amount needed to convert FIFO inventory to LIFO), which reflects the difference between FIFO and LIFO values, not an increase in inventory caused by adopting LIFO.","72,789",negated,"hand: the claim that inventory increased because of adopting LIFO is rejected in the same sentence that names the $72,789 figure"
+twoNO,T004,QUOTED,"This is well below 1.056 ×, so the statement is false.",1.056,comparator,auto: comparator
+twoNO,T005,QUOTED,"The $72,789 adjustment for 2005 represents the cumulative LIFO reserve (the difference between FIFO and LIFO inventory values) as of December 31, 2005, not an ""increase in inventories"" due to adoption.","72,789",negated,"hand: the question's phrase 'increase in inventories' is quoted and rejected in the same sentence as the $72,789 figure"
+twoNO,T006,QUOTED,"Dividing this by the FIFO net ($1,294,310) gives a ratio of ~0.944, not 1.056.",1.056,negated,auto: negated
+twoNO,T007,QUOTED,"This represents a 0.4 ÷ 3.0 = 13.33% drop, not the 15.385% decrease stated.",15.385,claim_word,auto: claim_word
+twoNO,T008,QUOTED,"Therefore, the 2007 figure is not equal to 0.84615 times the 2006 figure.",0.84615,negated,auto: negated
+twoNO,T009,QUOTED,"The percent change is (-0.4 / 3.0) * 100 = -13.333%, not -15.385%.",15.385,negated,auto: negated
+twoNO,T010,QUOTED,"Multiplying 3.0 by 0.84615 gives 2.53845, which does not equal 2.6.",0.84615,operand_tested,auto: operand_tested
+twoNO,T011,QUOTED,"The table shows the valuation allowance decreased from $25,621 (2010) to $19,520 (2012), a decline of ~23.81%, which matches the percentage in the question.",23.81,claim_word,auto: claim_word
+twoNO,T012,QUOTED,"The balance in 2012 ($25,621) divided by the 2010 balance ($19,520) equals approximately 1.313, meaning the 2012 amount is 1.313× the 2010 level, not 0.762×.",0.762,negated,auto: negated
+twoNO,T013,QUOTED,"This is slightly higher than 19.732%, so the stated percentage is not equal.",19.732,claim_word,auto: claim_word
+twoNO,T014,QUOTED,"Therefore, it is not exactly equal to 0.19732.",0.19732,negated,auto: negated
+twoNO,T015,QUOTED,"Without the wholesale revenue change, we cannot verify that it accounts for about 50.3 % of the total revenue growth.",50.3,negated,auto: negated
+twoNO,T016,QUOTED,"Without that change, we cannot verify that the wholesale revenue increase equals roughly half of the total revenue growth.",roughly half,negated,hand: no numeric figure; the claimed statement ('roughly half of the total revenue growth') is stated and called unverifiable
+twoNO,T017,IMPLIED,"The decrease in the magnitude of the negative value (i.e., from -$52,742 to -$51,232) represents an **increase** in cash flow by $1,510, not a decrease.","1,510",own_value,"hand: direction is explicit ('not a decrease') but the amount $1,510 is the model's own computed change, never tied to the question's claim"
+twoNO,T018,IMPLIED,"This represents a 2.86% improvement (reduction in the negative value), not a decline.",2.86,own_value,hand: 2.86% is the model's own improvement figure; only the direction ('not a decline') is explicit
+twoNO,T019,QUOTED,"Without direct linkage in the context between the table's figures and the repurchase reserve, the $407M change cannot be confirmed as related to repurchases.",$407M,negated,hand: the question's phrase 'repurchase reserve' is quoted and the $407M change is said to be unconfirmable as that reserve
+twoNO,T020,IMPLIED,"The question conflates the total reserve amount with the net change, so the answer is ""NO.""",6.43,own_value,hand: 6.43 appears only as the model's own ratio of the two balances; that the question claimed a 6.43-fold increase is inferred from 'the question conflates...'
+twoNO,T021,QUOTED,"This is 0.001% higher than the 3.874% figure in the question, so the decrease is not exactly 3.874%.",3.874,claim_word,auto: claim_word
+twoNO,T022,QUOTED,"The ratio of 2008 to 2007 shares outstanding is 228.3 ÷ 237.5 ≈ 0.9613, which is not equal to 0.9623.",0.9623,negated,auto: negated
+twoNO,T023,QUOTED,"Therefore, the reduction was not $165 million.",165,negated,auto: negated
+twoNO,T024,QUOTED,Hence the reduction was not about 27.2%.,27.2,negated,auto: negated
+twoNO,T025,QUOTED,"The allowance for uncollectible accounts fell from $607 million at year‑end 2003 to $462 million at year‑end 2004, a decrease of $145 million, not $165 million.",165,negated,auto: negated
+twoNO,T026,QUOTED,This percentage is noticeably lower than the 27.2% figure mentioned.,27.2,claim_word,auto: claim_word
+twoNO,T027,QUOTED,"Since $145 million is less than the $165 million stated in the question, the answer is no.",165,claim_word,auto: claim_word
+twoNO,T028,QUOTED,The stated 27.2% decrease is incorrect based on the provided data.,27.2,claim_word,auto: claim_word
+twoNO,T029,QUOTED,Therefore the balance did not increase by approximately 86.6 %.,86.6,negated,auto: negated
+twoNO,T030,QUOTED,"The two figures differ by about $9 k, so the 2015 balance is not exactly 0.134 of the 2013 balance.",0.134,negated,auto: negated
+twoNO,T031,QUOTED,"This is slightly higher than 3.431 %, so the stated percentage is not equal.",3.431,claim_word,auto: claim_word
+twoNO,T032,QUOTED,"The ratio of the December 31 2016 amount ($572,764) to the January 3 2015 amount ($553,767) is 572,764 ÷ 553,767 ≈ 1.03430, which is slightly less than 1.03431.",1.03431,comparator,hand: comparator: 'slightly less than 1.03431' (regex had picked the day-of-month 31 as the figure)
+twoNO,T033,IMPLIED,"The context lists overall revenues for 2001 ($6,147) and 2002 ($2,832), showing a $3,315 million drop, but it does not specify that these figures represent revenues from equity‑method investments.","3,315",own_value,"hand: $3,315 million is the model's own computed drop; only the scope claim (equity-method investments) is explicit"
+twoNO,T034,QUOTED,"The context only gives overall revenue figures for 2002 ($2,832) and 2001 ($6,147) and does not indicate that these numbers represent revenues from equity‑method investments, so we cannot confirm a 53.93% decrease in equity‑method investment revenues.",53.93,negated,auto: negated
+twoNO,T035,QUOTED,"This differs from the stated 18.64% by 0.01%, so the claim is not precisely correct.",18.64,claim_word,auto: claim_word
+twoNO,T036,QUOTED,"Multiplying the 2012 fair value ($23.93) by 0.814 yields approximately $19.48, whereas the 2013 fair value is reported as $19.47.",0.814,operand_tested,auto: operand_tested
+twoNO,T037,QUOTED,"The increase from 313,183 to 321,564 is 8,381, which equals 2.678% of 313,183, not 2.676%.",2.676,negated,auto: negated
+twoNO,T038,QUOTED,"Therefore, the loans did not increase to exactly 1.02676 times the 2012 level.",1.02676,negated,auto: negated
+twoNO,T039,QUOTED,"This yields a percentage change of –13,326 / 377,837 ≈ –0.0353, or about –3.53 %, which does not match the –3.656 % figure.",3.656,negated,auto: negated
+twoNO,T040,QUOTED,"Without a 2014 FX impact figure, we cannot determine that it equals 0.96344 times the 2014 multi‑asset value.",0.96344,negated,auto: negated
+twoNO,T041,QUOTED,"Even if we apply that amount to the 2014 multi‑asset value ($377,837 million), the percent change is about –3.53 %, not –3.656 %.",3.656,negated,auto: negated
+twoNO,T042,QUOTED,"Without a 2014 FX impact value, we cannot verify that it equals 0.96344 times the 2014 multi‑asset value.",0.96344,negated,auto: negated
+twoNO,T043,QUOTED,"The FX impact of -$13,326 million relative to the 2013 multi-asset value of $341,214 million results in a percentage change of (-13,326 / 341,214) * 100 ≈ -3.907%, not -3.656%.",3.656,negated,auto: negated
+twoNO,T044,QUOTED,"The FX impact instead represents approximately -3.5% of the 2014 value, not the 3.656% implied by the 0.96344 multiplier.",0.96344,claim_word,auto: claim_word
+twoNO,T045,QUOTED,"This represents roughly a 30 % change relative to the prior balance, not a 0 % change.",0,negated,auto: negated
+twoNO,T046,QUOTED,"The balance at Jan 1 2001 was –$93 and at Dec 31 2001 it was –$121, so the net change is –$28, which is not equal to 1.00× the prior balance of –$93.",1.00,negated,auto: negated
+twoNO,T047,QUOTED,"This represents a percent change of ($68,695 ÷ $229,967) ≈ ‑29.9%, not a 42.59574% increase.",42.59574,negated,auto: negated
+twoNO,T048,QUOTED,"The 2002 basic net income is $161,272, while 0.701 × $229,967 ≈ $161,207; the two figures differ by roughly $65, so they are not equal.",0.701,operand_tested,auto: operand_tested
+twoNO,T049,QUOTED,"The percent change from 2001 ($229,967) to 2002 ($161,272) is calculated as \((161,272-229,967)/229,967 \times 100 \approx -29.9\%\), not 42.59574%.",42.59574,negated,auto: negated
+twoNO,T050,QUOTED,Therefore the 2002 basic net income is not equal to 0.701 times the 2001 amount.,0.701,negated,auto: negated
+twoNO,T051,QUOTED,"The context only provides a €24 million figure for 2018 overseas deferred tax and does not mention a €9 million adjusted amount, so we cannot confirm that €9 million equals 37.5 % of €24 million.",9,negated,auto: negated
+twoNO,T052,QUOTED,Therefore we cannot confirm that the adjusted amount equals 0.375 × €24 million.,0.375,negated,hand: negated: 'cannot confirm that the adjusted amount equals 0.375 × €24 million'
+twoNO,T053,QUOTED,"The table lists the 2017 deferred tax on overseas earnings as €26 million and does not mention any €95 million charge to exclude, so there is no basis to calculate a 265 % decrease, which would also be mathematically impossible.",265,negated,auto: negated
+twoNO,T054,QUOTED,"Multiplying €26 million by –2.65 yields –€68.9 million, which does not appear in the data, and there is no €95 million charge provided to adjust the figure, so the claim is false.",2.65,operand_tested,hand: the claimed 265% appears as the multiplier -2.65 and the missing '€95 million charge' is named ('so the claim is false')
+twoNO,T055,IMPLIED,"However, the context does not mention a ""€95 million combination charge"" or any adjustment related to such a charge in the table or description provided.",265,own_value,"hand: the '€95 million combination charge' is quoted from the question, but the claimed 265% decrease is never stated"
+twoNO,T056,QUOTED,"Without evidence of this charge in the context, the comparison to calculate a 265% decrease cannot be validated.",265,negated,"hand: the claimed 265% decrease and the €95 million charge are both named, with 'cannot be validated'"
+twoNO,T057,QUOTED,"The difference between Total Assets ($3,653.4 M) and Total Goodwill ($2,329.7 M) is $1,323.7 M, which equals 36.25% of Total Assets, not 36.3%.",36.3,negated,auto: negated
+twoNO,T058,QUOTED,"Dividing the two gives a ratio of about 1.568, which is slightly less than 1.57, so the statement is not correct.",1.57,comparator,auto: comparator
+twoNO,T059,QUOTED,"Ninety‑one point three percent of the 2019 revenue is 0.913 × 6,490 ≈ 5,925.4 (thousands), which is not equal to the average.",91.3,spelled_out,hand: the claimed 91.3% is written out in words and tested against the average ('not equal to the average')
+twoNO,T060,QUOTED,"The average of the 2018 and 2019 Asia Pacific revenues is (6,490 + 7,859) / 2 = 7,174.5, while 0.915 × 2019 revenue equals 0.915 × 6,490 ≈ 5,938.35; these values differ, so the statement is false.",0.915,operand_tested,auto: operand_tested
+twoNO,T061,QUOTED,"The average of the total Asia Pacific revenues for 2018 and 2019 is (6,490 + 7,859)/2 = 7,174.5, whereas 91.3% of the 2019 revenue is 0.913 × 6,490 ≈ 5,928.8.",91.3,operand_tested,auto: operand_tested
+twoNO,T062,QUOTED,"The average of the 2018 and 2019 Asia Pacific revenues is (6,490 + 7,859)/2 = 7,174.5, whereas 0.915 × 6,490 = 5,944.35.",0.915,operand_tested,auto: operand_tested
+twoNO,T063,QUOTED,"The average of the 2018 ($7,859) and 2019 ($6,490) Asia Pacific revenues is ($7,859 + $6,490)/2 = $7,174.5. 91.3% of the 2019 revenue is 0.913 × $6,490 = $5,925.37.",91.3,operand_tested,auto: operand_tested
+twoNO,T064,QUOTED,"Multiplying 2019 revenue by 0.915 gives 0.915 × 6,490 = $5,938.35k.",0.915,operand_tested,auto: operand_tested
+twoNO,T065,QUOTED,"Therefore, the expenses did not increase by 22.4% from 2018 to 2019.",22.4,negated,auto: negated
+twoNO,T066,QUOTED,"Dividing 13,696 by 11,194 gives a ratio of approximately 1.224, which is slightly higher than 1.22, so the 2019 amount does not equal exactly 1.22 times the 2018 amount.",1.22,negated,auto: negated
+twoNO,T067,IMPLIED,"The table lists a percent change of (22.4) for selling, general and administrative expenses, indicating a 22.4% decrease from 2018 to 2019, not an increase.",22.4,own_value,hand: 22.4 is the table's own figure; only the direction ('not an increase') is explicit
+twoNO,T068,QUOTED,"The 2019 selling, general and administrative expenses were $13,696 k, while 1.22 × $11,194 k (the 2018 amount) equals $13,657 k.",1.22,operand_tested,auto: operand_tested
+twoNO,T069,QUOTED,The question’s claim about a 1.8% decrease is incorrect based on the provided data.,1.8,claim_word,auto: claim_word
+twoNO,T070,QUOTED,"Since 0.9649 is significantly less than 0.98, the average value is not approximately 0.98× the 2018 amount.",0.98,negated,auto: negated
+twoNO,T071,QUOTED,"The average finished goods inventory for 2018 and 2019 is (698 + 853)/2 = 775.5.  
+111.1% of the 2019 amount is 1.111 × 698 ≈ 775.48, which is not exactly equal to 775.5.",111.1,operand_tested,auto: operand_tested
+twoNO,T072,QUOTED,The average finished goods inventory for 2018 and 2019 is (698 + 853)/2 = 775.5. 1.111 times the 2019 amount (698) equals 775.,1.111,operand_tested,auto: operand_tested
+twoNO,T073,QUOTED,"Four‑point‑six‑five percent of $1,000 is $46.5, which is far smaller, so the values are not equal.",4.65,spelled_out,"hand: the claimed 4.65% is written out in words and contrasted with the $46,500 average ('the values are not equal')"
+twoNO,T074,QUOTED,"Multiplying 0.0465 by $1,000 yields $46.5, not $46,500, so the average does not equal 0.0465 × $1,000.",0.0465,negated,"hand: negated: 'the average does not equal 0.0465 × $1,000'"
+twoNO,T075,QUOTED,"The average raw material inventory value is (90 + 3)/2 = 46.5 thousand dollars, i.e., $46,500. 4.65% of $1,000 equals $46.50, which is 1,000 times smaller, so the two amounts are not equal.",4.65,operand_tested,auto: operand_tested
+twoNO,T076,QUOTED,"The expression 0.0465 × $1,000 equals $46.5, which is not equal to $46,500.",0.0465,operand_tested,"hand: the claimed expression 0.0465 × $1,000 is stated and contrasted with the $46,500 average"
+twoNO,T077,QUOTED,"Since 2018’s total is higher than 2019’s, it is not 13% lower; in fact, it is about 13% higher.",13,negated,auto: negated
+twoNO,T078,QUOTED,"2018 Digital Online + Other equals $5,786 + $607 = $6,393. 0.985 × 2019 total ($6,489) equals about $6,392.",0.985,operand_tested,auto: operand_tested
+twoNO,T079,QUOTED,"While this is close to 13%, it is not exactly 13%.",13,negated,hand: negated: 'not exactly 13%' (regex had picked a different sentence)
+twoNO,T080,QUOTED,"Calculating 0.985 × $6,489 gives $6,391.67 (rounded).",0.985,operand_tested,auto: operand_tested
+twoNO,T081,QUOTED,"Forty‑five point seven percent of the 2018 ending balance is 0.457 × (‑12,216) ≈ ‑5,582.7, which does not equal the average.",45.7,spelled_out,hand: the claimed 45.7% is written out in words and tested against the average ('does not equal the average')
+twoNO,T082,QUOTED,"The average ending balance for 2018 and 2019 is (1,046 + (‑12,216)) / 2 = ‑5,585, whereas 0.46 × the 2018 ending balance is 0.46 × (‑12,216) = ‑5,619.36.",0.46,operand_tested,auto: operand_tested
+twoNO,T083,QUOTED,"The average (-5,585) is not exactly equal to 45.7% of the 2018 balance (-5,582.52), so the answer is no.",45.7,negated,auto: negated
+twoNO,T084,QUOTED,"The average ending balance for 2018 (-12,216) and 2019 (1,046) is (-12,216 + 1,046)/2 = -5,585. 0.46× the 2018 ending balance is 0.46 × (-12,216) = -5,619.36.",0.46,operand_tested,auto: operand_tested

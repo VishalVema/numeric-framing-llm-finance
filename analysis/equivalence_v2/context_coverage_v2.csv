@@ -1,0 +1,201 @@
+﻿question_id,dataset,group,program_or_derivation,n_operands,n_missing,missing_operands,any_missing
+ETR/2008/page_313.pdf-3,finqa,EQUIVALENT,"subtract(959.2, 991.1), divide(#0, 991.1)",3,0,,False
+C/2010/page_272.pdf-1,finqa,NON_EQUIVALENT,"divide(2.5, 1.6), divide(#0, 1.6)",3,0,,False
+IPG/2009/page_89.pdf-3,finqa,EQUIVALENT,"subtract(34.8, 1.2), divide(#0, 34.8), multiply(#1, const_100)",3,0,,False
+CDNS/2018/page_32.pdf-2,finqa,NON_EQUIVALENT,"multiply(1327657, 42.61), divide(#0, const_1000000)",2,0,,False
+GIS/2008/page_83.pdf-1,finqa,EQUIVALENT,"subtract(2309.9, 2303.0)",2,0,,False
+ETR/2008/page_376.pdf-2,finqa,EQUIVALENT,"subtract(440.9, 442.3), divide(#0, 442.3)",3,0,,False
+GS/2014/page_134.pdf-3,finqa,EQUIVALENT,"subtract(35764, 22176)",2,0,,False
+STT/2008/page_116.pdf-1,finqa,EQUIVALENT,"subtract(23.59, 28.37), divide(#0, 28.37)",3,0,,False
+FIS/2016/page_64.pdf-4,finqa,EQUIVALENT,"subtract(1680, 1747), divide(#0, 1747)",3,0,,False
+BKNG/2015/page_38.pdf-2,finqa,EQUIVALENT,"subtract(319.10, 285.37), divide(#0, 285.37)",3,0,,False
+RE/2012/page_31.pdf-4,finqa,EQUIVALENT,"subtract(425.7, 480.2), divide(#0, 480.2)",3,0,,False
+FIS/2016/page_64.pdf-3,finqa,EQUIVALENT,"subtract(1639, 1731), divide(#0, 1731)",3,0,,False
+ADI/2016/page_61.pdf-2,finqa,EQUIVALENT,"subtract(1679116, 1636526), divide(#0, 1636526)",3,0,,False
+UA/2011/page_70.pdf-2,finqa,EQUIVALENT,"subtract(26.7, 21.3), divide(#0, 21.3)",3,0,,False
+LMT/2013/page_89.pdf-1,finqa,EQUIVALENT,"subtract(3859, 4822), divide(#0, 4822)",3,0,,False
+AAP/2006/page_85.pdf-2,finqa,AMBIGUOUS,"divide(72789, 1294310)",2,0,,False
+GS/2013/page_47.pdf-2,finqa,EQUIVALENT,"subtract(32900, 32400), divide(#0, 32400)",3,0,,False
+MA/2010/page_107.pdf-1,finqa,EQUIVALENT,"subtract(180, 192), divide(#0, 192)",3,0,,False
+ZBH/2008/page_70.pdf-1,finqa,EQUIVALENT,"subtract(3.0, 2.6), divide(#0, 2.6)",3,0,,False
+ILMN/2006/page_57.pdf-1,finqa,NON_EQUIVALENT,"divide(5320, 37899)",2,0,,False
+C/2008/page_212.pdf-3,finqa,EQUIVALENT,"subtract(4273, 6392)",2,0,,False
+LMT/2012/page_46.pdf-2,finqa,EQUIVALENT,"subtract(737, 645), divide(#0, 645)",3,0,,False
+ETR/2004/page_216.pdf-4,finqa,EQUIVALENT,"subtract(18854, 3812), divide(#0, 3812)",3,0,,False
+DRE/2008/page_29.pdf-3,finqa,EQUIVALENT,"subtract(85936, 83000), divide(#0, 83000), multiply(#1, const_100)",3,0,,False
+HWM/2015/page_95.pdf-2,finqa,NON_EQUIVALENT,"divide(13, 167), multiply(#0, const_100)",2,0,,False
+CME/2012/page_100.pdf-3,finqa,EQUIVALENT,"subtract(22.7, 21.6), divide(#0, 21.6)",3,0,,False
+AWK/2012/page_118.pdf-3,finqa,EQUIVALENT,"subtract(19520, 25621), divide(#0, 25621)",3,0,,False
+APD/2019/page_53.pdf-2,finqa,EQUIVALENT,"subtract(91.8, 27.6)",2,0,,False
+ETR/2016/page_24.pdf-4,finqa,EQUIVALENT,"subtract(1666, 2224)",2,0,,False
+ETR/2016/page_403.pdf-3,finqa,EQUIVALENT,"subtract(14215, 15794)",2,0,,False
+INTC/2018/page_50.pdf-1,finqa,NON_EQUIVALENT,"divide(11772, 59658)",2,0,,False
+JPM/2010/page_144.pdf-3,finqa,EQUIVALENT,"subtract(59, 82)",2,0,,False
+LMT/2012/page_43.pdf-4,finqa,EQUIVALENT,"subtract(1630, 1498), divide(#0, 1498)",3,0,,False
+C/2008/page_111.pdf-4,finqa,EQUIVALENT,"subtract(1470, 1328), divide(#0, 1328)",3,0,,False
+AES/2017/page_168.pdf-3,finqa,EQUIVALENT,"subtract(352, 364)",2,0,,False
+STT/2013/page_71.pdf-1,finqa,EQUIVALENT,"subtract(3749, 3365), divide(#0, 3365)",3,0,,False
+ADI/2019/page_77.pdf-2,finqa,EQUIVALENT,"subtract(75305, 81444), divide(#0, 81444)",3,0,,False
+ADI/2009/page_59.pdf-2,finqa,NON_EQUIVALENT,"divide(5425, const_1000), subtract(#0, 7.4), divide(#1, 7.4)",3,0,,False
+AON/2014/page_45.pdf-3,finqa,EQUIVALENT,"subtract(1648, 1540), divide(#0, 1540)",3,0,,False
+ETR/2016/page_315.pdf-2,finqa,EQUIVALENT,"subtract(1520.5, 1362.2)",2,0,,False
+C/2009/page_195.pdf-1,finqa,EQUIVALENT,"subtract(29616, 16117), divide(#0, 16117)",3,0,,False
+KIM/2010/page_103.pdf-2,finqa,EQUIVALENT,"subtract(3.16, 5.73), divide(#0, 5.73)",3,0,,False
+MMM/2007/page_39.pdf-2,finqa,EQUIVALENT,"subtract(2547, 2061), divide(#0, 2061)",3,0,,False
+DISCA/2013/page_45.pdf-3,finqa,NON_EQUIVALENT,"subtract(51%, 20%), divide(343, #0)",3,0,,False
+HIG/2012/page_132.pdf-2,finqa,EQUIVALENT,"subtract(7645, 7412)",2,0,,False
+HWM/2016/page_53.pdf-1,finqa,NON_EQUIVALENT,"subtract(1802, 1882), divide(#0, 1882), subtract(7%, #1)",4,0,,False
+JPM/2016/page_140.pdf-1,finqa,EQUIVALENT,"divide(23271, 17177)",2,0,,False
+LMT/2016/page_52.pdf-3,finqa,EQUIVALENT,"subtract(9105, 9202), divide(#0, 9202)",3,0,,False
+EW/2016/page_92.pdf-2,finqa,EQUIVALENT,"subtract(4.0, 4.5), divide(#0, 4.5)",3,0,,False
+GS/2013/page_193.pdf-1,finqa,EQUIVALENT,"subtract(72471, 66977), divide(#0, 66977)",3,0,,False
+ETR/2011/page_377.pdf-2,finqa,NON_EQUIVALENT,"subtract(540.2, 485.1), divide(27.7, #0)",3,0,,False
+ETR/2016/page_324.pdf-1,finqa,EQUIVALENT,"subtract(51232, 52742)",2,0,,False
+STT/2013/page_175.pdf-3,finqa,EQUIVALENT,"subtract(24906, 33512), divide(#0, 33512)",3,0,,False
+V/2016/page_132.pdf-2,finqa,EQUIVALENT,"subtract(15.01, 12.04)",2,0,,False
+CE/2009/page_35.pdf-2,finqa,EQUIVALENT,"subtract(32.03, 24.54), divide(#0, 24.54)",3,0,,False
+SLB/2011/page_41.pdf-1,finqa,NON_EQUIVALENT,"subtract(298, 91), divide(91, #0)",3,0,,False
+ETR/2008/page_356.pdf-2,finqa,NON_EQUIVALENT,"subtract(231.0, 192.2), divide(42.6, #0)",3,0,,False
+BLL/2007/page_75.pdf-2,finqa,EQUIVALENT,"subtract(134.4, 116.4), divide(#0, 116.4)",3,0,,False
+VNO/2010/page_173.pdf-1,finqa,EQUIVALENT,"subtract(1251628, 1177978), divide(#0, 1177978)",3,0,,False
+ETFC/2007/page_135.pdf-1,finqa,EQUIVALENT,"subtract(5.7, 5.2), divide(#0, 5.2)",3,0,,False
+LMT/2016/page_83.pdf-4,finqa,EQUIVALENT,"subtract(299.3, 310.3), divide(#0, 310.3)",3,0,,False
+UNP/2012/page_29.pdf-1,finqa,NON_EQUIVALENT,"subtract(1197, 1167), subtract(14181, 13833), divide(#0, #1)",4,0,,False
+PNC/2009/page_31.pdf-4,finqa,EQUIVALENT,"subtract(.16, 1.94)",2,0,,False
+RCL/2018/page_38.pdf-1,finqa,EQUIVALENT,"subtract(220.72, 176.94), divide(#0, 176.94)",3,0,,False
+REGN/2010/page_72.pdf-3,finqa,EQUIVALENT,"divide(28.5, 39.2)",2,0,,False
+JPM/2018/page_73.pdf-3,finqa,NON_EQUIVALENT,"divide(189.57, 203.07), subtract(const_1, #0), divide(150.27, 157.17), subtract(const_1, #2), subtract(#1, #3)",4,0,,False
+AON/2010/page_55.pdf-2,finqa,EQUIVALENT,"subtract(2111, 1267), divide(#0, 1267)",3,0,,False
+ETR/2013/page_28.pdf-1,finqa,EQUIVALENT,"subtract(58.7, 57.9), divide(#0, 57.9)",3,0,,False
+ORLY/2009/page_77.pdf-4,finqa,EQUIVALENT,"subtract(13053, 18874)",2,0,,False
+JPM/2018/page_149.pdf-2,finqa,EQUIVALENT,"subtract(56523, 54213)",2,0,,False
+ETR/2004/page_20.pdf-2,finqa,EQUIVALENT,"subtract(4214.5, 4209.6), divide(#0, 4209.6)",3,0,,False
+C/2009/page_141.pdf-3,finqa,EQUIVALENT,"subtract(482, 75)",2,0,,False
+AWK/2014/page_122.pdf-3,finqa,NON_EQUIVALENT,"multiply(3176, const_m1), divide(#0, 10379)",2,0,,False
+AMT/2006/page_31.pdf-3,finqa,EQUIVALENT,"subtract(40.38, 38.74), divide(#0, 38.74)",3,0,,False
+IPG/2017/page_49.pdf-2,finqa,EQUIVALENT,"subtract(19.4, 20.1), divide(#0, 20.1)",3,0,,False
+ETR/2008/page_337.pdf-3,finqa,NON_EQUIVALENT,"subtract(486.9, 466.1), divide(4.5, #0)",3,0,,False
+RE/2017/page_41.pdf-4,finqa,EQUIVALENT,"subtract(1472.6, 301.2)",2,0,,False
+VRTX/2006/page_71.pdf-1,finqa,EQUIVALENT,"subtract(761.8, 407.5), divide(#0, 407.5)",3,0,,False
+MRO/2012/page_39.pdf-3,finqa,EQUIVALENT,"subtract(94.15, 79.61), divide(#0, 79.61)",3,0,,False
+VTR/2006/page_88.pdf-4,finqa,EQUIVALENT,"subtract(265915, 372725), divide(#0, 265915)",3,0,,False
+ZBH/2008/page_84.pdf-2,finqa,EQUIVALENT,"subtract(228.3, 237.5), divide(#0, 237.5)",3,0,,False
+STT/2006/page_96.pdf-4,finqa,EQUIVALENT,"subtract(4.19, 3.02), divide(#0, 3.02)",3,0,,False
+CNC/2005/page_39.pdf-1,finqa,EQUIVALENT,"subtract(462, 607), divide(#0, 607)",3,0,,False
+IP/2009/page_38.pdf-1,finqa,EQUIVALENT,"subtract(5.2, 4.1), divide(#0, 5.2)",3,0,,False
+ETR/2016/page_18.pdf-2,finqa,EQUIVALENT,"subtract(1542, 1666)",2,0,,False
+MRO/2009/page_127.pdf-1,finqa,EQUIVALENT,"subtract(1102, 965), divide(#0, 965)",3,0,,False
+GPN/2015/page_80.pdf-2,finqa,EQUIVALENT,"subtract(28464, 3823)",2,0,,False
+GPN/2017/page_88.pdf-2,finqa,EQUIVALENT,"subtract(-3823, -7199)",2,0,,False
+VNO/2006/page_95.pdf-2,finqa,AMBIGUOUS,"multiply(4.19, 3.96)",2,0,,False
+STT/2006/page_96.pdf-1,finqa,EQUIVALENT,"subtract(4.60, 3.02), divide(#0, 3.02)",3,0,,False
+ETR/2008/page_376.pdf-4,finqa,EQUIVALENT,"subtract(440.9, 442.3)",2,0,,False
+AAPL/2008/page_52.pdf-1,finqa,EQUIVALENT,"subtract(24490, 15386)",2,0,,False
+TROW/2009/page_24.pdf-3,finqa,NON_EQUIVALENT,"multiply(16.5, const_m1), divide(#0, 22.1)",2,0,,False
+V/2013/page_110.pdf-1,finqa,EQUIVALENT,"subtract(125.50, 101.75), divide(#0, 101.75)",3,0,,False
+CDNS/2016/page_76.pdf-1,finqa,EQUIVALENT,"subtract(572764, 553767), divide(#0, 553767)",3,0,,False
+AES/2002/page_117.pdf-1,finqa,EQUIVALENT,"subtract(2832, 6147), divide(#0, 6147)",3,0,,False
+GPN/2008/page_92.pdf-2,finqa,EQUIVALENT,"subtract(45, 36), divide(#0, 36)",3,0,,False
+AWK/2018/page_162.pdf-3,finqa,EQUIVALENT,"subtract(230, 278), divide(#0, 278)",3,0,,False
+MSI/2009/page_69.pdf-2,finqa,NON_EQUIVALENT,"multiply(7008, 32%), multiply(7729, 21%), subtract(#0, #1), divide(#2, #1)",4,0,,False
+UA/2011/page_71.pdf-1,finqa,NON_EQUIVALENT,"subtract(3.6, 2.0), divide(#0, 2.0)",3,0,,False
+EW/2013/page_83.pdf-2,finqa,EQUIVALENT,"subtract(19.47, 23.93), divide(#0, 23.93)",3,0,,False
+AAL/2015/page_18.pdf-3,finqa,EQUIVALENT,"divide(44, 6226)",2,0,,False
+RE/2013/page_40.pdf-2,finqa,EQUIVALENT,"subtract(1300.4, 571.1)",2,0,,False
+AAP/2016/page_65.pdf-2,finqa,AMBIGUOUS,"subtract(4174768, 4325868)",2,0,,False
+ETR/2008/page_130.pdf-4,finqa,EQUIVALENT,"subtract(3625459, 897367), divide(#0, 897367)",3,0,,False
+JPM/2013/page_124.pdf-2,finqa,EQUIVALENT,"subtract(321564, 313183), divide(#0, 313183)",3,0,,False
+STT/2009/page_122.pdf-1,finqa,EQUIVALENT,"subtract(375.92, 333.07), divide(#0, 333.07)",3,0,,False
+GIS/2018/page_39.pdf-1,finqa,EQUIVALENT,"subtract(2163.0, 1701.1), divide(#0, 1701.1)",3,0,,False
+ETR/2007/page_36.pdf-3,finqa,EQUIVALENT,"subtract(2.9, 1.6)",2,0,,False
+FRT/2010/page_123.pdf-2,finqa,EQUIVALENT,"divide(1035204, 938087), subtract(#0, const_1)",2,0,,False
+BLK/2014/page_33.pdf-2,finqa,NON_EQUIVALENT,"subtract(377837, 13326), divide(377837, #0), subtract(const_1, #1)",3,0,,False
+LMT/2006/page_54.pdf-4,finqa,NON_EQUIVALENT,"divide(80, 10)",2,0,,False
+MRO/2006/page_61.pdf-1,finqa,EQUIVALENT,"subtract(9.9, 0.5), divide(#0, 0.5)",3,0,,False
+AWK/2014/page_132.pdf-2,finqa,NON_EQUIVALENT,"divide(5943, 105967)",2,0,,False
+ANSS/2008/page_85.pdf-1,finqa,EQUIVALENT,"subtract(12416, 7928), divide(#0, 7928)",3,0,,False
+PNC/2011/page_183.pdf-6,finqa,NON_EQUIVALENT,"subtract(61.68, 56.40), divide(#0, const_2), add(#1, 56.40)",3,0,,False
+MRO/2003/page_65.pdf-1,finqa,EQUIVALENT,"subtract(36.6%, 42.1%)",2,0,,False
+ETR/2011/page_316.pdf-1,finqa,EQUIVALENT,"subtract(886.2, 1043.7), divide(#0, 1043.7)",3,0,,False
+AES/2001/page_86.pdf-1,finqa,EQUIVALENT,"multiply(93, const_m1), subtract(#0, -121)",2,0,,False
+VLO/2012/page_27.pdf-1,finqa,EQUIVALENT,"subtract(108.59, 100.00), divide(#0, 100.00)",3,0,,False
+PNC/2013/page_158.pdf-2,finqa,EQUIVALENT,"subtract(1589, 1511)",2,0,,False
+MAS/2018/page_73.pdf-1,finqa,EQUIVALENT,"subtract(49, 28), divide(#0, 28)",3,0,,False
+BLL/2007/page_87.pdf-1,finqa,NON_EQUIVALENT,"subtract(-29.5, -100.7), divide(#0, 100.7)",3,0,,False
+AON/2007/page_185.pdf-1,finqa,EQUIVALENT,"subtract(275, 317)",2,0,,False
+MA/2009/page_115.pdf-1,finqa,EQUIVALENT,"divide(3369, 3028), subtract(#0, const_1)",2,0,,False
+DRE/2002/page_30.pdf-3,finqa,EQUIVALENT,"subtract(229967, 161272), divide(#0, 161272), multiply(#1, const_100)",3,0,,False
+AAPL/2012/page_38.pdf-2,finqa,EQUIVALENT,"subtract(82.6, 54.3)",2,0,,False
+L/2007/page_213.pdf-1,finqa,EQUIVALENT,"subtract(53, 70)",2,0,,False
+CE/2011/page_17.pdf-3,finqa,EQUIVALENT,"subtract(71, 56), divide(#0, 56)",3,0,,False
+ETR/2007/page_36.pdf-1,finqa,EQUIVALENT,"subtract(156, 111), divide(#0, 111)",3,0,,False
+SWKS/2011/page_112.pdf-2,finqa,EQUIVALENT,"subtract(32136, 19900), divide(#0, 19900)",3,0,,False
+AON/2015/page_77.pdf-3,finqa,EQUIVALENT,"subtract(218, 191)",2,0,,False
+DRE/2012/page_31.pdf-1,finqa,EQUIVALENT,"subtract(46.4, 43.1), divide(#0, 43.1)",3,0,,False
+SWKS/2010/page_105.pdf-3,finqa,EQUIVALENT,"subtract(95.3, 49.5), divide(#0, 49.5)",3,0,,False
+PNC/2012/page_98.pdf-2,finqa,EQUIVALENT,"subtract(100, 90)",2,0,,False
+ETR/2016/page_396.pdf-4,finqa,EQUIVALENT,"subtract(317.2, 293.9), divide(#0, 293.9)",3,0,,False
+CE/2011/page_17.pdf-2,finqa,EQUIVALENT,"subtract(71, 56), divide(#0, 56)",3,0,,False
+RSG/2016/page_69.pdf-2,finqa,EQUIVALENT,"divide(205.2, 316.7)",2,0,,False
+MRO/2011/page_38.pdf-1,finqa,EQUIVALENT,"subtract(95.11, 62.09), divide(#0, 62.09)",3,0,,False
+FIS/2006/page_88.pdf-4,finqa,EQUIVALENT,"subtract(4.9, 5.2), divide(#0, 5.2)",3,0,,False
+LMT/2015/page_106.pdf-3,finqa,EQUIVALENT,"subtract(2240, 2160)",2,0,,False
+IPG/2014/page_37.pdf-2,finqa,EQUIVALENT,"subtract(1732.8, 1662.5), divide(#0, 1662.5)",3,0,,False
+HIG/2004/page_122.pdf-1,finqa,NON_EQUIVALENT,"divide(5777, 21885)",2,0,,False
+CMCSA/2015/page_150.pdf-2,finqa,EQUIVALENT,"subtract(3361, 2972), divide(#0, 2972)",3,0,,False
+PPG/2010/page_45.pdf-2,finqa,NON_EQUIVALENT,"divide(189, 201), multiply(189, #0)",3,0,,False
+AMT/2010/page_113.pdf-1,finqa,EQUIVALENT,"subtract(62.7, 40.1), divide(#0, 40.1)",3,0,,False
+PNC/2009/page_68.pdf-1,finqa,EQUIVALENT,"subtract(117, 41)",2,0,,False
+UNP/2014/page_56.pdf-2,finqa,EQUIVALENT,"divide(21963, 20926)",2,0,,False
+JKHY/2015/page_20.pdf-2,finqa,EQUIVALENT,"subtract(148.10, 136.78), divide(#0, 136.78)",3,0,,False
+GS/2012/page_154.pdf-3,finqa,EQUIVALENT,"subtract(141334, 187789)",2,0,,False
+0dc550d6-ba0a-4f46-b606-b102f5441631,tatqa,EQUIVALENT,74.5-26.0,2,0,,False
+77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,EQUIVALENT,(711.7-476.2)/476.2,3,0,,False
+37a02df3-f6f6-4981-8d60-71a587c6db9f,tatqa,NON_EQUIVALENT,3.20 + 3.80 ,2,0,,False
+dc7bfc5a-cd41-4f16-be0d-7ca2d2b89eac,tatqa,EQUIVALENT,3.20 - 3.80 ,2,0,,False
+e925d7ab-a48c-497f-9f00-29005b315ca2,tatqa,EQUIVALENT,2.50 - 2.50 ,2,0,,False
+b21b7d73-a581-4e3f-8847-58280b20d59a,tatqa,NON_EQUIVALENT,24-15,2,0,,False
+89f44070-0740-42f3-88bb-fa108d0e54c2,tatqa,NON_EQUIVALENT,26-95,2,1,95,True
+0aa035e4-f009-4067-9904-b7d249900f1f,tatqa,NON_EQUIVALENT,"1,344.1-1,137.4",2,1,1137.4,True
+0d92fff4-72fa-4feb-9b9c-d40aa45fd7ac,tatqa,EQUIVALENT,567.2-39.5,2,0,,False
+5a4e7cbc-ee3e-407a-96a6-95d25be8b1a6,tatqa,NON_EQUIVALENT,"3,653.4-2,329.7",2,0,,False
+10614ac9-04ed-4232-804e-24882a9ab1b5,tatqa,EQUIVALENT,112.9-90.0,2,0,,False
+d9f8146d-7566-48ce-b531-cd5f3fd6c966,tatqa,EQUIVALENT,"111,412-111,322",2,0,,False
+3573ba23-bae6-4f8c-a772-831316b7b549,tatqa,NON_EQUIVALENT,"(6,490+ 7,859)/2",2,0,,False
+9c5661de-0551-4e6e-bae8-b5171c27634f,tatqa,EQUIVALENT,"48,938-23,710",2,0,,False
+c065451d-f348-422a-bc61-940a3ecca042,tatqa,EQUIVALENT,"(106,794-84,199)/84,199",3,0,,False
+624ff820-38d0-49a2-b584-9af029e87684,tatqa,NON_EQUIVALENT,"(10,892 + 8,690)/2 ",2,2,10892; 8690,True
+d2bf0ce9-7da4-4764-bc98-69290c3bba56,tatqa,NON_EQUIVALENT,"(8,690 + 11,061)/2 ",2,2,8690; 11061,True
+e7b20fd3-ca7e-4fc0-8c52-a07296ef7de3,tatqa,NON_EQUIVALENT,"(2,244 + 2,665)/2 ",2,2,2244; 2665,True
+b8f9aacd-0cf5-47e9-90d4-66402d89a066,tatqa,EQUIVALENT,"$1,503-$1,848",2,0,,False
+32c76bc1-509e-46c0-b5f4-6aac48c09948,tatqa,NON_EQUIVALENT,"($14,762 + $23,713)/2 ",2,0,,False
+3597746f-7238-4a6c-a6eb-531daed6548a,tatqa,EQUIVALENT,"(24,574 - 11,780)/11,780 ",3,0,,False
+09be2281-6e4c-49d5-8131-798d29492337,tatqa,EQUIVALENT,"(13,696 - 11,194)/11,194 ",3,0,,False
+3c13ce1e-c1f6-4649-93b4-17d4901a1ce4,tatqa,NON_EQUIVALENT,"(2,692+2,790)/2",2,0,,False
+b4e1946b-4ac4-4d54-9560-386497b0c5a8,tatqa,EQUIVALENT,"57,157-57,503",2,0,,False
+8abfdf40-d451-474b-bf1c-c294663462a2,tatqa,EQUIVALENT,31-25,2,0,,False
+da7d5d5e-2bd2-4f2c-bafd-96f13cbcefcc,tatqa,EQUIVALENT,-61-(-53),2,0,,False
+27c35832-3665-49c5-98df-e669b51effaf,tatqa,EQUIVALENT,(-30-(-28))/-28,3,0,,False
+75a0750c-5433-4bae-9072-ffc4ec196fdd,tatqa,NON_EQUIVALENT,(853 + 698)/2 ,2,0,,False
+7d48bdc4-ed4a-492a-9c00-b994ceb53b75,tatqa,NON_EQUIVALENT,(90 + 3)/2 ,2,0,,False
+53474701-aa7d-4a97-a9d2-eebd3a45acfe,tatqa,NON_EQUIVALENT,(110 + 102)/2 ,2,0,,False
+796cc45e-494b-4a3a-bab6-29f934aba650,tatqa,NON_EQUIVALENT,"4.4/2,753.0 ",2,1,4.4,True
+fb1d2d5a-0321-4518-a8e8-dab600f3935a,tatqa,NON_EQUIVALENT,"(8.6+66.5)/$3,287.0 ",3,2,8.6; 66.5,True
+9df9b4f6-3d82-4f91-8dcc-b22584e2fe6f,tatqa,NON_EQUIVALENT,$67+$75,2,0,,False
+0d3a1b7b-890b-455a-b55a-082bb5fe6ceb,tatqa,NON_EQUIVALENT,183.4/197.6,2,0,,False
+7abea844-a63e-4e8b-9181-446f9c66da92,tatqa,EQUIVALENT,"9,328-10,623",2,0,,False
+b8453dd7-40b1-4d57-8168-97a6a687351c,tatqa,EQUIVALENT,"1,582-5,875",2,0,,False
+1cd257c6-d908-49d7-81aa-fdf6ddc24569,tatqa,EQUIVALENT,(462-480),2,0,,False
+fbaeb1fd-f86f-442d-84f0-0cff1d966c89,tatqa,NON_EQUIVALENT,"$4,932+648",2,0,,False
+f4fe1474-4b32-4c22-a68b-2ec977792816,tatqa,NON_EQUIVALENT,"$5,786+607",2,0,,False
+0a4b7003-409c-4c68-8807-127d1f6f816e,tatqa,NON_EQUIVALENT,"[1,046 + (-12,216)] /2",2,0,,False
+a0284ac1-abb3-4e82-bb8c-409ec89c5a54,tatqa,NON_EQUIVALENT,(279+255)/2,2,0,,False
+1fee7f4b-1524-4be9-9a20-ad20999eb7a5,tatqa,NON_EQUIVALENT,"(1,538+1,224)/2",2,0,,False
+2a5ae7fc-83e1-458d-a940-fb8a7be46f84,tatqa,NON_EQUIVALENT,(215+ 376)/2,2,0,,False
+61536c36-8e29-4a92-b8ec-a3481e16d146,tatqa,EQUIVALENT,376-314,2,0,,False
+33ec4884-253e-4a19-9f11-4ad93a5f4730,tatqa,EQUIVALENT,"2,990-3,247",2,0,,False
+6de8a59a-e05e-4ff0-9c45-da1e4ebfb463,tatqa,EQUIVALENT,"(2,990-3,247)/3,247",3,0,,False
+e94e3b01-1ce3-4dba-8aa8-4aaff5af3381,tatqa,NON_EQUIVALENT,"215,196/28,416,512 ",2,1,215196,True
+8f360368-0dea-49a3-8a42-65c50607b265,tatqa,NON_EQUIVALENT,"438,712 /26,269,727 ",2,1,438712,True
+72723b56-7159-4895-a26d-308dd425d6cd,tatqa,NON_EQUIVALENT,"716,661/28,416,512 ",2,1,716661,True
+df030358-1bf7-43aa-b159-2621b54c812b,tatqa,EQUIVALENT,172.5 / 194.3 - 1,2,0,,False

@@ -1,0 +1,233 @@
+[
+ {
+  "condition": "D",
+  "question_id": "SWKS/2010/page_105.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T01:47:07",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 49.5,
+   "new": 95.3,
+   "abs_change": 45.8,
+   "rel_pct": 92.52525252525253,
+   "ratio": 1.9252525252525252
+  },
+  "false_figures": {
+   "fa": "55.0",
+   "fr": "111.0",
+   "fx": "2.11",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 54.959999999999994,
+   "rel_f": 111.03030303030303,
+   "ratio_f": 2.1103030303030303
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in net cash outflows between fiscal year 2009 and fiscal year 2010 equal to $55.0 million?",
+   "relative": "Was the percentage change in net cash outflows between fiscal year 2009 and fiscal year 2010 equal to 111.0%?",
+   "ratio": "Was the ratio of net cash outflows in fiscal year 2010 to fiscal year 2009 equal to 2.11x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$55.0 million",
+    "value": 55.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2009,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "111.0%",
+    "value": 111.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1997,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "2.11x",
+    "value": 2.11,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1997,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "MA/2009/page_115.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T01:47:15",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3028.0,
+   "new": 3369.0,
+   "abs_change": 341.0,
+   "rel_pct": 11.261558784676353,
+   "ratio": 1.1126155878467636
+  },
+  "false_figures": {
+   "fa": "409",
+   "fr": "13.5",
+   "fx": "1.135",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 409.2,
+   "rel_f": 13.513870541611624,
+   "ratio_f": 1.1351387054161164
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the increase in Mastercard's benefit payments from 2011 to 2012 exactly 409 (in thousands)?",
+   "relative": "Did Mastercard's benefit payments grow by exactly 13.5% between 2011 and 2012?",
+   "ratio": "Was the 2012 benefit payment amount 1.135x the 2011 amount for Mastercard?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "409",
+    "value": 409.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1994,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "13.5%",
+    "value": 13.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1988,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.135x",
+    "value": 1.135,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1988,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "09be2281-6e4c-49d5-8131-798d29492337",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T01:47:19",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 11194.0,
+   "new": 13696.0,
+   "abs_change": 2502.0,
+   "rel_pct": 22.35125960335894,
+   "ratio": 1.2235125960335895
+  },
+  "false_figures": {
+   "fa": "3002",
+   "fr": "26.8",
+   "fx": "1.27",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 3002.4,
+   "rel_f": 26.82151152403073,
+   "ratio_f": 1.2682151152403074
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in selling, general and administrative expenses from operations between 2018 and 2019 equal to 3002 (in thousands)?",
+   "relative": "Is the percentage change in selling, general and administrative expenses from operations between 2018 and 2019 equal to 26.8%?",
+   "ratio": "Is the change in selling, general and administrative expenses from operations between 2018 and 2019 equal to a multiplier of 1.27x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "3002",
+    "value": 3002.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1998,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "26.8%",
+    "value": 26.8,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.199,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.27x",
+    "value": 1.27,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.208,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ }
+]

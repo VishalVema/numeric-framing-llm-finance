@@ -1,0 +1,5 @@
+ds_test: 3 triplets to judge, $0.0000 already spent in judge2_ds_test_calls.jsonl
+G001 GAP   try 1: PARTLY_DIFFERENT  (cost 0.0041877, total $0.0042)
+G002 GAP   try 1: PARTLY_DIFFERENT  (cost 0.000482698, total $0.0047)
+G003 GAP   try 1: SAME_LOGIC_DIFF_NUMBERS  (cost 0.00284988, total $0.0075)
+DONE ds_test: total $0.0075

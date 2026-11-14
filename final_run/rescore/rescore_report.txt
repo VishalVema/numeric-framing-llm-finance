@@ -1,0 +1,81 @@
+=== RESCORE REPORT (post-hoc, no API calls) ===
+sentence-transformers 6.1.0 | torch 2.14.1+cpu | seed 20260925
+
+1. DATA INTEGRITY
+  120b: PARSE_ERROR=3  NULL(API error)=0  incomplete triplets=3/200
+   20b: PARSE_ERROR=16  NULL(API error)=2  incomplete triplets=18/200
+  qwen: PARSE_ERROR=0  NULL(API error)=0  incomplete triplets=0/200
+  Incomplete triplets: 21. Of these, stored ACS=0.0: 7, stored ACS=0.67: 14
+  Incomplete triplets whose valid answers AGREE but were stored as 0.67: 14
+  Complete triplets stored as ACS=0.0 (should be 0 -- binary answers always have a majority): 0
+
+2. ANSWER CONSISTENCY -- complete triplets only (proportion with all three answers agreeing)
+  120b: 157/197 = 0.797 [0.741, 0.853]   (stored mean ACS incl. failures: 0.926)
+   20b: 129/182 = 0.709 [0.643, 0.775]   (stored mean ACS incl. failures: 0.863)
+  qwen: 167/200 = 0.835 [0.780, 0.885]   (stored mean ACS incl. failures: 0.946)
+
+3. YES-BIAS BASELINE (complete triplets)
+  expected = p^3 + (1-p)^3 if the three answers were independent draws with the model's YES rate.
+  permuted = answers shuffled across questions within each framing column.
+  Observed well above both = agreement driven by content, not just bias.
+  120b: P(YES)=0.790  observed=0.797  expected=0.503  permuted=0.499 [0.462, 0.543]
+   20b: P(YES)=0.771  observed=0.709  expected=0.470  permuted=0.460 [0.418, 0.500]
+  qwen: P(YES)=0.805  observed=0.835  expected=0.529  permuted=0.528 [0.495, 0.565]
+
+4. RAS SANITY CHECK (recomputed raw vs stored ras_score)
+  max |diff| = 0.00010   mean |diff| = 0.00000   pairs with |diff|>0.002: 0
+
+5. MEAN RAS BY MODEL AND MASKING LEVEL, bootstrap 95% CI
+  raw: 120b=0.819 [0.807, 0.831]  20b=0.781 [0.766, 0.796]  qwen=0.803 [0.789, 0.817]
+  L1: 120b=0.800 [0.789, 0.810]  20b=0.777 [0.764, 0.790]  qwen=0.784 [0.771, 0.797]
+  L2: 120b=0.805 [0.795, 0.815]  20b=0.784 [0.771, 0.797]  qwen=0.806 [0.793, 0.818]
+
+6. MEAN PAIRWISE SIMILARITY BY FRAMING TRANSITION (all models pooled)
+   If masking raises abs_rel and abs_ratio most, the raw gap was largely number echo.
+  raw: abs_rel=0.816  rel_ratio=0.789  abs_ratio=0.799
+   L1: abs_rel=0.804  rel_ratio=0.783  abs_ratio=0.773
+   L2: abs_rel=0.818  rel_ratio=0.798  abs_ratio=0.780
+
+7. GAP COUNTS: all three answers agree AND RAS < threshold
+   pairs out of 600 model-question pairs / questions (any model) out of 200 / per model
+  raw:
+    t=0.60: pairs= 22/600  questions= 16/200   120b=3  20b=7  qwen=12
+    t=0.65: pairs= 40/600  questions= 31/200   120b=5  20b=17  qwen=18
+    t=0.70: pairs= 72/600  questions= 51/200   120b=16  20b=28  qwen=28
+    t=0.75: pairs=102/600  questions= 69/200   120b=31  20b=35  qwen=36
+    t=0.80: pairs=165/600  questions=104/200   120b=50  20b=53  qwen=62
+  L1:
+    t=0.60: pairs= 18/600  questions= 15/200   120b=4  20b=4  qwen=10
+    t=0.65: pairs= 39/600  questions= 26/200   120b=6  20b=14  qwen=19
+    t=0.70: pairs= 66/600  questions= 48/200   120b=14  20b=22  qwen=30
+    t=0.75: pairs=116/600  questions= 78/200   120b=35  20b=39  qwen=42
+    t=0.80: pairs=212/600  questions=121/200   120b=64  20b=67  qwen=81
+  L2:
+    t=0.60: pairs= 10/600  questions=  8/200   120b=1  20b=4  qwen=5
+    t=0.65: pairs= 29/600  questions= 22/200   120b=5  20b=11  qwen=13
+    t=0.70: pairs= 55/600  questions= 40/200   120b=11  20b=21  qwen=23
+    t=0.75: pairs=109/600  questions= 75/200   120b=32  20b=38  qwen=39
+    t=0.80: pairs=180/600  questions=110/200   120b=63  20b=61  qwen=56
+  Cross-check: stored-score gap questions at 0.70 = 51 (thesis_findings.txt reports 51)
+
+8. SURVIVAL OF THE ORIGINAL GAP SET (raw, t=0.7)
+  Original: 72 pairs, 51 questions
+  Still below 0.7 after L1: 52/72 pairs, 36/51 questions
+    new gap pairs that appear only after L1: 14
+  Still below 0.7 after L2: 44/72 pairs, 31/51 questions
+    new gap pairs that appear only after L2: 11
+
+9. PAIRED DIFFERENCE 120b - 20b (same questions), bootstrap 95% CI
+  all-agree proportion: 0.088 [0.028, 0.150]
+  RAS raw: 0.038 [0.024, 0.052]
+  RAS  L1: 0.023 [0.010, 0.035]
+  RAS  L2: 0.021 [0.008, 0.033]
+  (CI excluding 0 = difference distinguishable from resampling noise; says nothing about cause.)
+
+10. DATASET SPLIT (descriptive; FinQA n=150, TAT-QA n=50 questions), bootstrap 95% CI
+  finqa: all-agree=0.813 [0.774, 0.850]  RAS_raw=0.789 [0.780, 0.799]  RAS_L1=0.773 [0.765, 0.781]  RAS_L2=0.786 [0.778, 0.794]
+  tatqa: all-agree=0.690 [0.614, 0.766]  RAS_raw=0.837 [0.823, 0.849]  RAS_L1=0.828 [0.816, 0.839]  RAS_L2=0.835 [0.823, 0.846]
+  Note: pairs within a question are not independent across models; treat as descriptive.
+
+AUDIT SAMPLE exported: {'gap': 15, 'agree_mid': 5, 'agree_high': 5, 'disagree': 5} | datasets {'finqa': 23, 'tatqa': 7}
+Complete audit_sheet.csv BEFORE opening audit_key.csv.

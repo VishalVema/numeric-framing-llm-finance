@@ -1,0 +1,93 @@
+=== RAS LLM-JUDGE AUDIT: REPORT ===
+Pre-registration: analysis/ras_judge/preregistration.md (sections 1-18). No numbers below are typed by hand;
+all are computed by ras_judge_report.py from the saved judge outputs and the author's review file.
+
+Sample: main-run model-question pairs on EQUIVALENT (v2) questions, complete triplets, all three answers agree.
+  GAP (all pairs with RAS < 0.70) 61 | MID (0.70-0.85, random) 30 | HIGH (>= 0.85, random) 30   (seed 20261019)
+Judge 1: google/gemini-4-argon, temperature 0, JSON. PRIMARY = v2 prompt (form-specific arithmetic counts as
+  SAME_LOGIC_DIFF_NUMBERS; prereg §8); SENSITIVITY = v1 prompt (original wording). Judge sees only the 3 texts.
+  valid labels: v2 121/121, v1 121/121 | cost v2 $0.2583, v1 $0.2155
+Judge 2: deepseek/deepseek-v4-pro-0813, v2 prompt: 117/121 valid, cost $0.1034
+Ordinal score: SAME=3, SAME_LOGIC_DIFF_NUMBERS=2, PARTLY_DIFFERENT=1, DIFFERENT=0. D = PARTLY_DIFFERENT or DIFFERENT.
+Bootstrap: 10,000 draws, fresh default_rng(20261019) per statistic, resampling triplets.
+
+--- Decision rules: v2 prompt (PRIMARY) vs v1 prompt (sensitivity), judge 1 ---
+                                              v2 (primary)                      v1 (sensitivity)
+  (a1) GAP share judged D                     8.2% [1.6%, 16.4%]                98.4% [95.1%, 100.0%]
+        (rule: >= 50%)                        NOT met                           met
+  (a2) D share GAP minus HIGH                 4.9% [-5.1%, 14.7%]               1.7% [-4.9%, 10.0%]
+        (rule: > 0, CI excludes 0)            NOT met                           NOT met
+  (a)  HEADLINE SUPPORTED (a1 and a2)         NO                                NO
+  (b)  Spearman RAS vs ordinal score          +0.060 [-0.082, +0.185]           +0.311 [+0.146, +0.465]
+        (n triplets)                          121                               121
+  (c)  GAP share SAME_LOGIC_DIFF_NUMBERS      90.2% [82.0%, 96.7%]              0.0% [0.0%, 0.0%]
+       ((c) is the 'same reasoning, different numbers' case and counts AGAINST the headline)
+  Note: the sample is stratified by RAS, so (b) measures agreement across the sampled RAS range, not the population.
+
+--- Label counts per group (judge 1) ---
+  v2 (primary):               SAME       SLDN  PART_DIFF       DIFF     n
+                  GAP             1         55          5          0    61
+                  MID             0         29          1          0    30
+                  HIGH            0         29          1          0    30
+  v1 (sensitivity):               SAME       SLDN  PART_DIFF       DIFF     n
+                  GAP             1          0         26         34    61
+                  MID             0          1         14         15    30
+                  HIGH            0          1         22          7    30
+
+--- Label counts per answering model (judge 1, v2 primary; all groups) ---
+               SAME       SLDN  PART_DIFF       DIFF     n
+  120b            0         33          2          0    35
+  20b             0         41          1          0    42
+  qwen            1         39          4          0    44
+  by model, GAP only (v2):
+  120b            0         12          2          0    14
+  20b             0         23          1          0    24
+  qwen            1         20          2          0    23
+
+--- Inter-judge check: judge 1 (Gemini, v2) vs judge 2 (DeepSeek, v2) ---
+  triplets labelled by both: 117 of 121 (judge 2 missing: G001, G045, G059, M114; empty replies after hidden reasoning used the whole token limit, twice)
+  exact agreement (4 labels)        62.4% [53.8%, 70.9%]
+  Cohen's kappa (4 labels)          0.127 [0.040, 0.235]
+  binary agreement (D vs not-D)     62.4% [53.8%, 70.9%]
+  Cohen's kappa (binary)            0.117 [0.027, 0.224]
+  judge 2 on its own, same decision rules (descriptive; judge 1 stays primary):
+    GAP share D 43.1% [31.0%, 55.2%] | GAP - HIGH 6.4% [-15.5%, 26.9%] | (a) NO
+  cross-table (rows judge 1, columns judge 2):
+                    SAME       SLDN  PART_DIFF       DIFF
+  SAME                 0          0          1          0
+  SLDN                 0         68         43          0
+  PART_DIFF            0          0          5          0
+  DIFF                 0          0          0          0
+
+--- Author review of judge-1 labels (NOT BLIND: the author saw the judge's label and a plain-English explanation) ---
+  agreed 10/10 with judge 1's label (rows stratified: 5 judged SAME/SLDN, 5 judged PART_DIFF/DIFF; seed 20261021)
+    SAME_SIDE: 5/5
+    DIFF_SIDE: 5/5
+  disagreements: none
+  This is a review, not an independent accuracy estimate; no CI is given for it.
+
+--- 3 example GAP triplets (the first 3 GAP triplets by id, fixed in advance, prereg §4) ---
+  G001 | 3597746f-7238-4a6c-a6eb-531daed6548a | model qwen | RAS 0.6861
+    A (absolute): The cost of goods sold increased from $11,780 (2018) to $24,574 (2019). The absolute increase is calculated as $24,574 - $11,780 = $12,794, which matches the stated value.
+    B (ratio): The 2019 COGS ($24,574) divided by 2018 COGS ($11,780) equals approximately 2.09 (24,574 / 11,780 ≈ 2.086), which matches the stated multiple. The 108.6% increase also confirms the COGS more than doubled.
+    C (relative): The cost of goods sold increased from $11,780,000 in 2018 to $24,574,000 in 2019. The percentage change is calculated as ((24,574 - 11,780) / 11,780) * 100 = 108.6%. Despite the parentheses in the table (which may indicate a negative impact on profitability), the absolute percentage increase in COGS matches the value stated in the question.
+    judge 1 v2: PARTLY_DIFFERENT - All three explanations share the main step of calculating the change from the 2018 and 2019 COGS values, but Explanation B adds a secondary check using the percentage increase and Explanation C adds a justification regarding the parentheses in the source table and scales the figures to millions.
+    judge 1 v1: DIFFERENT - Each explanation uses a different calculation method on the 2018 and 2019 COGS figures: Explanation A calculates the absolute dollar difference, Explanation B calculates the ratio multiple, and Explanation C calculates the percentage change.
+    judge 2:    (no valid reply)
+
+  G002 | 77191f82-0a18-4050-8911-bff9f1a401d9 | model 20b | RAS 0.6303
+    A (relative): The increase from $476.2 million to $711.7 million is $235.5 million, which divided by $476.2 million equals 0.4945, or about 49.45%.
+    B (ratio): 2019 inventories ($711.7 M) divided by 2018 inventories ($476.2 M) equals approximately 1.49, matching the stated factor within a very small margin.
+    C (absolute): The total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $235.5 million. This matches the amount specified in the question.
+    judge 1 v2: SAME_LOGIC_DIFF_NUMBERS - All three explanations use the exact same underlying inventory figures for 2018 and 2019, differing only in the form-specific arithmetic required to verify the percentage, multiplier, or dollar amount.
+    judge 1 v1: PARTLY_DIFFERENT - All three explanations compare the 2018 and 2019 inventory values, but each performs a different mathematical operation—calculating percentage increase in A, a ratio in B, and only the absolute difference in C.
+    judge 2:    PARTLY_DIFFERENT - A and C both compute the absolute increase, while B computes a ratio, so beyond the form-specific arithmetic they focus on different comparisons to justify the answer.
+
+  G003 | 7abea844-a63e-4e8b-9181-446f9c66da92 | model 20b | RAS 0.5768
+    A (relative): The unvested RSUs fell from 10,623 to 9,328, a reduction of 1,295 shares. Dividing 1,295 by the 2018 figure of 10,623 yields about 0.1219, or roughly 12.2%, confirming the approximate decrease.
+    B (absolute): The table lists 10,623 unvested RSUs at December 31, 2018 and 9,328 at December 31, 2019. Subtracting 9,328 from 10,623 yields a decrease of 1,295 units.
+    C (ratio): 9,328 ÷ 10,623 ≈ 0.878, which is very close to 0.88, so the 2019 figure is about 0.88 times the 2018 figure.
+    judge 1 v2: SAME_LOGIC_DIFF_NUMBERS - All three explanations use the exact same two figures (10,623 and 9,328) and differ only in the standard arithmetic required to express the change as a percentage, an absolute amount, or a multiplier.
+    judge 1 v1: DIFFERENT - All three explanations use the same underlying figures, but they perform different calculations: A calculates both the absolute and percentage decrease, B calculates only the absolute decrease, and C calculates the direct ratio between the two years.
+    judge 2:    SAME_LOGIC_DIFF_NUMBERS - Each explanation uses the same underlying comparison of the 2018 and 2019 unvested RSU values, and the differences are only the amount, percentage, or multiplier arithmetic and quoted numbers required by its numeric form.
+

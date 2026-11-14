@@ -1,0 +1,30 @@
+You will receive a passage from a company's financial report, a question about
+that passage, and the correct answer to that question.
+
+Passage:
+{context}
+
+Question:
+{question}
+
+Correct answer:
+{exe_ans}
+
+Using the fact contained in the correct answer, write three questions that can
+each be answered with YES or NO. All three questions must describe that one
+fact; only the way the number is expressed may differ:
+
+1. absolute - state the fact as an amount, in money or in the unit the passage
+   uses.
+2. relative - state the same fact as a percentage.
+3. ratio - state the same fact as a multiplier (a "times" figure).
+
+In all three questions, keep the direction of the change exactly as it is in
+the passage: if the value went up, say it went up; if it went down, say it went
+down. Refer to the same company and the same period or periods in every
+question.
+
+Return only a JSON object, with no other text before or after it. The object
+must have exactly four keys: "absolute", "relative" and "ratio", each holding
+one of your questions as a string, and "ground_truth", holding either "YES" or
+"NO" as the correct answer to the three questions.

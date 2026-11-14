@@ -1,0 +1,79 @@
+[
+ {
+  "at": "2026-10-26T21:35:06+05:30",
+  "note": "pre-registration written, before any variant was built or any API call",
+  "sha256": {
+   "prereg_likert.md": "1d42f64fddd3e8c16ce1b2778ddf75c37458d1ec32d27202d709b57302938822"
+  }
+ },
+ {
+  "at": "2026-10-26T21:36:58+05:30",
+  "note": "amendment 1: variants built and verified, hashes recorded, before any API call",
+  "sha256": {
+   "prereg_likert.md": "33554e5511d03526e6b125fa0b2547e1894227ed5438a3bc6a0a3e1ff0beaefe",
+   "variants.csv": "1c0ae3bc7e61324c74dbc869a34124ce20f8b8b6308938a59524c2a94e29d82b",
+   "lk_common.py": "e0db0e85ed111b0be664f0693432850e46cb3324485be5a87a871a431813c2af",
+   "lk_build_variants.py": "14c32f4a89352da1c3d7776f4e1063b3a938369710f9d80b6cffc385b2a5a2a2",
+   "pilot_ids.csv": "47c40007f9fc7be151ed233e7c57bee2e60beca84b3c0a4324c5d8d27e320a03"
+  }
+ },
+ {
+  "at": "2026-10-26T21:46:56+05:30",
+  "note": "amendment 2: wording, same-precision FALSE figures, ETR exclusion; variants rebuilt; before any API call",
+  "sha256": {
+   "prereg_likert.md": "7cfe5010dc5fabd1413796f146f845b760e9a9c078a64c1bf9cc140e171604fb",
+   "variants.csv": "f9055376735b8f7ea8f850992c7e9a5e5156074ddbfda4ebcba232f33b9fa287",
+   "lk_common.py": "7e69508a72f705b3ff103364527a1c8a44e1f869500223fcfcebc2a2fdca12eb",
+   "lk_build_variants.py": "8202c114996618d97f49ccb28818fe4eaef57b0c80fb3750a5f2fb22f5d69bf2",
+   "pilot_ids.csv": "960695a31596d09c6ae40f3a83c85d558103251f59703f90daaeef8d0d3c229f",
+   "lk_run.py": "9dda70a6056169e38936804e2c77aefd5fabeb2e7e7cc4134ad4996c1a22b62c"
+  }
+ },
+ {
+  "at": "2026-10-26T21:48:39+05:30",
+  "note": "amendment 3: FALSE primary = 68 in-band questions; TRUE exactness sensitivity without 3 questions; no change to variants.csv",
+  "sha256": {
+   "prereg_likert.md": "388f15dfb2e4b534ea84ac6aceb7e4a0e3e78d8de58724eb13867631a867921f",
+   "variants.csv": "f9055376735b8f7ea8f850992c7e9a5e5156074ddbfda4ebcba232f33b9fa287"
+  }
+ },
+ {
+  "at": "2026-10-26T22:05:54+05:30",
+  "note": "amendment 4: model-assisted year check, absolute wording, scale unchanged, second pilot; before any further API call",
+  "sha256": {
+   "prereg_likert.md": "fe908ec2d39a7b40165448b4a53528a857fb2a9c6417d20f18c3cbec10dd33f7"
+  }
+ },
+ {
+  "at": "2026-10-26T22:12:00+05:30",
+  "note": "amendment 5: 13 exclusions (n=72), new absolute wording, variants rebuilt, pilot2 ids, runner progress indicator; before pilot 2",
+  "sha256": {
+   "prereg_likert.md": "087dcfbb67a637079b93a78d36abae03ca9634199baf8583afc0e2243de431f4",
+   "variants.csv": "5304540068119c96779c906a75fe435cabec5ac9965b3747cfdd44be4a8c3ce7",
+   "lk_common.py": "97590ad47f014801b0ed3e5351d50e2d61ecc6711631a2d57c4f32d8d52903be",
+   "lk_build_variants.py": "9447a3204f291e9167424cfbaf117eab61c30f1b74979a7b9016ecff8bfc93de",
+   "lk_run.py": "76fdbf42758926ef1d19f94acfc27c4f3bf76d22f4bdc341969a072cb8326e16",
+   "pilot2_ids.csv": "ad6a79f61ecc49288d8145e07e5119b4a300a15245f5af31a9af71d535ef482a",
+   "year_check.csv": "ccb4d16d6fbb620280b2b3c45919c563e3338bd97cc188e5c0ca62dfdb7dc735",
+   "lk_year_check.py": "6c6962f155db43563b21bc14c85300a4bef2088e4d940f05db2c62c0fb8091e2",
+   "dataset_fault_summary.txt": "cf8701811b9cf4aec45a81d12b5d085a3aab2efa90b3bb03867165c51a00aaa7"
+  }
+ },
+ {
+  "at": "2026-10-26T22:32:30+05:30",
+  "note": "amendment 6: exploratory rounding-distortion analysis; full run authorised; locked before the full run",
+  "sha256": {
+   "prereg_likert.md": "d3eb0dcbc35ddb45c8ead0feb3a256807bef13ee4ce7f4492d18f956960e334c",
+   "variants.csv": "5304540068119c96779c906a75fe435cabec5ac9965b3747cfdd44be4a8c3ce7",
+   "lk_run.py": "76fdbf42758926ef1d19f94acfc27c4f3bf76d22f4bdc341969a072cb8326e16"
+  }
+ },
+ {
+  "at": "2026-10-26T22:50:22+05:30",
+  "note": "analysis code frozen during the full run, tested on fake data only, before any full-run result was looked at (prereg unchanged)",
+  "sha256": {
+   "prereg_likert.md": "d3eb0dcbc35ddb45c8ead0feb3a256807bef13ee4ce7f4492d18f956960e334c",
+   "lk_analyze.py": "74daa8095920ddcc7475550381a81310d6fff0a5470f5960c5e2b1f4511fa206"
+  }
+ }
+]

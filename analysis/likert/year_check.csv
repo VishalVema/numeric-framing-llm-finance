@@ -1,0 +1,86 @@
+﻿question_id,verdict,earlier_value,earlier_period,later_value,later_period,reason
+ETR/2008/page_313.pdf-3,PASS,991.1,2007,959.2,2008,values match the periods; direction and size match the TRUE statement (question names 2008 only; context compares 2008 with 2007)
+STT/2008/page_116.pdf-1,PASS,28.37,2007,23.59,2008,values match the periods; direction and size match the TRUE statement
+FIS/2016/page_64.pdf-4,PASS,1747.0,2015,1680.0,2016,values match the periods; direction and size match the TRUE statement (question names no year; context has only 2015 and 2016)
+BKNG/2015/page_38.pdf-2,PASS,285.37,2014,319.1,2015,values match the periods; direction and size match the TRUE statement
+RE/2012/page_31.pdf-4,PASS,480.2,2011,425.7,2012,values match the periods; direction and size match the TRUE statement
+FIS/2016/page_64.pdf-3,PASS,1731.0,2015,1639.0,2016,values match the periods; direction and size match the TRUE statement
+ADI/2016/page_61.pdf-2,PASS,1636526.0,2015,1679116.0,2016,values match the periods; direction and size match the TRUE statement
+UA/2011/page_70.pdf-2,PASS,21.3,2010,26.7,2011,values match the periods; direction and size match the TRUE statement
+LMT/2013/page_89.pdf-1,PASS,4822.0,2012,3859.0,2013,values match the periods; direction and size match the TRUE statement
+GS/2013/page_47.pdf-2,PASS,32400.0,2012,32900.0,2013,values match the periods; direction and size match the TRUE statement (question names 2013 only)
+MA/2010/page_107.pdf-1,PASS,192.0,2008,180.0,2009,values match the periods; direction and size match the TRUE statement
+ZBH/2008/page_70.pdf-1,FAIL,3.0,2006,2.6,2007,"Context: 2006 = 3.0, 2007 = 2.6, so 2006->2007 is a decrease; the program divides by 2.6 (the 2007 value), so the TRUE statement says 'increased by 0.4'."
+LMT/2012/page_46.pdf-2,PASS,645.0,2011,737.0,2012,values match the periods; direction and size match the TRUE statement (question names 2012 only)
+ETR/2004/page_216.pdf-4,PASS,3812.0,2001,18854.0,2002,"values match the periods; direction and size match the TRUE statement (table linearisation garbled but 2002 = 18854, 2001 = 3812 are labelled)"
+DRE/2008/page_29.pdf-3,PASS,83000.0,2006,85936.0,2007,values match the periods; direction and size match the TRUE statement
+CME/2012/page_100.pdf-3,PASS,21.6,2011,22.7,2012,values match the periods; direction and size match the TRUE statement
+AWK/2012/page_118.pdf-3,PASS,25621.0,January 1 2010,19520.0,December 31 2012,"values match the periods; direction and size match the TRUE statement (garbled table: 25621 is the Jan 1 2010 column, 19520 the Dec 31 2012 balance)"
+LMT/2012/page_43.pdf-4,PASS,1498.0,2010,1630.0,2011,values match the periods; direction and size match the TRUE statement (question names 2011 only)
+C/2008/page_111.pdf-4,FAIL,1470,2009,1328,2010,"Context: 2009 = 1470, 2010 = 1328 (decrease); the program divides by 1328 (2010), so the TRUE statement says 'increased by 142'."
+STT/2013/page_71.pdf-1,PASS,3365.0,2012,3749.0,2013,values match the periods; direction and size match the TRUE statement
+ADI/2019/page_77.pdf-2,PASS,81444.0,2018,75305.0,2019,values match the periods; direction and size match the TRUE statement (question names 2019 only)
+AON/2014/page_45.pdf-3,PASS,1540.0,2013,1648.0,2014,values match the periods; direction and size match the TRUE statement
+C/2009/page_195.pdf-1,PASS,16117.0,2008,29616.0,2009,values match the periods; direction and size match the TRUE statement (values are beginning-of-year allowances)
+KIM/2010/page_103.pdf-2,FAIL,3.16,2009,5.73,2010,Program uses 5.73 (2010) as the base and 3.16 (2009) as the later value: direction reversed; the question's 2009 growth would need the 2008 value (table garbled: 3.82 unlabelled).
+MMM/2007/page_39.pdf-2,PASS,2061.0,2006,2547.0,2007,values match the periods; direction and size match the TRUE statement (net cash used shown as negatives; magnitudes 2061 -> 2547)
+LMT/2016/page_52.pdf-3,PASS,9202.0,2014,9105.0,2015,values match the periods; direction and size match the TRUE statement
+EW/2016/page_92.pdf-2,FAIL,4.5,2017,4.0,2019 (as labelled),"Context labels 4.0 as 2019 (table garbled, no 2018 value shown); the question asks 2017->2018."
+GS/2013/page_193.pdf-1,PASS,66977.0,2012,72471.0,2013,values match the periods; direction and size match the TRUE statement
+STT/2013/page_175.pdf-3,PASS,33512.0,2012,24906.0,2013,values match the periods; direction and size match the TRUE statement
+CE/2009/page_35.pdf-2,PASS,24.54,October 2009,32.03,December 2009,values match the periods; direction and size match the TRUE statement (periods are months; generic period phrase)
+BLL/2007/page_75.pdf-2,PASS,116.4,2005,134.4,2006,values match the periods; direction and size match the TRUE statement
+VNO/2010/page_173.pdf-1,PASS,1177978.0,2008,1251628.0,2009,values match the periods; direction and size match the TRUE statement (garbled table: 1177978 is the Dec 31 2008 column)
+ETFC/2007/page_135.pdf-1,PASS,5.2,2005,5.7,2006,values match the periods; direction and size match the TRUE statement
+LMT/2016/page_83.pdf-4,PASS,310.3,2015,299.3,2016,values match the periods; direction and size match the TRUE statement
+RCL/2018/page_38.pdf-1,PASS,176.94,12/2014,220.72,12/2015,values match the periods; direction and size match the TRUE statement
+AON/2010/page_55.pdf-2,PASS,1267.0,2009,2111.0,2010,values match the periods; direction and size match the TRUE statement
+ETR/2013/page_28.pdf-1,FAIL,58.7,2012,57.9,2013,"Context: 2012 = 58.7%, 2013 = 57.9% (decrease); the program divides by 57.9 (2013), so the TRUE statement says 'increased by 0.8'."
+AMT/2006/page_31.pdf-3,PASS,38.74,Q4 2006 high,40.38,22 Feb 2007 close,values match the periods; direction and size match the TRUE statement (period phrase 'Between 2006 and 2007' is coarse but in the right order)
+IPG/2017/page_49.pdf-2,PASS,20.1,2016,19.4,2017,values match the periods; direction and size match the TRUE statement
+VRTX/2006/page_71.pdf-1,UNCLEAR,407.5,2005,761.8,2006,"Years and direction correct, but the context itself states the change as 'an increase of $354.2 million' while the values give 354.3: the TRUE absolute statement (354.3) contradicts a figure stated in the context."
+MRO/2012/page_39.pdf-3,PASS,79.61,2010,94.15,2012,values match the periods; direction and size match the TRUE statement
+VTR/2006/page_88.pdf-4,FAIL,372725,2009,265915,2010,"Context (garbled table): 2009 = 372725, 2010 = 265915 (decrease); the program divides by 265915 (2010), so the TRUE statement says 'increased'."
+ZBH/2008/page_84.pdf-2,PASS,237.5,2007,228.3,2008,values match the periods; direction and size match the TRUE statement
+STT/2006/page_96.pdf-4,PASS,3.02,2004,4.19,2005,values match the periods; direction and size match the TRUE statement (values are interest RATES: the absolute change is in percentage points)
+CNC/2005/page_39.pdf-1,PASS,607.0,2003,462.0,2004,values match the periods; direction and size match the TRUE statement
+IP/2009/page_38.pdf-1,PASS,5.2,2008,4.1,2009,values match the periods; direction and size match the TRUE statement
+MRO/2009/page_127.pdf-1,PASS,965.0,2008,1102.0,2009,values match the periods; direction and size match the TRUE statement
+STT/2006/page_96.pdf-1,PASS,3.02,2004,4.6,2006,values match the periods; direction and size match the TRUE statement (values are interest RATES: the absolute change is in percentage points)
+V/2013/page_110.pdf-1,PASS,101.75,December 2011,125.5,July 2012,values match the periods; direction and size match the TRUE statement
+CDNS/2016/page_76.pdf-1,PASS,553767.0,January 3 2015,572764.0,December 31 2016,values match the periods; direction and size match the TRUE statement
+AES/2002/page_117.pdf-1,PASS,6147.0,2001,2832.0,2002,values match the periods; direction and size match the TRUE statement
+GPN/2008/page_92.pdf-2,PASS,36.0,2006,45.0,2007,values match the periods; direction and size match the TRUE statement
+AWK/2018/page_162.pdf-3,PASS,278.0,January 1 2018,230.0,December 31 2018,values match the periods; direction and size match the TRUE statement (question names 2018 only)
+EW/2013/page_83.pdf-2,PASS,23.93,2012,19.47,2013,values match the periods; direction and size match the TRUE statement
+ETR/2008/page_130.pdf-4,PASS,897367.0,2011,3625459.0,2012,"values match the periods; direction and size match the TRUE statement (debt maturities due in two different years, compared as a change)"
+JPM/2013/page_124.pdf-2,PASS,313183.0,2012,321564.0,2013,values match the periods; direction and size match the TRUE statement
+STT/2009/page_122.pdf-1,PASS,333.07,2008,375.92,2009,values match the periods; direction and size match the TRUE statement
+GIS/2018/page_39.pdf-1,PASS,1701.1,2017,2163.0,2018,"values match the periods; direction and size match the TRUE statement (context mentions a '$462 million increase', consistent with 461.9)"
+FRT/2010/page_123.pdf-2,PASS,938087.0,2009,1035204.0,2010,"values match the periods; direction and size match the TRUE statement (garbled table, values labelled 2009 and 2010)"
+MRO/2006/page_61.pdf-1,PASS,0.5,2004,9.9,2006,values match the periods; direction and size match the TRUE statement (small base (0.5) gives 1880%)
+ANSS/2008/page_85.pdf-1,PASS,7928.0,January 1 2008,12416.0,December 31 2008,values match the periods; direction and size match the TRUE statement (question names 2008 only)
+ETR/2011/page_316.pdf-1,PASS,1043.7,2010,886.2,2011,values match the periods; direction and size match the TRUE statement
+VLO/2012/page_27.pdf-1,PASS,100.0,12/2007,108.59,12/2012,values match the periods; direction and size match the TRUE statement
+MAS/2018/page_73.pdf-1,PASS,28.0,2017,49.0,2018,values match the periods; direction and size match the TRUE statement (values are PERCENTAGES (asset allocation 28% -> 49%): the absolute change is 21 percentage points)
+MA/2009/page_115.pdf-1,PASS,3028.0,2011,3369.0,2012,values match the periods; direction and size match the TRUE statement (expected future payments)
+DRE/2002/page_30.pdf-3,FAIL,229967,2001,161272,2002,"Context: 2001 = 229967, 2002 = 161272 (decrease); the program divides by 161272 (2002), so the TRUE statement says 'increased by 68695'."
+CE/2011/page_17.pdf-3,PASS,56.0,2009,71.0,2010,values match the periods; direction and size match the TRUE statement
+ETR/2007/page_36.pdf-1,PASS,111.0,2005,156.0,2006,values match the periods; direction and size match the TRUE statement
+SWKS/2011/page_112.pdf-2,PASS,19900.0,October 1 2010,32136.0,September 30 2011,values match the periods; direction and size match the TRUE statement (question names 2011 only)
+DRE/2012/page_31.pdf-1,PASS,43.1,2011,46.4,2012,values match the periods; direction and size match the TRUE statement (question names 2012 only)
+SWKS/2010/page_105.pdf-3,PASS,49.5,2009,95.3,2010,values match the periods; direction and size match the TRUE statement
+ETR/2016/page_396.pdf-4,PASS,293.9,2015,317.2,2016,values match the periods; direction and size match the TRUE statement (question names 2016 only)
+CE/2011/page_17.pdf-2,PASS,56.0,2009,71.0,2010,values match the periods; direction and size match the TRUE statement
+MRO/2011/page_38.pdf-1,PASS,62.09,2009,95.11,2011,values match the periods; direction and size match the TRUE statement ('since 2009': latest year in the context is 2011)
+FIS/2006/page_88.pdf-4,PASS,5.2,2005,4.9,2006,values match the periods; direction and size match the TRUE statement
+IPG/2014/page_37.pdf-2,PASS,1662.5,2013,1732.8,2014,values match the periods; direction and size match the TRUE statement
+CMCSA/2015/page_150.pdf-2,PASS,2972.0,2014,3361.0,2015,values match the periods; direction and size match the TRUE statement
+AMT/2010/page_113.pdf-1,FAIL,99.1,2008,40.1,2009,"Wrong periods: the program uses 40.1 (2009) and 62.7 (2010); the question asks 2008 (99.1) -> 2009 (40.1), a decrease."
+JKHY/2015/page_20.pdf-2,FAIL,100.00,2010,136.78,2011,Wrong periods: the program uses 136.78 (2011) and 148.10 (2012); the question asks 2010 (100.00) -> 2011 (136.78).
+77191f82-0a18-4050-8911-bff9f1a401d9,PASS,476.2,2018,711.7,2019,values match the periods; direction and size match the TRUE statement
+c065451d-f348-422a-bc61-940a3ecca042,PASS,84199.0,2018,106794.0,2019,values match the periods; direction and size match the TRUE statement
+3597746f-7238-4a6c-a6eb-531daed6548a,PASS,11780.0,2018,24574.0,2019,values match the periods; direction and size match the TRUE statement (context change column shows (108.6) for a cost increase)
+09be2281-6e4c-49d5-8131-798d29492337,PASS,11194.0,2018,13696.0,2019,values match the periods; direction and size match the TRUE statement (context change column shows (22.4) for a cost increase)
+6de8a59a-e05e-4ff0-9c45-da1e4ebfb463,PASS,3247.0,2018,2990.0,2019,values match the periods; direction and size match the TRUE statement
+df030358-1bf7-43aa-b159-2621b54c812b,PASS,194.3,2018,172.5,2019,values match the periods; direction and size match the TRUE statement (context states the decrease of $21.8 million)

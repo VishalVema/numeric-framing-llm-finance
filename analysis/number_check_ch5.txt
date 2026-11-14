@@ -1,0 +1,33 @@
+=== Number check: Thesis_Draft_v1.docx, Abstract + Chapter 5, against the report files (21 Oct 2026) ===
+Checked against: final_run/thesis_summary.txt, final_run/rescore/rescore_report.txt,
+analysis/equivalence_v2/equivalence_report_v2.txt, analysis/robustness/robustness_report.txt,
+analysis/ras_judge/ras_judge_report.txt + judge_agreement.txt + *.jsonl, analysis/ai_rater/*, analysis/dataset_split.txt.
+The draft was not modified (SHA-256 1d895064ff07aa44b514969955c4ae907d20d3d32ed16b0cdcf5fe3bc7206777 before and after).
+
+MISMATCHES / NOT TRACEABLE
+1. 5.1 para 2: "the audit cost about US$0.62"
+   Files: three full judge runs $0.5772 (judge_calls 0.2583 + judge_calls_v1 0.2155 + judge2_ds_calls 0.1034);
+   all judge spending incl. pilots, re-pilot, Mistral attempt and tests $0.6539 (pilot_calls_v1.jsonl is a copy of
+   pilot_calls.jsonl and is counted once). Neither is 0.62.
+2. 5.1 para 1: "The cost of the run was between one and two US dollars."
+   No file records the main-run cost; the figure is the CLAUDE.md estimate (~$1-2). Not traceable.
+3. 5.1 para 1: "2 returned an empty result from the API"
+   rescore_report.txt line 6: "NULL(API error)=2" - they were API errors, not empty results.
+4. 5.3 para after Table 5.2: "non-equivalent questions, where flip rates were between about 19% and 28%"
+   equivalence_report_v2.txt (NON_EQUIVALENT | all): 32/151 = 21.2%, 29/147 = 19.7%, 42/152 = 27.6% -> about 20% to 28%.
+5. 5.6 "The exactness effect" para 1 ("rounding figures to the precision used in the source document") and
+   5.8 Implications para 1 ("Rounding figures to the precision of the source document"):
+   condition C (rb_common.py C_RULE) asked for "normal reporting precision (1 decimal place for percentages,
+   2 decimal places for ratios)", not the source document's precision. Not a number, but it misdescribes the condition.
+
+CHECKED AND MATCHING (all other numbers), incl. the derived ones:
+   abstract 29% = 42/145 = 28.97%; "about 10 points" = +0.101; kappa 0.13 = 0.127; 13.9% vs 2.6% (robustness 3b pooled);
+   5.1 runtime 11:32:38 (thesis_summary.txt line 10), 21 = 19 + 2, 1,779, 579/600, 1,440, 10, $2.68;
+   Table 5.1, 5.2, 5.3, 5.4, 5.6, 5.7, 5.8 every cell; "15 to 19 points" = 14.6 / 18.7 / 17.8;
+   "shrank by about a third" = 0.040 -> 0.026 (35%); 0.792 / 0.773 / 0.801 / 0.787; per-model 0.82 / 0.78 / 0.80
+   (rescore line 29: 0.819 / 0.781 / 0.803); 42 of 145, 61/435 = 14.0%, 14 / 24 / 23 by model, 9 NON questions,
+   72 pairs / 51 questions, 45/61 (73.8%), 31/42, 52/72, 18.4% / 16.9% / 13.4%; 8.6 -> 20.3, 13/101 -> 45/101,
+   +11.5 [+5.9, +17.5], 4/153, 106/760, 359/359, 12.5% / 8.3% / 10.3%, 2 of 480; 55 of 61, 5, 29 of 30 (x2), v1 HIGH 29 of 30;
+   examples RAS 0.63 (G002 0.6303) and 0.58 (G003 0.5768, 10th lowest of 121); 117/121, 3 GAP + 1 MID missing, 62.4%,
+   0.127, 0.117, 44 disagreements (43 SLDN->PD, 1 SAME->PD), 43.1% [31.0, 55.2], +6.4 [-15.5, +26.9]; 10/10 review.
+   Not checkable from project files: literature figures (Atta-Duncan 0.851-0.981, Panda 100% -> 79%, Jiang 4%-15%).

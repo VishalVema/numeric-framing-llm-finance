@@ -1,0 +1,58 @@
+=== 1. Answering prompt and settings identical to the main run ===
+  main-run reference: archive/backups/thesis 3 code.zip :: thesis_validation.py, saved (2026, 8, 4, 22, 4) (main run started 2026-08-06 01:05, per final_run/thesis_summary.txt)
+  whole file: main-run copy == 30-Sep pre-patch copy: True
+  OPENROUTER_BASE_URL    main run b35b46d5d94d1edb  current b35b46d5d94d1edb  identical
+  PRIMARY_MODEL          main run 4d14cce913bf6676  current 4d14cce913bf6676  identical
+  RAS_MODEL_NAME         main run 993de620b22c4c12  current 993de620b22c4c12  identical
+  SYSTEM_PROMPT          main run 23ae9b1d9c431017  current 23ae9b1d9c431017  identical
+  _count_numeric_tokens  main run 960342d37795cf39  current 960342d37795cf39  identical
+  _is_suitable_finqa     main run 7151ddfc5944e8e9  current 7151ddfc5944e8e9  identical
+  _is_suitable_tatqa     main run 867b5cfcc42bbe7f  current 867b5cfcc42bbe7f  identical
+  _parse_answer          main run ae502b80ec976102  current ae502b80ec976102  identical
+  build_context          main run 11229df807f3db73  current 11229df807f3db73  identical
+  build_context_tatqa    main run c9f1586cc7793798  current c9f1586cc7793798  identical
+  compute_ras            main run fcd600ea8857248d  current fcd600ea8857248d  identical
+  load_finqa             main run c63428b2708951e6  current c63428b2708951e6  identical
+  load_tatqa             main run f82c9a21ee2cb4a1  current f82c9a21ee2cb4a1  identical
+  query_llm              main run 476d789e404651d2  current 476d789e404651d2  identical
+  settings in query_llm: {'temperature': '0', 'max_tokens': '3500', 'reasoning effort': 'high', 'user message': 'f"Context:\\n{context}\\n\\nQuestion: {question}"'}
+  SYSTEM_PROMPT sha256: 610b514c143f164055bb2aea3f3a109f751a78c27d768f8c5b98223b460e919e
+  rb_run.py answering calls: ['model, q["context"], text, client']  (direct use of tv.query_llm, no own API call: True)
+  rb_run.tv.query_llm is thesis_validation.query_llm: True
+CHECK 1: PASS
+
+=== 2. Templates match recorded hashes; template B exists and is hashed ===
+  template A: 85aa1884e2fa0d5bd68edca811b7ea405567f2026951f8b255df7547785e11ba  recorded in preregistration.md: True
+  template C: ddf2e78d67ce30af7f34cf4e901c70969d6434b34d157d279d470fa67e6957fb  recorded in preregistration.md: True
+  template D: 232c1dafad8164aa5964520477727f506246a1948eebfe62b21f18d936ec3a7f  recorded in preregistration.md: True
+  template B: f78e5a3311f8dc7cbacbbfc3f35c363c738511f293d0d843886c81bc9164b725  recorded: True  (file used verbatim by the runner)
+  rb_common.py (claim checker): 967c1cdf9338493a5dc052d3060d515a2e21642f135850cd6917d96a1a5a60d7  recorded: True
+CHECK 2: PASS
+
+=== 3. Model slugs resolve on OpenRouter ===
+  openai/gpt-oss-120b                      listed: True
+  openai/gpt-oss-20b                       listed: True
+  qwen/qwen3-235b-a22b-thinking-2507       listed: True
+  openai/gpt-oss-120b                      listed: True
+  live call openai/gpt-oss-120b                      HTTP ok, served by: openai/gpt-oss-120b, reply: 'OK'
+  live call openai/gpt-oss-20b                       HTTP ok, served by: openai/gpt-oss-20b, reply: 'OK'
+  live call qwen/qwen3-235b-a22b-thinking-2507       HTTP ok, served by: qwen/qwen3-235b-a22b-thinking-2507, reply: 'OK'
+CHECK 3: PASS
+
+=== 4. Sample: 40 IDs match the saved list and are all EQUIVALENT ===
+  sample_ids.csv sha256 1e0d95a823c7fee565bcda6c9e504de746b50dc849906a2d9ec2fa9bb957f6bb recorded: True | rows 40 unique True
+  groups: {'EQUIVALENT': 40} | datasets: {'finqa': 34, 'tatqa': 6}
+CHECK 4: PASS
+
+=== 5. Generation once per condition and frozen; answering reads only variants.json (offline test) ===
+  first pass: 8 generation calls (4 conditions x 2 questions), 72 answers, every answered text taken from variants.json: True
+  second pass (resume): 0 generation calls, 0 answering calls
+  edited a saved question text, then resumed: detected -> run stopped: C:/Users/rocky/AppData/Local/Temp/claude/e--Thesis-work-topic-3-code-hypothesis-testing/6bbe16cd-254d-4fb9-966
+CHECK 5: PASS
+
+=== 6. test_rb_common.py ===
+  25 claim cases + parsing/template/D checks
+  ALL PASS
+CHECK 6: PASS
+
+SUMMARY: 1:PASS  2:PASS  3:PASS  4:PASS  5:PASS  6:PASS

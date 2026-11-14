@@ -1,0 +1,5 @@
+full_j2: 121 triplets to judge, $0.0000 already spent in judge2_calls.jsonl
+G001 GAP   try 1: INVALID  (cost 0.00458256, total $0.0046)
+G001 GAP   try 2: INVALID  (cost 0.00458256, total $0.0092)
+G002 GAP   try 1: SAME_LOGIC_DIFF_NUMBERS  (cost 0.00362921, total $0.0128)
+G003 GAP   try 1: INVALID  (cost 0.0045506, total $0.0173)

@@ -1,0 +1,17 @@
+=== KEY FINDINGS FOR THESIS ===
+
+Finding 1 -- Signal Confirmation:
+  Numeric framing sensitivity is present but mild across all models (mean ACS ranges from 0.86 to 0.95).
+
+Finding 2 -- Ratio Framing as Primary Disruptor:
+  The transition with the most answer flips (summed across all 3 models) was 'absolute_to_ratio_flip' with 97 flips, compared to 76 absolute->relative, 86 relative->ratio, and 97 absolute->ratio flips overall.
+
+Finding 3 -- Reasoning vs Answer Consistency Gap:
+  In 51 out of 200 questions, at least one model produced the same answer across framings (ACS=1.0) but significantly different reasoning (RAS < 0.70), suggesting hidden reasoning instability not captured by answer-level metrics alone.
+
+Finding 4 -- Dataset Comparison:
+  Mean ACS across all models was 0.92 on FinQA vs 0.87 on TAT-QA -- TAT-QA consistency was lower than FinQA, suggesting the effect generalizes across datasets.
+
+Finding 5 -- Size Effect:
+  Ranked by mean ACS (most to least consistent): qwen3-235b-a22b (0.95), gpt-oss-120b (0.93), gpt-oss-20b:free (0.86).
+  The larger gpt-oss-120b model is more consistent than the smaller gpt-oss-20b:free model, in line with the expectation that scale improves robustness to framing.

@@ -1,0 +1,77 @@
+=== THESIS VALIDATION SUMMARY ===
+
+RUN METADATA:
+  Date: 2026-08-06 01:05:22
+  FinQA source: E:\Thesis work\topic 3 code hypothesis testing\finqa_train_raw.json
+  TAT-QA source: E:\Thesis work\topic 3 code hypothesis testing\dataset_raw
+  Models: openai/gpt-oss-120b, openai/gpt-oss-20b:free, qwen/qwen3-235b-a22b
+  Temperature: 0 (all calls)
+  RAS model: all-MiniLM-L6-v2
+  Total runtime: 11:32:38
+
+EXPERIMENT OVERVIEW
+  Total questions: 200 (150 FinQA + 50 TAT-QA)
+  Total models: 3
+  Total API calls: ~2000
+
+ANSWER CONSISTENCY SCORES (ACS) — by model:
+  openai/gpt-oss-120b:
+    Questions with ACS=1.0 (fully consistent): 157/200
+    Questions with ACS=0.67 (partial):         42/200
+    Questions with ACS=0.0  (inconsistent):    1/200
+    Mean ACS: 0.93
+    Mean ACS on FinQA: 0.93 (n=150)
+    Mean ACS on TAT-QA: 0.90 (n=50)
+  openai/gpt-oss-20b:free:
+    Questions with ACS=1.0 (fully consistent): 129/200
+    Questions with ACS=0.67 (partial):         65/200
+    Questions with ACS=0.0  (inconsistent):    6/200
+    Mean ACS: 0.86
+    Mean ACS on FinQA: 0.88 (n=150)
+    Mean ACS on TAT-QA: 0.81 (n=50)
+  qwen/qwen3-235b-a22b:
+    Questions with ACS=1.0 (fully consistent): 167/200
+    Questions with ACS=0.67 (partial):         33/200
+    Questions with ACS=0.0  (inconsistent):    0/200
+    Mean ACS: 0.95
+    Mean ACS on FinQA: 0.96 (n=150)
+    Mean ACS on TAT-QA: 0.90 (n=50)
+
+REASONING ALIGNMENT SCORES (RAS) — by model:
+  openai/gpt-oss-120b: Mean RAS: 0.82 | Questions with RAS >= 0.85: 87 | < 0.70: 21 | (n=200/200 computable)
+  openai/gpt-oss-20b:free: Mean RAS: 0.78 | Questions with RAS >= 0.85: 59 | < 0.70: 44 | (n=200/200 computable)
+  qwen/qwen3-235b-a22b: Mean RAS: 0.80 | Questions with RAS >= 0.85: 82 | < 0.70: 35 | (n=200/200 computable)
+
+FRAMING FLIP ANALYSIS:
+  Most disruptive transition overall (summed across all 3 models):
+    absolute->relative flips: 76/600
+    relative->ratio flips:    86/600
+    absolute->ratio flips:    97/600
+
+CROSS-MODEL AGREEMENT (CMA):
+  Variants where all 3 models agreed: 500/600
+  Mean CMA: 0.94
+
+GROUND TRUTH ACCURACY:
+  gpt-oss-120b overall: 475/600
+    FinQA: 375/450
+    TAT-QA: 100/150
+  gpt-oss-20b:free overall: 444/600
+    FinQA: 354/450
+    TAT-QA: 90/150
+  qwen3-235b-a22b overall: 486/600
+    FinQA: 383/450
+    TAT-QA: 103/150
+
+DATASET COMPARISON:
+  gpt-oss-120b: FinQA mean ACS = 0.93 | TAT-QA mean ACS = 0.90
+  gpt-oss-20b:free: FinQA mean ACS = 0.88 | TAT-QA mean ACS = 0.81
+  qwen3-235b-a22b: FinQA mean ACS = 0.96 | TAT-QA mean ACS = 0.90
+
+SIZE / CAPABILITY COMPARISON:
+      gpt-oss-120b mean ACS: 0.93 | mean RAS: 0.82
+  gpt-oss-20b:free mean ACS: 0.86 | mean RAS: 0.78
+   qwen3-235b-a22b mean ACS: 0.95 | mean RAS: 0.80
+
+CONCLUSION:
+  Partial signal: only one of ACS / RAS falls below the 0.85 threshold. Framing sensitivity is present but the two metrics disagree — review per-question results before committing.

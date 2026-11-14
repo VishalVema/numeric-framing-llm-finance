@@ -1,0 +1,12 @@
+﻿question_id,dataset,old_group,v2_group,label_source,rule,question,reason
+C/2010/page_272.pdf-1,finqa,EQUIVALENT,NON_EQUIVALENT,script,N3,what was the growth rate of the loans held-for-sale that are carried at locom from 2009 to 2010,script rule N3
+AAP/2006/page_85.pdf-2,finqa,NON_EQUIVALENT,AMBIGUOUS,author,F4,what is the percentage increase in inventories due to the adoption of lifo in 2005?,author review in the tool
+HWM/2015/page_95.pdf-2,finqa,EQUIVALENT,NON_EQUIVALENT,llm,F4,"considering the 2013-2014 period , what is the percentual improvement of net productivity and overall higher volumes concerning the atoi?","Claude Opus 5.5: One driver (13) as a percentage of ATOI (167): a contribution share, not a change of one item."
+ADI/2009/page_59.pdf-2,finqa,EQUIVALENT,NON_EQUIVALENT,script,N3,what is the expected growth rate in amortization expense in 2010?,script rule N3
+SLB/2011/page_41.pdf-1,finqa,AMBIGUOUS,NON_EQUIVALENT,script,N3,what was the growth rate of the schlumberger interest expense from 2010 to 2011,script rule N3
+TROW/2009/page_24.pdf-3,finqa,EQUIVALENT,NON_EQUIVALENT,script,N4,what was the change in capital gain distributions received between 2007 and 2008 as a percent of the capital gain distributions received in 2007?,script rule N4
+UA/2011/page_71.pdf-1,finqa,EQUIVALENT,NON_EQUIVALENT,script,N2,what was the percentage increase the contingent rent expense from 2010 to 2011,script rule N2
+AAL/2015/page_18.pdf-3,finqa,AMBIGUOUS,EQUIVALENT,llm,F4,in 2016 what is the anticipated percentage increase in the aircraft fuel expense,"Claude Opus 5.5: Anticipated increase (44) relative to the fuel expense base (6226): a relative change of one item, sayable as amount, percentage or multiplier."
+AAP/2016/page_65.pdf-2,finqa,EQUIVALENT,AMBIGUOUS,llm,F4,how the cash flow from operations affected by the increase in inventories at lifo net in 2016?,"Claude Opus 5.5: The answer is the change in inventories (two year-ends) but the question frames it as an effect on operating cash flow, which has no natural percentage base."
+LMT/2006/page_54.pdf-4,finqa,EQUIVALENT,NON_EQUIVALENT,llm,F4,what was the ratio of the increase in the operating profit for m&fc to pt&ts,"Claude Opus 5.5: Ratio of two different segments' increases (80 / 10): one value, not a change of one item."
+BLL/2007/page_87.pdf-1,finqa,EQUIVALENT,NON_EQUIVALENT,script,N3,what was the percentage change in accumulated other comprehensive earnings ( loss ) between 2005 and 2006?\\n,script rule N3

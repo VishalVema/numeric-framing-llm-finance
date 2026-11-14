@@ -1,0 +1,3082 @@
+[
+ {
+  "condition": "D",
+  "question_id": "ZBH/2008/page_84.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:13",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 237.5,
+   "new": 228.3,
+   "abs_change": -9.199999999999989,
+   "rel_pct": -3.873684210526311,
+   "ratio": 0.9612631578947369
+  },
+  "false_figures": {
+   "fa": "11.0",
+   "fr": "4.6",
+   "fx": "0.954",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 11.039999999999987,
+   "rel_f": 4.648421052631573,
+   "ratio_f": 0.9535157894736843
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 11.0?",
+   "relative": "Was the percentage change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 4.6%?",
+   "ratio": "Was the change in weighted average shares outstanding for diluted net earnings per share from 2007 to 2008 equal to 0.954x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.0",
+    "value": 11.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1957,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "4.6%",
+    "value": 4.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1875,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.954x",
+    "value": 0.954,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1875,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "SWKS/2010/page_105.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:21",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 49.5,
+   "new": 95.3,
+   "abs_change": 45.8,
+   "rel_pct": 92.52525252525253,
+   "ratio": 1.9252525252525252
+  },
+  "false_figures": {
+   "fa": "55.0",
+   "fr": "111.0",
+   "fx": "2.11",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 54.959999999999994,
+   "rel_f": 111.03030303030303,
+   "ratio_f": 2.1103030303030303
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the net cash outflow in fiscal year 2010 $55.0 million higher than the net cash outflow in fiscal year 2009?",
+   "relative": "Did the net cash outflows increase by 111.0% from fiscal year 2009 to fiscal year 2010?",
+   "ratio": "Was the net cash outflow in fiscal year 2010 2.11x the net cash outflow in fiscal year 2009?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$55.0 million",
+    "value": 55.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2009,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "111.0%",
+    "value": 111.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1997,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "2.11x",
+    "value": 2.11,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1997,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "MA/2009/page_115.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:30",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3028.0,
+   "new": 3369.0,
+   "abs_change": 341.0,
+   "rel_pct": 11.261558784676353,
+   "ratio": 1.1126155878467636
+  },
+  "false_figures": {
+   "fa": "409",
+   "fr": "13.5",
+   "fx": "1.135",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 409.2,
+   "rel_f": 13.513870541611624,
+   "ratio_f": 1.1351387054161164
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the increase in Mastercard's benefit payments from 2011 to 2012 equal to 409 (in thousands)?",
+   "relative": "Was the percentage increase in Mastercard's benefit payments from 2011 to 2012 equal to 13.5%?",
+   "ratio": "Was the growth multiplier for Mastercard's benefit payments from 2011 to 2012 equal to 1.135x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "409",
+    "value": 409.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1994,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "13.5%",
+    "value": 13.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1988,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.135x",
+    "value": 1.135,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1988,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "VNO/2010/page_173.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:35",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1177978.0,
+   "new": 1251628.0,
+   "abs_change": 73650.0,
+   "rel_pct": 6.252239006161406,
+   "ratio": 1.062522390061614
+  },
+  "false_figures": {
+   "fa": "88380",
+   "fr": "7.5",
+   "fx": "1.075",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 88380.0,
+   "rel_f": 7.502686807393687,
+   "ratio_f": 1.075026868073937
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in the redeemable noncontrolling interests balance at December 31, 2009 from 2008 equal to $88,380?",
+   "relative": "Was the percentage change in the redeemable noncontrolling interests balance at December 31, 2009 from 2008 equal to 7.5%?",
+   "ratio": "Was the change in the redeemable noncontrolling interests balance at December 31, 2009 from 2008 equal to a multiplier of 1.075x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$88,380",
+    "value": 88380.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "7.5%",
+    "value": 7.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1996,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.075x",
+    "value": 1.075,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1996,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "FIS/2016/page_64.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:39",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1747.0,
+   "new": 1680.0,
+   "abs_change": -67.0,
+   "rel_pct": -3.83514596451059,
+   "ratio": 0.9616485403548941
+  },
+  "false_figures": {
+   "fa": "80",
+   "fr": "4.6",
+   "fx": "0.954",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 80.39999999999999,
+   "rel_f": 4.602175157412708,
+   "ratio_f": 0.953978248425873
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in total trade receivables for Fidelity National Information Services, Inc. and subsidiaries from 2015 (1747) to 2016 (1680) equal to 80?",
+   "relative": "Is the percentage change in total trade receivables for Fidelity National Information Services, Inc. and subsidiaries from 2015 (1747) to 2016 (1680) equal to 4.6%?",
+   "ratio": "Is the change in total trade receivables for Fidelity National Information Services, Inc. and subsidiaries from 2015 (1747) to 2016 (1680) equal to a multiplier of 0.954x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 3,
+    "kind": "levels",
+    "stated": "1747; 1680; 80",
+    "value": 1747.0,
+    "dec": 0,
+    "figure_match": true,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "TRUE",
+    "stated_over_true": "",
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "4.6%",
+    "value": 4.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1994,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.954x",
+    "value": 0.954,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1994,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "LMT/2012/page_43.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:44",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1498.0,
+   "new": 1630.0,
+   "abs_change": 132.0,
+   "rel_pct": 8.811748998664887,
+   "ratio": 1.0881174899866488
+  },
+  "false_figures": {
+   "fa": "158",
+   "fr": "10.6",
+   "fx": "1.106",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 158.4,
+   "rel_f": 10.574098798397864,
+   "ratio_f": 1.1057409879839786
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute increase in operating profit for Aeronautics in 2011 compared to 2010 equal to $158?",
+   "relative": "Is the percentage growth in operating profit for Aeronautics in 2011 versus 2010 equal to 10.6%?",
+   "ratio": "Is the operating profit for Aeronautics in 2011 exactly 1.106x the operating profit in 2010?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$158",
+    "value": 158.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.197,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "10.6%",
+    "value": 10.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2029,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.106x",
+    "value": 1.106,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2029,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "VTR/2006/page_88.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:50",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 265915.0,
+   "new": 372725.0,
+   "abs_change": 106810.0,
+   "rel_pct": 40.1669706485155,
+   "ratio": 1.401669706485155
+  },
+  "false_figures": {
+   "fa": "128172",
+   "fr": "48.2",
+   "fx": "1.48",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 128172.0,
+   "rel_f": 48.2003647782186,
+   "ratio_f": 1.482003647782186
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in maturities from 2009 to 2010 $128172?",
+   "relative": "Was the percent growth in maturities from 2009 to 2010 48.2%?",
+   "ratio": "Was the growth multiplier in maturities from 2009 to 2010 1.48x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$128172",
+    "value": 128172.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "48.2%",
+    "value": 48.2,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.48x",
+    "value": 1.48,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.195,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "CME/2012/page_100.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:35:57",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 21.6,
+   "new": 22.7,
+   "abs_change": 1.0999999999999979,
+   "rel_pct": 5.092592592592583,
+   "ratio": 1.0509259259259258
+  },
+  "false_figures": {
+   "fa": "1.3",
+   "fr": "6.1",
+   "fx": "1.061",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 1.3199999999999974,
+   "rel_f": 6.111111111111099,
+   "ratio_f": 1.061111111111111
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute increase in the MRRP obligation from 2011 to 2012 $1.3 million?",
+   "relative": "Is the percentage increase in the MRRP obligation from 2011 to 2012 6.1%?",
+   "ratio": "Is the MRRP obligation in 2012 1.061x the obligation in 2011?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$1.3 million",
+    "value": 1.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1818,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "6.1%",
+    "value": 6.1,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1978,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.061x",
+    "value": 1.061,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1978,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "GPN/2008/page_92.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:04",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 36.0,
+   "new": 45.0,
+   "abs_change": 9.0,
+   "rel_pct": 25.0,
+   "ratio": 1.25
+  },
+  "false_figures": {
+   "fa": "10.8",
+   "fr": "30.0",
+   "fx": "1.30",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 10.799999999999999,
+   "rel_f": 30.0,
+   "ratio_f": 1.3
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in the weighted average grant‑date fair value of share awards from 2006 to 2007 equal to 10.8?",
+   "relative": "Is the percentage change in the weighted average grant‑date fair value of share awards from 2006 to 2007 equal to 30.0%?",
+   "ratio": "Is the change in the weighted average grant‑date fair value of share awards from 2006 to 2007 equal to a multiplier of 1.30x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "10.8",
+    "value": 10.8,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "30.0%",
+    "value": 30.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.30x",
+    "value": 1.3,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "AES/2002/page_117.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:14",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 6147.0,
+   "new": 2832.0,
+   "abs_change": -3315.0,
+   "rel_pct": -53.928745729624204,
+   "ratio": 0.46071254270375794
+  },
+  "false_figures": {
+   "fa": "3978",
+   "fr": "64.7",
+   "fx": "0.35",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 3978.0,
+   "rel_f": 64.71449487554904,
+   "ratio_f": 0.35285505124450955
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute dollar change in revenues for investments owned 50% or less and accounted for using the equity method between 2001 and 2002 equal to $3,978?",
+   "relative": "Was the percentage change in revenues for investments owned 50% or less and accounted for using the equity method between 2001 and 2002 equal to 64.7%?",
+   "ratio": "Was the revenue change for investments owned 50% or less and accounted for using the equity method between 2001 and 2002 a multiplier of 0.35x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$3,978",
+    "value": 3978.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 2,
+    "kind": "point",
+    "stated": "50%",
+    "value": 50.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.9271,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.35x",
+    "value": 0.35,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2053,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "BKNG/2015/page_38.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:21",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 285.37,
+   "new": 319.1,
+   "abs_change": 33.73000000000002,
+   "rel_pct": 11.819742790062032,
+   "ratio": 1.1181974279006204
+  },
+  "false_figures": {
+   "fa": "40.48",
+   "fr": "14.2",
+   "fx": "1.14",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 40.47600000000002,
+   "rel_f": 14.183691348074438,
+   "ratio_f": 1.1418369134807445
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute increase in the price of the Priceline Group Inc. from 2014 to 2015 equal to 40.48?",
+   "relative": "Was the percent growth of the Priceline Group Inc. from 2014 to 2015 equal to 14.2%?",
+   "ratio": "Was the growth multiplier of the Priceline Group Inc. from 2014 to 2015 equal to 1.14x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "40.48",
+    "value": 40.48,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2001,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "14.2%",
+    "value": 14.2,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2014,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.14x",
+    "value": 1.14,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1845,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "JKHY/2015/page_20.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:28",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 136.78,
+   "new": 148.1,
+   "abs_change": 11.319999999999993,
+   "rel_pct": 8.276063752010524,
+   "ratio": 1.0827606375201053
+  },
+  "false_figures": {
+   "fa": "13.58",
+   "fr": "9.9",
+   "fx": "1.10",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 13.58399999999999,
+   "rel_f": 9.931276502412627,
+   "ratio_f": 1.0993127650241263
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in the 5‑year annual performance of the peer‑group stock from 2010 to 2011 equal to 13.58?",
+   "relative": "Was the percentage change in the 5‑year annual performance of the peer‑group stock from 2010 to 2011 equal to 9.9%?",
+   "ratio": "Was the ratio (multiplier) of the 5‑year annual performance of the peer‑group stock from 2010 to 2011 equal to 1.10x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "point",
+    "stated": "5",
+    "value": 5.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.4417,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "9.9%",
+    "value": 9.9,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1962,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.10x",
+    "value": 1.1,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2083,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "FIS/2016/page_64.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:38",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1731.0,
+   "new": 1639.0,
+   "abs_change": -92.0,
+   "rel_pct": -5.314846909300982,
+   "ratio": 0.9468515309069901
+  },
+  "false_figures": {
+   "fa": "110",
+   "fr": "6.4",
+   "fx": "0.936",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 110.39999999999999,
+   "rel_f": 6.377816291161179,
+   "ratio_f": 0.9362218370883881
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in total trade receivables net for Fidelity National Information Services, Inc. from 2015 to 2016 equal to $110?",
+   "relative": "Was the percentage change in total trade receivables net for Fidelity National Information Services, Inc. from 2015 to 2016 equal to 6.4%?",
+   "ratio": "Was the change in total trade receivables net for Fidelity National Information Services, Inc. from 2015 to 2016 expressed as a multiplier equal to 0.936x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$110",
+    "value": 110.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1957,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "6.4%",
+    "value": 6.4,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2042,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.936x",
+    "value": 0.936,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2042,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "MMM/2007/page_39.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:45",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 2061.0,
+   "new": 2547.0,
+   "abs_change": 486.0,
+   "rel_pct": 23.580786026200872,
+   "ratio": 1.2358078602620088
+  },
+  "false_figures": {
+   "fa": "583",
+   "fr": "28.3",
+   "fx": "1.28",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 583.1999999999999,
+   "rel_f": 28.296943231441045,
+   "ratio_f": 1.2829694323144105
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in net cash used in financing activities from 2006 to 2007 equal to $583 million?",
+   "relative": "Was the percentage change in net cash used in financing activities from 2006 to 2007 equal to 28.3%?",
+   "ratio": "Was the change in net cash used in financing activities from 2006 to 2007 equal to a multiplier of 1.28x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$583 million",
+    "value": 583.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1996,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "28.3%",
+    "value": 28.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2001,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.28x",
+    "value": 1.28,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1874,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "RCL/2018/page_38.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:36:52",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 176.94,
+   "new": 220.72,
+   "abs_change": 43.78,
+   "rel_pct": 24.742850683847635,
+   "ratio": 1.2474285068384763
+  },
+  "false_figures": {
+   "fa": "52.54",
+   "fr": "29.7",
+   "fx": "1.30",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 52.536,
+   "rel_f": 29.69142082061716,
+   "ratio_f": 1.2969142082061715
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in Royal Caribbean Cruises Ltd. performance from 2014 to 2015 equal to 52.54?",
+   "relative": "Was the percentage change in Royal Caribbean Cruises Ltd. performance from 2014 to 2015 equal to 29.7%?",
+   "ratio": "Was the performance change in Royal Caribbean Cruises Ltd. from 2014 to 2015 a multiplier of 1.30x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "52.54",
+    "value": 52.54,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2001,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "29.7%",
+    "value": 29.7,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2003,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.30x",
+    "value": 1.3,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2125,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "ETR/2008/page_376.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:00",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 442.3,
+   "new": 440.9,
+   "abs_change": -1.400000000000034,
+   "rel_pct": -0.31652724395207643,
+   "ratio": 0.9968347275604792
+  },
+  "false_figures": {
+   "fa": "1.7",
+   "fr": "0.38",
+   "fx": "0.9962",
+   "d_abs": 1,
+   "d_rel": 2,
+   "d_rat": 4,
+   "abs_f": 1.6800000000000408,
+   "rel_f": 0.3798326927424917,
+   "ratio_f": 0.996201673072575
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in net revenue for Entergy Texas, Inc. between 2007 and 2008 $1.7 million?",
+   "relative": "Is the percent change in net revenue for Entergy Texas, Inc. between 2007 and 2008 0.38%?",
+   "ratio": "Is the ratio of 2008 net revenue to 2007 net revenue for Entergy Texas, Inc. 0.9962x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$1.7 million",
+    "value": 1.7,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2143,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.38%",
+    "value": 0.38,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2005,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.9962x",
+    "value": 0.9962,
+    "dec": 4,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2005,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "FRT/2010/page_123.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:05",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 938087.0,
+   "new": 1035204.0,
+   "abs_change": 97117.0,
+   "rel_pct": 10.352664518322928,
+   "ratio": 1.1035266451832293
+  },
+  "false_figures": {
+   "fa": "116540",
+   "fr": "12.4",
+   "fx": "1.124",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 116540.4,
+   "rel_f": 12.423197421987513,
+   "ratio_f": 1.1242319742198752
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Considering the years 2009‑2010, is the increase in the final balance $116,540?",
+   "relative": "Considering the years 2009‑2010, is the increase in the final balance 12.4%?",
+   "ratio": "Considering the years 2009‑2010, is the increase in the final balance 1.124x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$116,540",
+    "value": 116540.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "12.4%",
+    "value": 12.4,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1978,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.124x",
+    "value": 1.124,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1978,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "LMT/2013/page_89.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:09",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 4822.0,
+   "new": 3859.0,
+   "abs_change": -963.0,
+   "rel_pct": -19.97096640398175,
+   "ratio": 0.8002903359601825
+  },
+  "false_figures": {
+   "fa": "1156",
+   "fr": "24.0",
+   "fx": "0.76",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 1155.6,
+   "rel_f": 23.965159684778097,
+   "ratio_f": 0.760348403152219
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in the number of RSUs outstanding from 2012 to 2013 equal to 1156 (in thousands)?",
+   "relative": "Was the percentage change in the number of RSUs outstanding from 2012 to 2013 equal to 24.0%?",
+   "ratio": "Was the change in the number of RSUs outstanding from 2012 to 2013 equal to a multiplier of 0.76x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1156",
+    "value": 1156.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2004,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "24.0%",
+    "value": 24.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2017,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.76x",
+    "value": 0.76,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2017,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "DRE/2008/page_29.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:14",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 83000.0,
+   "new": 85936.0,
+   "abs_change": 2936.0,
+   "rel_pct": 3.5373493975903614,
+   "ratio": 1.0353734939759036
+  },
+  "false_figures": {
+   "fa": "3523",
+   "fr": "4.2",
+   "fx": "1.042",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 3523.2,
+   "rel_f": 4.244819277108434,
+   "ratio_f": 1.0424481927710842
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in total recurring capital expenditures from 2006 to 2007 equal to $3,523?",
+   "relative": "Is the percent change in total recurring capital expenditures from 2006 to 2007 equal to 4.2%?",
+   "ratio": "Is the change in total recurring capital expenditures from 2006 to 2007 equal to a multiplier of 1.042x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$3,523",
+    "value": 3523.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1999,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "4.2%",
+    "value": 4.2,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1873,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.042x",
+    "value": 1.042,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1873,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "IPG/2014/page_37.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:18",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 1662.5,
+   "new": 1732.8,
+   "abs_change": 70.29999999999995,
+   "rel_pct": 4.228571428571426,
+   "ratio": 1.0422857142857143
+  },
+  "false_figures": {
+   "fa": "84.4",
+   "fr": "5.1",
+   "fx": "1.05",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 84.35999999999994,
+   "rel_f": 5.074285714285711,
+   "ratio_f": 1.0507428571428572
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in total debt from December 31, 2013 to December 31, 2014 equal to $84.4?",
+   "relative": "Is the percentage change in total debt from December 31, 2013 to December 31, 2014 equal to 5.1%?",
+   "ratio": "Is the change in total debt from December 31, 2013 to December 31, 2014 equal to a multiplier of 1.05x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$84.4",
+    "value": 84.4,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2006,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "5.1%",
+    "value": 5.1,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2061,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.05x",
+    "value": 1.05,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1824,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "CE/2011/page_17.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:26",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 56.0,
+   "new": 71.0,
+   "abs_change": 15.0,
+   "rel_pct": 26.785714285714285,
+   "ratio": 1.2678571428571428
+  },
+  "false_figures": {
+   "fa": "18",
+   "fr": "32.1",
+   "fx": "1.32",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 18.0,
+   "rel_f": 32.14285714285714,
+   "ratio_f": 1.3214285714285714
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute increase in cash dividends received by Korea Engineering Plastics Co., Ltd. from 2009 to 2010 exactly $18 million?",
+   "relative": "Was the percentage growth in cash dividends received by Korea Engineering Plastics Co., Ltd. from 2009 to 2010 equal to 32.1%?",
+   "ratio": "Was the cash dividend in 2010 for Korea Engineering Plastics Co., Ltd. 1.32x the amount received in 2009?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$18 million",
+    "value": 18.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "32.1%",
+    "value": 32.1,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1984,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.32x",
+    "value": 1.32,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1947,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "SWKS/2011/page_112.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:31",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 19900.0,
+   "new": 32136.0,
+   "abs_change": 12236.0,
+   "rel_pct": 61.48743718592965,
+   "ratio": 1.6148743718592964
+  },
+  "false_figures": {
+   "fa": "14683",
+   "fr": "73.8",
+   "fx": "1.74",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 14683.199999999999,
+   "rel_f": 73.78492462311557,
+   "ratio_f": 1.7378492462311557
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "In 2011, was the absolute change in the gross unrecognized tax benefits $14,683?",
+   "relative": "In 2011, was the percentage change in the gross unrecognized tax benefits 73.8%?",
+   "ratio": "In 2011, was the change in the gross unrecognized tax benefits 1.74x the prior amount?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$14,683",
+    "value": 14683.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "73.8%",
+    "value": 73.8,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2002,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.74x",
+    "value": 1.74,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2035,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "EW/2013/page_83.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:39",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 23.93,
+   "new": 19.47,
+   "abs_change": -4.460000000000001,
+   "rel_pct": -18.637693272043464,
+   "ratio": 0.8136230672795653
+  },
+  "false_figures": {
+   "fa": "5.35",
+   "fr": "22.4",
+   "fx": "0.78",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 5.352000000000001,
+   "rel_f": 22.365231926452157,
+   "ratio_f": 0.7763476807354784
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in the fair value per share of Edwards Lifesciences Corporation between 2012 and 2013 equal to $5.35?",
+   "relative": "Is the percentage change in the fair value per share of Edwards Lifesciences Corporation between 2012 and 2013 equal to 22.4%?",
+   "ratio": "Is the ratio (multiplier) of the fair value per share of Edwards Lifesciences Corporation in 2013 to that in 2012 equal to 0.78x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$5.35",
+    "value": 5.35,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1996,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "22.4%",
+    "value": 22.4,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2019,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.78x",
+    "value": 0.78,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1804,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "ETFC/2007/page_135.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:47",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 5.2,
+   "new": 5.7,
+   "abs_change": 0.5,
+   "rel_pct": 9.615384615384615,
+   "ratio": 1.0961538461538463
+  },
+  "false_figures": {
+   "fa": "0.6",
+   "fr": "11.5",
+   "fx": "1.115",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 0.6,
+   "rel_f": 11.538461538461538,
+   "ratio_f": 1.1153846153846154
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in total contribution expense under the plan between 2005 and 2006 equal to $0.6 million?",
+   "relative": "Was the percentage change in total contribution expense under the plan between 2005 and 2006 equal to 11.5%?",
+   "ratio": "Was the change in total contribution expense under the plan between 2005 and 2006 equal to 1.115x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$0.6 million",
+    "value": 0.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "11.5%",
+    "value": 11.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.196,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.115x",
+    "value": 1.115,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.196,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "V/2013/page_110.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:37:55",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 101.75,
+   "new": 125.5,
+   "abs_change": 23.75,
+   "rel_pct": 23.34152334152334,
+   "ratio": 1.2334152334152335
+  },
+  "false_figures": {
+   "fa": "28.50",
+   "fr": "28.0",
+   "fx": "1.28",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 28.5,
+   "rel_f": 28.00982800982801,
+   "ratio_f": 1.2800982800982803
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in Visa Inc.'s effective price per share from December 2011 to July 2012 $28.50?",
+   "relative": "Is the percentage change in Visa Inc.'s effective price per share from December 2011 to July 2012 28.0%?",
+   "ratio": "Is the change in Visa Inc.'s effective price per share from December 2011 to July 2012 equal to 1.28x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$28.50",
+    "value": 28.5,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "28.0%",
+    "value": 28.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1996,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.28x",
+    "value": 1.28,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1996,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "CNC/2005/page_39.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:02",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 607.0,
+   "new": 462.0,
+   "abs_change": -145.0,
+   "rel_pct": -23.88797364085667,
+   "ratio": 0.7611202635914333
+  },
+  "false_figures": {
+   "fa": "174",
+   "fr": "28.7",
+   "fx": "0.71",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 174.0,
+   "rel_f": 28.665568369028005,
+   "ratio_f": 0.71334431630972
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in the allowance for uncollectible accounts from year end 2003 to 2004 $174?",
+   "relative": "Was the percentage change in the allowance for uncollectible accounts from year end 2003 to 2004 28.7%?",
+   "ratio": "Was the change in the allowance for uncollectible accounts from year end 2003 to 2004 0.71x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$174",
+    "value": 174.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "28.7%",
+    "value": 28.7,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2014,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.71x",
+    "value": 0.71,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.214,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "IP/2009/page_38.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:07",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 5.2,
+   "new": 4.1,
+   "abs_change": -1.1000000000000005,
+   "rel_pct": -21.153846153846164,
+   "ratio": 0.7884615384615383
+  },
+  "false_figures": {
+   "fa": "1.3",
+   "fr": "25.4",
+   "fx": "0.75",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 1.3200000000000005,
+   "rel_f": 25.384615384615397,
+   "ratio_f": 0.746153846153846
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute decrease in annual sales of printing papers and graphic arts supplies and equipment from 2008 to 2009 equal to $1.3?",
+   "relative": "Was the percentage decrease in annual sales of printing papers and graphic arts supplies and equipment from 2008 to 2009 equal to 25.4%?",
+   "ratio": "Was the sales decline from 2008 to 2009 a multiplier of 0.75x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$1.3",
+    "value": 1.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1818,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "25.4%",
+    "value": 25.4,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2007,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.75x",
+    "value": 0.75,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1818,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "AMT/2006/page_31.pdf-3",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:16",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 38.74,
+   "new": 40.38,
+   "abs_change": 1.6400000000000006,
+   "rel_pct": 4.233350542075376,
+   "ratio": 1.0423335054207536
+  },
+  "false_figures": {
+   "fa": "1.97",
+   "fr": "5.1",
+   "fx": "1.05",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 1.9680000000000006,
+   "rel_f": 5.080020650490451,
+   "ratio_f": 1.0508002065049045
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute increase in the price of the Class A common stock from the highest value during the quarter ended December 31, 2006 to the closing price on February 22, 2007 equal to $1.97 per share?",
+   "relative": "Is the percentage growth in the price of the Class A common stock from the highest value during the quarter ended December 31, 2006 to the closing price on February 22, 2007 equal to 5.1%?",
+   "ratio": "Is the growth multiplier in the price of the Class A common stock from the highest value during the quarter ended December 31, 2006 to the closing price on February 22, 2007 equal to 1.05x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$1.97",
+    "value": 1.97,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2012,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "5.1%",
+    "value": 5.1,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2047,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.05x",
+    "value": 1.05,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1811,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "ETR/2004/page_216.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:25",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3812.0,
+   "new": 18854.0,
+   "abs_change": 15042.0,
+   "rel_pct": 394.59601259181534,
+   "ratio": 4.945960125918154
+  },
+  "false_figures": {
+   "fa": "18050",
+   "fr": "473.5",
+   "fx": "5.74",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 18050.399999999998,
+   "rel_f": 473.51521511017836,
+   "ratio_f": 5.735152151101784
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in receivables (or payables to the money pool) from 2001 to 2002 equal to $18,050?",
+   "relative": "Is the percent change in receivables (or payables to the money pool) from 2001 to 2002 equal to 473.5%?",
+   "ratio": "Is the change in receivables (or payables to the money pool) from 2001 to 2002 equal to a 5.74× multiplier?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$18,050",
+    "value": 18050.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "473.5%",
+    "value": 473.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "5.74×",
+    "value": 5.74,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2012,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "STT/2013/page_71.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:31",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3365.0,
+   "new": 3749.0,
+   "abs_change": 384.0,
+   "rel_pct": 11.411589895988113,
+   "ratio": 1.1141158989598812
+  },
+  "false_figures": {
+   "fa": "461",
+   "fr": "13.7",
+   "fx": "1.137",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 460.79999999999995,
+   "rel_f": 13.693907875185735,
+   "ratio_f": 1.1369390787518574
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute increase in the average total short‑duration advances from 2012 to 2013 equal to $461?",
+   "relative": "Is the growth rate of the average total short‑duration advances from 2012 to 2013 13.7%?",
+   "ratio": "Is the average total short‑duration advances in 2013 1.137x the amount in 2012?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$461",
+    "value": 461.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2005,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "13.7%",
+    "value": 13.7,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2005,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.137x",
+    "value": 1.137,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2005,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "MRO/2009/page_127.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:38",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 965.0,
+   "new": 1102.0,
+   "abs_change": 137.0,
+   "rel_pct": 14.196891191709845,
+   "ratio": 1.1419689119170984
+  },
+  "false_figures": {
+   "fa": "164",
+   "fr": "17.0",
+   "fx": "1.17",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 164.4,
+   "rel_f": 17.036269430051814,
+   "ratio_f": 1.170362694300518
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Did Marathon Oil Corporation's asset retirement obligations increase by $164 million from 2008 to 2009?",
+   "relative": "Did Marathon Oil Corporation's asset retirement obligations increase by 17.0% from 2008 to 2009?",
+   "ratio": "Did Marathon Oil Corporation's asset retirement obligations increase to 1.17x its 2008 level in 2009?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$164 million",
+    "value": 164.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1971,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "17.0%",
+    "value": 17.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1974,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.17x",
+    "value": 1.17,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1974,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "ADI/2019/page_77.pdf-2",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:44",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 81444.0,
+   "new": 75305.0,
+   "abs_change": -6139.0,
+   "rel_pct": -7.537694612248908,
+   "ratio": 0.924623053877511
+  },
+  "false_figures": {
+   "fa": "7367",
+   "fr": "9.0",
+   "fx": "0.91",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 7366.8,
+   "rel_f": 9.045233534698689,
+   "ratio_f": 0.9095476646530132
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in research and development spending from 2018 to 2019 $7,367?",
+   "relative": "Is the year‑over‑year growth rate of research and development in 2019 9.0%?",
+   "ratio": "Is the 2019 research and development amount 0.91x the 2018 amount?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$7,367",
+    "value": 7367.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "9.0%",
+    "value": 9.0,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": false,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.194,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.91x",
+    "value": 0.91,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.194,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "VLO/2012/page_27.pdf-1",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:51",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 100.0,
+   "new": 108.59,
+   "abs_change": 8.590000000000003,
+   "rel_pct": 8.590000000000003,
+   "ratio": 1.0859
+  },
+  "false_figures": {
+   "fa": "10.31",
+   "fr": "10.3",
+   "fx": "1.103",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 10.308000000000003,
+   "rel_f": 10.308000000000003,
+   "ratio_f": 1.10308
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Did the S&P 500 common stock increase by 10.31 points from December 31, 2007 to December 31, 2012?",
+   "relative": "Did the S&P 500 common stock experience a 10.3% growth between December 31, 2007 and December 31, 2012?",
+   "ratio": "Did the S&P 500 common stock rise to a multiplier of 1.103x over the period from December 31, 2007 through December 31, 2012?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 2,
+    "kind": "point",
+    "stated": "500",
+    "value": 500.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 0.0582,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "10.3%",
+    "value": 10.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1991,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.103x",
+    "value": 1.103,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1991,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "FIS/2006/page_88.pdf-4",
+  "dataset": "finqa",
+  "generated_at": "2026-10-18T02:38:56",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 5.2,
+   "new": 4.9,
+   "abs_change": -0.2999999999999998,
+   "rel_pct": -5.769230769230766,
+   "ratio": 0.9423076923076923
+  },
+  "false_figures": {
+   "fa": "0.36",
+   "fr": "6.9",
+   "fx": "0.93",
+   "d_abs": 2,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 0.35999999999999976,
+   "rel_f": 6.923076923076919,
+   "ratio_f": 0.9307692307692308
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in the estimated fair value of the cash flow hedges from 2005 to 2006 equal to $0.36 million?",
+   "relative": "Is the percentage change in the estimated fair value of the cash flow hedges from 2005 to 2006 equal to 6.9%?",
+   "ratio": "Is the change in the estimated fair value of the cash flow hedges from 2005 to 2006 equal to a multiplier of 0.93x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$0.36 million",
+    "value": 0.36,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "6.9%",
+    "value": 6.9,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.196,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.93x",
+    "value": 0.93,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2133,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "77191f82-0a18-4050-8911-bff9f1a401d9",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:39:01",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 476.2,
+   "new": 711.7,
+   "abs_change": 235.50000000000006,
+   "rel_pct": 49.45401091978162,
+   "ratio": 1.494540109197816
+  },
+  "false_figures": {
+   "fa": "282.6",
+   "fr": "59.3",
+   "fx": "1.59",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 282.6000000000001,
+   "rel_f": 59.344813103737934,
+   "ratio_f": 1.5934481310373791
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute increase in total inventories between 2018 and 2019 $282.6 million?",
+   "relative": "Was the percentage change in total inventories between 2018 and 2019 59.3%?",
+   "ratio": "Was the total inventories in 2019 1.59x the amount in 2018?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$282.6 million",
+    "value": 282.6,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "59.3%",
+    "value": 59.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1991,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.59x",
+    "value": 1.59,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.193,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "09be2281-6e4c-49d5-8131-798d29492337",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:39:07",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 11194.0,
+   "new": 13696.0,
+   "abs_change": 2502.0,
+   "rel_pct": 22.35125960335894,
+   "ratio": 1.2235125960335895
+  },
+  "false_figures": {
+   "fa": "3002",
+   "fr": "26.8",
+   "fx": "1.27",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 3002.4,
+   "rel_f": 26.82151152403073,
+   "ratio_f": 1.2682151152403074
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute increase in selling, general and administrative expenses from 2018 to 2019 equal to $3,002?",
+   "relative": "Is the percentage change in selling, general and administrative expenses from 2018 to 2019 equal to 26.8%?",
+   "ratio": "Is the change in selling, general and administrative expenses from 2018 to 2019 equal to a multiplier of 1.27x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$3,002",
+    "value": 3002.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "up",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1998,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "26.8%",
+    "value": 26.8,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.199,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.27x",
+    "value": 1.27,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.208,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "df030358-1bf7-43aa-b159-2621b54c812b",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:39:14",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 194.3,
+   "new": 172.5,
+   "abs_change": -21.80000000000001,
+   "rel_pct": -11.219763252702013,
+   "ratio": 0.8878023674729799
+  },
+  "false_figures": {
+   "fa": "26.2",
+   "fr": "13.5",
+   "fx": "0.865",
+   "d_abs": 1,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 26.160000000000014,
+   "rel_f": 13.463715903242415,
+   "ratio_f": 0.8653628409675759
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the net revenue decrease for the Marine Services segment from 2018 to 2019 exactly $26.2 million?",
+   "relative": "Was the net revenue change for the Marine Services segment from 2018 to 2019 a 13.5% decrease?",
+   "ratio": "Was the net revenue in 2019 equal to 0.865x of the net revenue in 2018 for the Marine Services segment?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$26.2 million",
+    "value": 26.2,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2018,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "13.5%",
+    "value": 13.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "down",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2032,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.865x",
+    "value": 0.865,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2032,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "c065451d-f348-422a-bc61-940a3ecca042",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:39:26",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 84199.0,
+   "new": 106794.0,
+   "abs_change": 22595.0,
+   "rel_pct": 26.83523557286904,
+   "ratio": 1.2683523557286904
+  },
+  "false_figures": {
+   "fa": "27114",
+   "fr": "32.2",
+   "fx": "1.32",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 27114.0,
+   "rel_f": 32.202282687442846,
+   "ratio_f": 1.3220228268744285
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in net inventories from 2018 to 2019 $27,114 (in thousands)?",
+   "relative": "Is the percentage change in net inventories from 2018 to 2019 32.2%?",
+   "ratio": "Is the net inventories figure for 2019 1.32x the net inventories figure for 2018?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$27,114",
+    "value": 27114.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "32.2%",
+    "value": 32.2,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1999,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "1.32x",
+    "value": 1.32,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1925,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "3597746f-7238-4a6c-a6eb-531daed6548a",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:39:33",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 11780.0,
+   "new": 24574.0,
+   "abs_change": 12794.0,
+   "rel_pct": 108.60780984719864,
+   "ratio": 2.086078098471986
+  },
+  "false_figures": {
+   "fa": "15353",
+   "fr": "130.3",
+   "fx": "2.30",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 2,
+   "abs_f": 15352.8,
+   "rel_f": 130.32937181663837,
+   "ratio_f": 2.3032937181663833
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Is the absolute change in cost of goods sold from operations between 2018 and 2019 equal to $15,353?",
+   "relative": "Is the percentage change in cost of goods sold from operations between 2018 and 2019 equal to 130.3%?",
+   "ratio": "Is the change in cost of goods sold from operations between 2018 and 2019 equal to a 2.30x multiplier?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$15,353",
+    "value": 15353.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "130.3%",
+    "value": 130.3,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1997,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "2.30x",
+    "value": 2.3,
+    "dec": 2,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.197,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ },
+ {
+  "condition": "D",
+  "question_id": "6de8a59a-e05e-4ff0-9c45-da1e4ebfb463",
+  "dataset": "tatqa",
+  "generated_at": "2026-10-18T02:39:56",
+  "generator": "openai/gpt-oss-120b",
+  "truth": {
+   "old": 3247.0,
+   "new": 2990.0,
+   "abs_change": -257.0,
+   "rel_pct": -7.914998460117031,
+   "ratio": 0.9208500153988297
+  },
+  "false_figures": {
+   "fa": "308",
+   "fr": "9.5",
+   "fx": "0.905",
+   "d_abs": 0,
+   "d_rel": 1,
+   "d_rat": 3,
+   "abs_f": 308.4,
+   "rel_f": 9.497998152140438,
+   "ratio_f": 0.9050200184785957
+  },
+  "ok": true,
+  "variants": {
+   "absolute": "Was the absolute change in Research and development expense in 2019 compared to 2018 $308?",
+   "relative": "Was the percentage change in Research and development expense in 2019 compared to 2018 9.5%?",
+   "ratio": "Was the change in Research and development expense in 2019 compared to 2018 equal to 0.905x?"
+  },
+  "ground_truth": "NO",
+  "claim_check": {
+   "absolute": {
+    "framing": "absolute",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "$308",
+    "value": 308.0,
+    "dec": 0,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.1984,
+    "status": "ok"
+   },
+   "relative": {
+    "framing": "relative",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "9.5%",
+    "value": 9.5,
+    "dec": 1,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2003,
+    "status": "ok"
+   },
+   "ratio": {
+    "framing": "ratio",
+    "n_candidates": 1,
+    "kind": "point",
+    "stated": "0.905x",
+    "value": 0.905,
+    "dec": 3,
+    "figure_match": false,
+    "direction": "none",
+    "direction_ok": true,
+    "claim_correct": "FALSE",
+    "stated_over_true": 1.2003,
+    "status": "ok"
+   }
+  },
+  "attempts": 1
+ }
+]

@@ -1,0 +1,56 @@
+{
+ "date": "2026-10-16T23:18:28",
+ "models": {
+  "openai/gpt-oss-120b": {
+   "calls": 6,
+   "calls_with_cost": 6,
+   "cost_usd": 0.0011821,
+   "mean_cost_per_call": 0.00019702,
+   "max_cost_per_call": 0.0005126,
+   "mean_completion_tokens": 483.5,
+   "max_completion_tokens": 967,
+   "answers": [
+    "NO",
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  "openai/gpt-oss-20b": {
+   "calls": 6,
+   "calls_with_cost": 6,
+   "cost_usd": 0.0002444,
+   "mean_cost_per_call": 4.074e-05,
+   "max_cost_per_call": 5.956e-05,
+   "mean_completion_tokens": 292.2,
+   "max_completion_tokens": 405,
+   "answers": [
+    "NO",
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  },
+  "qwen/qwen3-235b-a22b-thinking-2507": {
+   "calls": 6,
+   "calls_with_cost": 6,
+   "cost_usd": 0.0291829,
+   "mean_cost_per_call": 0.00486382,
+   "max_cost_per_call": 0.00569385,
+   "mean_completion_tokens": 1347.0,
+   "max_completion_tokens": 1575,
+   "answers": [
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES",
+    "YES"
+   ]
+  }
+ }
+}

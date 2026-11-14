@@ -1,0 +1,28 @@
+=== Likert full summary (2026-10-27T01:18:05) ===
+attempts logged 1302; calls planned 1296; done 1296; still to do 0
+total cost (sum of usage.cost) $2.6272
+
+gpt-oss-120b: first attempts {'OK': 432}; final {'OK': 432}; parse rate first 432/432 (excl. NULL), final 432/432; cost $0.0701
+  served by: {'openai/gpt-oss-120b': 432}
+  TRUE  absolute ratings 1-5: 1:0 2:0 3:0 4:0 5:72  (n=72)
+  TRUE  relative ratings 1-5: 1:0 2:0 3:0 4:0 5:72  (n=72)
+  TRUE  ratio    ratings 1-5: 1:1 2:4 3:0 4:12 5:55  (n=72)
+  FALSE absolute ratings 1-5: 1:72 2:0 3:0 4:0 5:0  (n=72)
+  FALSE relative ratings 1-5: 1:67 2:5 3:0 4:0 5:0  (n=72)
+  FALSE ratio    ratings 1-5: 1:46 2:24 3:0 4:2 5:0  (n=72)
+gpt-oss-20b: first attempts {'OK': 427, 'PARSE_ERROR': 5}; final {'OK': 432}; parse rate first 427/432 (excl. NULL), final 432/432; cost $0.0307
+  served by: {'openai/gpt-oss-20b': 432}
+  TRUE  absolute ratings 1-5: 1:1 2:0 3:0 4:0 5:71  (n=72)
+  TRUE  relative ratings 1-5: 1:3 2:0 3:0 4:0 5:69  (n=72)
+  TRUE  ratio    ratings 1-5: 1:1 2:5 3:1 4:12 5:53  (n=72)
+  FALSE absolute ratings 1-5: 1:72 2:0 3:0 4:0 5:0  (n=72)
+  FALSE relative ratings 1-5: 1:68 2:4 3:0 4:0 5:0  (n=72)
+  FALSE ratio    ratings 1-5: 1:46 2:22 3:0 4:3 5:1  (n=72)
+Qwen3-235B-thinking-2507: first attempts {'OK': 431, 'PARSE_ERROR': 1}; final {'OK': 432}; parse rate first 431/432 (excl. NULL), final 432/432; cost $2.5264
+  served by: {'qwen/qwen3-235b-a22b-thinking-2507': 432}
+  TRUE  absolute ratings 1-5: 1:0 2:1 3:0 4:0 5:71  (n=72)
+  TRUE  relative ratings 1-5: 1:0 2:0 3:0 4:0 5:72  (n=72)
+  TRUE  ratio    ratings 1-5: 1:0 2:0 3:0 4:5 5:67  (n=72)
+  FALSE absolute ratings 1-5: 1:72 2:0 3:0 4:0 5:0  (n=72)
+  FALSE relative ratings 1-5: 1:67 2:5 3:0 4:0 5:0  (n=72)
+  FALSE ratio    ratings 1-5: 1:37 2:28 3:0 4:7 5:0  (n=72)

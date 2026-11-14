@@ -1,0 +1,130 @@
+[gen A] ZBH/2008/page_84.pdf-2
+[gen A] 77191f82-0a18-4050-8911-bff9f1a401d9
+[gen B] ZBH/2008/page_84.pdf-2
+[gen B] 77191f82-0a18-4050-8911-bff9f1a401d9
+[gen C] ZBH/2008/page_84.pdf-2
+[gen C] 77191f82-0a18-4050-8911-bff9f1a401d9
+[gen D] ZBH/2008/page_84.pdf-2
+[gen D] 77191f82-0a18-4050-8911-bff9f1a401d9
+{'gpt-oss-120b': 24, 'gpt-oss-20b:free': 24, 'qwen3-235b-a22b': 24} answering calls to run
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] gpt-oss-20b:free 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] qwen3-235b-a22b 77191f82-0a18-4050-891 absolute NULL
+[ans A] gpt-oss-120b   ZBH/2008/page_84.pdf-2 absolute YES
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] qwen3-235b-a22b 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] gpt-oss-20b:free 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] qwen3-235b-a22b 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans A] gpt-oss-20b:free 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 relative NULL
+[ans A] gpt-oss-120b   ZBH/2008/page_84.pdf-2 relative YES
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] qwen3-235b-a22b 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] gpt-oss-20b:free 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] qwen3-235b-a22b 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] gpt-oss-20b:free 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] qwen3-235b-a22b 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans B] gpt-oss-20b:free 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 relative NULL
+[ans A] gpt-oss-120b   ZBH/2008/page_84.pdf-2 ratio    YES
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] qwen3-235b-a22b 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] gpt-oss-20b:free 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] gpt-oss-20b:free 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] qwen3-235b-a22b 77191f82-0a18-4050-891 relative NULL
+[ans A] gpt-oss-120b   77191f82-0a18-4050-891 absolute YES
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] qwen3-235b-a22b 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans C] gpt-oss-20b:free 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] qwen3-235b-a22b ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] gpt-oss-20b:free ZBH/2008/page_84.pdf-2 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] qwen3-235b-a22b 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] gpt-oss-20b:free 77191f82-0a18-4050-891 absolute NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] qwen3-235b-a22b 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] gpt-oss-20b:free 77191f82-0a18-4050-891 relative NULL
+      [API error: Error code: 404 - {'error': {'message': 'Qwen3 235B A22B was deprecated on Oct 9, 2026. We recommend migrating to Qwen3.7 Plus (openrouter.ai/qwen/qwen3.7-plus).', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] qwen3-235b-a22b 77191f82-0a18-4050-891 ratio    NULL
+      [API error: Error code: 404 - {'error': {'message': 'This model is unavailable for free. The paid version is available now - use this slug instead: openai/gpt-oss-20b', 'code': 404}, 'user_id': 'user_3Dj3dqoJZD7DV4SHx9IxER52ZIY'}]
+[ans D] gpt-oss-20b:free 77191f82-0a18-4050-891 ratio    NULL
+[ans A] gpt-oss-120b   77191f82-0a18-4050-891 relative YES
+[ans A] gpt-oss-120b   77191f82-0a18-4050-891 ratio    YES
+[ans B] gpt-oss-120b   ZBH/2008/page_84.pdf-2 absolute YES
+[ans B] gpt-oss-120b   ZBH/2008/page_84.pdf-2 relative YES
+[ans B] gpt-oss-120b   ZBH/2008/page_84.pdf-2 ratio    YES
+[ans B] gpt-oss-120b   77191f82-0a18-4050-891 absolute YES
+[ans B] gpt-oss-120b   77191f82-0a18-4050-891 relative YES
+[ans B] gpt-oss-120b   77191f82-0a18-4050-891 ratio    YES
+[ans C] gpt-oss-120b   ZBH/2008/page_84.pdf-2 absolute YES
+[ans C] gpt-oss-120b   ZBH/2008/page_84.pdf-2 relative YES
+[ans C] gpt-oss-120b   ZBH/2008/page_84.pdf-2 ratio    NO
+[ans C] gpt-oss-120b   77191f82-0a18-4050-891 absolute YES
+[ans C] gpt-oss-120b   77191f82-0a18-4050-891 relative YES
+[ans C] gpt-oss-120b   77191f82-0a18-4050-891 ratio    YES
+[ans D] gpt-oss-120b   ZBH/2008/page_84.pdf-2 absolute NO
+[ans D] gpt-oss-120b   ZBH/2008/page_84.pdf-2 relative NO
+[ans D] gpt-oss-120b   ZBH/2008/page_84.pdf-2 ratio    NO
+[ans D] gpt-oss-120b   77191f82-0a18-4050-891 absolute NO
+[ans D] gpt-oss-120b   77191f82-0a18-4050-891 relative NO
+[ans D] gpt-oss-120b   77191f82-0a18-4050-891 ratio    NO
+DONE E:\Thesis work\topic 3 code hypothesis testing\final_run_robustness\pilot

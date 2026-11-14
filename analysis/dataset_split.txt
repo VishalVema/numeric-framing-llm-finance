@@ -1,0 +1,15 @@
+=== Table 5.5: EQUIVALENT (v2) questions by dataset ===
+Source: final_run/rescore/rescore_pairs.csv + analysis/equivalence_v2/question_equivalence_v2.csv
+Bootstrap: 10,000 draws, default_rng(20261011) per statistic; all-agree CI resamples that model's complete
+triplets, RAS CI resamples that model's pairs with a RAS value.
+
+FinQA (122 questions)
+  gpt-oss-120b     all-agree 103/121 = 85.1% [78.5, 90.9]   mean RAS 0.805 [0.789, 0.819] (n=122)
+  gpt-oss-20b      all-agree 84/113 = 74.3% [66.4, 82.3]   mean RAS 0.766 [0.747, 0.784] (n=122)
+  Qwen3-235B-A22B  all-agree 109/122 = 89.3% [83.6, 94.3]   mean RAS 0.784 [0.765, 0.803] (n=122)
+
+TAT-QA (23 questions)
+  gpt-oss-120b     all-agree 19/23 = 82.6% [65.2, 95.7]   mean RAS 0.848 [0.818, 0.876] (n=23)
+  gpt-oss-20b      all-agree 16/21 = 76.2% [57.1, 95.2]   mean RAS 0.800 [0.750, 0.846] (n=23)
+  Qwen3-235B-A22B  all-agree 20/23 = 87.0% [69.6, 100.0]   mean RAS 0.838 [0.803, 0.871] (n=23)
+

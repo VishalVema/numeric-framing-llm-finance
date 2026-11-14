@@ -1,0 +1,42 @@
+TASK 1 -- RECOVERED LABELS
+  questions: 200   questions with conflicting / missing labels: 0
+  label counts: {'YES': 199, 'NO': 1}
+  by dataset: {('finqa', 'YES'): 150, ('tatqa', 'NO'): 1, ('tatqa', 'YES'): 49}
+
+TASK 2 -- ODD-ONE-OUT ANSWERS (complete triplets whose answers disagree)
+  complete triplets: 579/600   disagreeing: 126
+  odd answer = NO: 84   odd answer = YES: 42
+  by model x framing x odd answer:
+    answer                         NO  YES
+    model            framing_type         
+    gpt-oss-120b     absolute       2    9
+                     ratio         15    2
+                     relative      11    1
+    gpt-oss-20b:free absolute       2   17
+                     ratio         23    1
+                     relative      10    0
+    qwen3-235b-a22b  absolute       3    7
+                     ratio          9    3
+                     relative       9    2
+
+TASK 3 -- CORRECT FIGURES FROM ANNOTATIONS
+  rules: {'finqa:subtract+divide(#0,base)': 81, 'finqa:subtract_only': 33, 'finqa:UNRESOLVABLE': 22, 'tatqa:subtract_only': 20, 'tatqa:UNRESOLVABLE': 18, 'finqa:UNRESOLVABLE(divide_only)': 12, 'tatqa:(a-b)/base': 6, 'tatqa:UNRESOLVABLE(divide_only)': 5, 'finqa:divide-1': 2, 'tatqa:a/b-1': 1}
+  resolvable per framing (of 200): absolute=143  relative=90  ratio=90
+
+TASK 4/5 -- VERDICTS FOR ODD-ONE-OUT NO ANSWERS
+  total: 84   {'UNCLEAR': 46, 'MODEL_ERROR': 34, 'GENERATOR_ERROR': 4}
+  by framing:
+    verdict   GENERATOR_ERROR  MODEL_ERROR  UNCLEAR
+    framing                                        
+    absolute                0            3        4
+    ratio                   4           16       27
+    relative                0           15       15
+  by model:
+    verdict           GENERATOR_ERROR  MODEL_ERROR  UNCLEAR
+    model                                                  
+    gpt-oss-120b                    2           10       16
+    gpt-oss-20b:free                1           18       16
+    qwen3-235b-a22b                 1            6       14
+  by rule family: {'UNRESOLVABLE': 43, 'stated via negation': 30, 'stated via cue': 4, 'stated as multiplier': 3, 'no stated figure': 3, 'direction': 1}
+  rows flagged 'annotation base may be wrong' (note column): 3 -- verdicts: {'MODEL_ERROR': 3}
+

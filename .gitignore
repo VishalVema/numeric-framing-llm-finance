@@ -1,0 +1,24 @@
+# secrets and environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# local tooling
+.claude/
+CLAUDE.md
+
+# thesis drafts (not part of the code repository)
+*.docx
+
+# raw datasets (download instructions in data/README.md)
+data/finqa/
+data/tatqa/
+
+# superseded material and local backups
+archive/
+analysis/backup/
+analysis/likert/archive/
+
+# internal briefings (superseded, not needed to reproduce anything)
+reports/claude_chat_briefing_*.md

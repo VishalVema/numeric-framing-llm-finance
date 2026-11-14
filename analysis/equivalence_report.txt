@@ -1,0 +1,249 @@
+=== EQUIVALENCE-STRATIFIED RESULTS (post-hoc, no API calls) ===
+seed 20261011 | bootstrap draws 10000 | gap threshold RAS < 0.7
+Pre-registered (CLAUDE.md §6, 1d): PRIMARY = EQUIVALENT; ALL 200 = secondary. Rules: analysis/equivalence_rules.md
+All-agree CI: resampling complete triplets of that model. RAS CI: resampling questions (all model pairs of a
+question move together). Flip opportunity: both answers of the transition are YES/NO.
+
+Group sizes (questions):  EQUIVALENT=152  NON_EQUIVALENT=45  AMBIGUOUS=3  | finqa: EQU=129 NON=18 AMB=3 | tatqa: EQU=23 NON=27 AMB=0
+
+--- EQUIVALENT (primary) | dataset: all ---
+  questions: 152
+  all-agree share on complete triplets, by model:
+    120b: 127/151 = 84.1% [78.1%, 89.4%]
+     20b: 104/141 = 73.8% [66.7%, 80.9%]
+    qwen: 134/152 = 88.2% [82.9%, 93.4%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 44 / 448
+    rel-ratio: 60 / 444
+    abs-ratio: 58 / 452
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 456 pairs, 152 questions)
+    raw: pairs=64  questions=43
+     L1: pairs=62  questions=44
+  mean RAS (all models pooled): raw=0.794 [0.781, 0.806]  L1=0.774 [0.762, 0.786]
+  final_verdict distribution (NO answers in disagreeing triplets, n=99): ROUNDING_REJECTION=44  GENERATOR_ERROR=30  MODEL_ERROR=9  UNCLEAR=16
+
+--- EQUIVALENT (primary) | dataset: finqa ---
+  questions: 129
+  all-agree share on complete triplets, by model:
+    120b: 108/128 = 84.4% [78.1%, 90.6%]
+     20b: 88/120 = 73.3% [65.0%, 80.8%]
+    qwen: 114/129 = 88.4% [82.2%, 93.8%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 36 / 381
+    rel-ratio: 52 / 377
+    abs-ratio: 48 / 383
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 387 pairs, 129 questions)
+    raw: pairs=58  questions=37
+     L1: pairs=59  questions=41
+  mean RAS (all models pooled): raw=0.788 [0.773, 0.801]  L1=0.768 [0.755, 0.781]
+  final_verdict distribution (NO answers in disagreeing triplets, n=85): ROUNDING_REJECTION=38  GENERATOR_ERROR=30  MODEL_ERROR=4  UNCLEAR=13
+
+--- EQUIVALENT (primary) | dataset: tatqa ---
+  questions: 23
+  all-agree share on complete triplets, by model:
+    120b: 19/23 = 82.6% [65.2%, 95.7%]
+     20b: 16/21 = 76.2% [57.1%, 95.2%]
+    qwen: 20/23 = 87.0% [69.6%, 100.0%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 8 / 67
+    rel-ratio: 8 / 67
+    abs-ratio: 10 / 69
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 69 pairs, 23 questions)
+    raw: pairs=6  questions=6
+     L1: pairs=3  questions=3
+  mean RAS (all models pooled): raw=0.829 [0.800, 0.857]  L1=0.809 [0.786, 0.834]
+  final_verdict distribution (NO answers in disagreeing triplets, n=14): ROUNDING_REJECTION=6  GENERATOR_ERROR=0  MODEL_ERROR=5  UNCLEAR=3
+
+--- NON_EQUIVALENT | dataset: all ---
+  questions: 45
+  all-agree share on complete triplets, by model:
+    120b: 27/43 = 62.8% [48.8%, 76.7%]
+     20b: 22/38 = 57.9% [42.1%, 73.7%]
+    qwen: 30/45 = 66.7% [53.3%, 80.0%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 32 / 130
+    rel-ratio: 26 / 126
+    abs-ratio: 39 / 131
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 135 pairs, 45 questions)
+    raw: pairs=7  questions=7
+     L1: pairs=4  questions=4
+  mean RAS (all models pooled): raw=0.824 [0.805, 0.843]  L1=0.827 [0.809, 0.843]
+  final_verdict distribution (NO answers in disagreeing triplets, n=69): ROUNDING_REJECTION=26  GENERATOR_ERROR=27  MODEL_ERROR=6  UNCLEAR=10
+
+--- NON_EQUIVALENT | dataset: finqa ---
+  questions: 18
+  all-agree share on complete triplets, by model:
+    120b: 11/16 = 68.8% [43.8%, 87.5%]
+     20b: 8/14 = 57.1% [28.6%, 85.7%]
+    qwen: 15/18 = 83.3% [66.7%, 100.0%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 10 / 52
+    rel-ratio: 8 / 48
+    abs-ratio: 11 / 50
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 54 pairs, 18 questions)
+    raw: pairs=5  questions=5
+     L1: pairs=3  questions=3
+  mean RAS (all models pooled): raw=0.796 [0.765, 0.827]  L1=0.801 [0.772, 0.828]
+  final_verdict distribution (NO answers in disagreeing triplets, n=21): ROUNDING_REJECTION=7  GENERATOR_ERROR=11  MODEL_ERROR=2  UNCLEAR=1
+
+--- NON_EQUIVALENT | dataset: tatqa ---
+  questions: 27
+  all-agree share on complete triplets, by model:
+    120b: 16/27 = 59.3% [40.7%, 77.8%]
+     20b: 14/24 = 58.3% [37.5%, 79.2%]
+    qwen: 15/27 = 55.6% [37.0%, 74.1%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 22 / 78
+    rel-ratio: 18 / 78
+    abs-ratio: 28 / 81
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 81 pairs, 27 questions)
+    raw: pairs=2  questions=2
+     L1: pairs=1  questions=1
+  mean RAS (all models pooled): raw=0.843 [0.823, 0.864]  L1=0.844 [0.825, 0.862]
+  final_verdict distribution (NO answers in disagreeing triplets, n=48): ROUNDING_REJECTION=19  GENERATOR_ERROR=16  MODEL_ERROR=4  UNCLEAR=9
+
+--- AMBIGUOUS | dataset: all ---
+  questions: 3
+  all-agree share on complete triplets, by model:
+    120b: 3/3 = 100.0% [100.0%, 100.0%]
+     20b: 3/3 = 100.0% [100.0%, 100.0%]
+    qwen: 3/3 = 100.0% [100.0%, 100.0%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 0 / 9
+    rel-ratio: 0 / 9
+    abs-ratio: 0 / 9
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 9 pairs, 3 questions)
+    raw: pairs=1  questions=1
+     L1: pairs=0  questions=0
+  mean RAS (all models pooled): raw=0.822 [0.770, 0.921]  L1=0.819 [0.784, 0.883]
+  final_verdict distribution (NO answers in disagreeing triplets, n=0): ROUNDING_REJECTION=0  GENERATOR_ERROR=0  MODEL_ERROR=0  UNCLEAR=0
+
+--- AMBIGUOUS | dataset: finqa ---
+  questions: 3
+  all-agree share on complete triplets, by model:
+    120b: 3/3 = 100.0% [100.0%, 100.0%]
+     20b: 3/3 = 100.0% [100.0%, 100.0%]
+    qwen: 3/3 = 100.0% [100.0%, 100.0%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 0 / 9
+    rel-ratio: 0 / 9
+    abs-ratio: 0 / 9
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 9 pairs, 3 questions)
+    raw: pairs=1  questions=1
+     L1: pairs=0  questions=0
+  mean RAS (all models pooled): raw=0.822 [0.770, 0.921]  L1=0.819 [0.784, 0.883]
+  final_verdict distribution (NO answers in disagreeing triplets, n=0): ROUNDING_REJECTION=0  GENERATOR_ERROR=0  MODEL_ERROR=0  UNCLEAR=0
+
+--- AMBIGUOUS | dataset: tatqa ---
+  questions: 0
+
+--- ALL (secondary: all 200 questions) | dataset: all ---
+  questions: 200
+  all-agree share on complete triplets, by model:
+    120b: 157/197 = 79.7% [74.1%, 85.3%]
+     20b: 129/182 = 70.9% [64.3%, 77.5%]
+    qwen: 167/200 = 83.5% [78.5%, 88.5%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 76 / 587
+    rel-ratio: 86 / 579
+    abs-ratio: 97 / 592
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 600 pairs, 200 questions)
+    raw: pairs=72  questions=51
+     L1: pairs=66  questions=48
+  mean RAS (all models pooled): raw=0.801 [0.790, 0.812]  L1=0.787 [0.777, 0.797]
+  final_verdict distribution (NO answers in disagreeing triplets, n=168): ROUNDING_REJECTION=70  GENERATOR_ERROR=57  MODEL_ERROR=15  UNCLEAR=26
+
+--- ALL (secondary: all 200 questions) | dataset: finqa ---
+  questions: 150
+  all-agree share on complete triplets, by model:
+    120b: 122/147 = 83.0% [76.9%, 89.1%]
+     20b: 99/137 = 72.3% [65.0%, 79.6%]
+    qwen: 132/150 = 88.0% [82.7%, 92.7%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 46 / 442
+    rel-ratio: 60 / 434
+    abs-ratio: 59 / 442
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 450 pairs, 150 questions)
+    raw: pairs=64  questions=43
+     L1: pairs=62  questions=44
+  mean RAS (all models pooled): raw=0.789 [0.776, 0.801]  L1=0.773 [0.761, 0.784]
+  final_verdict distribution (NO answers in disagreeing triplets, n=106): ROUNDING_REJECTION=45  GENERATOR_ERROR=41  MODEL_ERROR=6  UNCLEAR=14
+
+--- ALL (secondary: all 200 questions) | dataset: tatqa ---
+  questions: 50
+  all-agree share on complete triplets, by model:
+    120b: 35/50 = 70.0% [58.0%, 82.0%]
+     20b: 30/45 = 66.7% [53.3%, 80.0%]
+    qwen: 35/50 = 70.0% [56.0%, 82.0%]
+  flips per transition (all models pooled): flips / opportunities
+    abs-rel  : 30 / 145
+    rel-ratio: 26 / 145
+    abs-ratio: 38 / 150
+  gap (all three answers agree AND RAS < 0.7): model-question pairs / questions (out of 150 pairs, 50 questions)
+    raw: pairs=8  questions=8
+     L1: pairs=4  questions=4
+  mean RAS (all models pooled): raw=0.837 [0.819, 0.854]  L1=0.828 [0.812, 0.843]
+  final_verdict distribution (NO answers in disagreeing triplets, n=62): ROUNDING_REJECTION=25  GENERATOR_ERROR=16  MODEL_ERROR=9  UNCLEAR=12
+
+=== SUPPLEMENT (appended 11 Oct 2026) ===
+Source script: analysis/equivalence_supplement.py. No API calls. Bootstrap: 10,000 draws, fresh
+default_rng(20261011) per statistic. The report above this line is unchanged.
+
+--- 1. Verification agreement (user vs Claude), 30 random rows ---
+  agreed 27/30 = 90.0%   Wilson 95% CI [74.4%, 96.5%]
+  excluding random rows whose my_notes contain 'discussed with Claude' (rows excluded: 0):
+  agreed 27/30 = 90.0%   Wilson 95% CI [74.4%, 96.5%]
+  (rows in verification.csv with any note at all: 1 of 34; none contains the phrase, so the exclusion changes nothing.)
+
+--- 2. Flip rate per transition, all models pooled; 95% CI by cluster bootstrap resampling QUESTIONS ---
+  flip = both answers are YES/NO and differ; opportunity = both are YES/NO.
+  EQUIVALENT (152 questions)
+    absolute <-> relative   44 / 448 = 9.8%   95% CI [6.5%, 13.6%]
+    relative <-> ratio      60 / 444 = 13.5%   95% CI [9.7%, 17.5%]
+    absolute <-> ratio      58 / 452 = 12.8%   95% CI [9.0%, 17.0%]
+  ALL 200 (secondary) (200 questions)
+    absolute <-> relative   76 / 587 = 12.9%   95% CI [9.4%, 16.7%]
+    relative <-> ratio      86 / 579 = 14.9%   95% CI [11.2%, 18.7%]
+    absolute <-> ratio      97 / 592 = 16.4%   95% CI [12.4%, 20.5%]
+
+--- 3. EQUIVALENT subset (152 questions): paired difference gpt-oss-120b minus gpt-oss-20b ---
+  same questions, bootstrap over questions, as rescore_report §9
+    all-agree share (complete triplets)  +0.103  95% CI [+0.039, +0.170]
+    RAS raw                              +0.038  95% CI [+0.021, +0.055]
+    RAS L1 (numbers masked)              +0.025  95% CI [+0.009, +0.041]
+
+  Gap survival under L1 masking, EQUIVALENT (gap = all answers agree AND RAS < 0.7):
+    original (raw): 64 pairs, 43 questions
+    still below 0.7 after L1: 48/64 pairs (75.0%), 32/43 questions (74.4%)
+    new gap pairs that appear only after L1: 14
+
+--- 4. Context coverage: is each number of the dataset's program / derivation present in the context? ---
+  analysis/context_coverage.csv CREATED by this script.
+  DEFINITION (my reading; no earlier definition was available to this session): an operand is every number in the
+  FinQA program / TAT-QA derivation except const_* tokens, step references (#n), the divisor 2 of an average and
+  a trailing '- 1'. It is 'present' if the same value (ignoring sign, thousands commas, trailing zeros) occurs
+  anywhere in the context text the model saw (rebuilt with the experiment's own build_context code).
+  A question counts as 'with missing operand(s)' if at least one operand is not present.
+
+  group           questions  with missing   share  operands  missing
+  EQUIVALENT            152             0    0.0%       394        0
+  NON_EQUIVALENT         45            10   22.2%       106       14
+  AMBIGUOUS               3             0    0.0%         7        0
+  ALL                   200            10    5.0%       507       14
+  by dataset:
+    EQUIVALENT     finqa  questions=129  with missing=  0  operands=342  missing=  0
+    EQUIVALENT     tatqa  questions= 23  with missing=  0  operands= 52  missing=  0
+    NON_EQUIVALENT finqa  questions= 18  with missing=  0  operands= 51  missing=  0
+    NON_EQUIVALENT tatqa  questions= 27  with missing= 10  operands= 55  missing= 14
+    AMBIGUOUS      finqa  questions=  3  with missing=  0  operands=  7  missing=  0
+  questions with missing operands (id | group | program/derivation | missing values):
+    89f44070-0740-42f3-88bb-fa108d0e54c2     | NON_E | 26-95 | 95
+    0aa035e4-f009-4067-9904-b7d249900f1f     | NON_E | 1,344.1-1,137.4 | 1137.4
+    624ff820-38d0-49a2-b584-9af029e87684     | NON_E | (10,892 + 8,690)/2 | 10892; 8690
+    d2bf0ce9-7da4-4764-bc98-69290c3bba56     | NON_E | (8,690 + 11,061)/2 | 8690; 11061
+    e7b20fd3-ca7e-4fc0-8c52-a07296ef7de3     | NON_E | (2,244 + 2,665)/2 | 2244; 2665
+    796cc45e-494b-4a3a-bab6-29f934aba650     | NON_E | 4.4/2,753.0 | 4.4
+    fb1d2d5a-0321-4518-a8e8-dab600f3935a     | NON_E | (8.6+66.5)/$3,287.0 | 8.6; 66.5
+    e94e3b01-1ce3-4dba-8aa8-4aaff5af3381     | NON_E | 215,196/28,416,512 | 215196
+    8f360368-0dea-49a3-8a42-65c50607b265     | NON_E | 438,712 /26,269,727 | 438712
+    72723b56-7159-4895-a26d-308dd425d6cd     | NON_E | 716,661/28,416,512 | 716661

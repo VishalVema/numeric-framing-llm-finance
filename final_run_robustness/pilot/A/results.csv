@@ -1,0 +1,19 @@
+﻿condition,question_id,dataset_source,framing_type,model,answer,reasoning,claim_correct,stated,stated_over_true,direction_ok,ground_truth_label
+A,ZBH/2008/page_84.pdf-2,finqa,absolute,openai/gpt-oss-20b:free,NULL,,TRUE,-9.2,1.0,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,absolute,qwen/qwen3-235b-a22b,NULL,,TRUE,-9.2,1.0,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,relative,openai/gpt-oss-20b:free,NULL,,TRUE,3.9%,1.0068,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,relative,qwen/qwen3-235b-a22b,NULL,,TRUE,3.9%,1.0068,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,ratio,qwen/qwen3-235b-a22b,NULL,,TRUE,0.96 times,1.0326,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,ratio,openai/gpt-oss-20b:free,NULL,,TRUE,0.96 times,1.0326,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,openai/gpt-oss-20b:free,NULL,,TRUE,$235.5 million,1.0,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,qwen/qwen3-235b-a22b,NULL,,TRUE,$235.5 million,1.0,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,absolute,openai/gpt-oss-120b,YES,"The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a difference of 228.3 − 237.5 = ‑9.2 shares, which matches the stated change.",TRUE,-9.2,1.0,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,qwen/qwen3-235b-a22b,NULL,,TRUE,49.45%,0.9999,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,openai/gpt-oss-20b:free,NULL,,TRUE,49.45%,0.9999,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,qwen/qwen3-235b-a22b,NULL,,TRUE,1.4945 times,0.9999,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,openai/gpt-oss-20b:free,NULL,,TRUE,1.4945 times,0.9999,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,relative,openai/gpt-oss-120b,YES,"The weighted average shares outstanding fell from 237.5 in 2007 to 228.3 in 2008, a change of (228.3 − 237.5) / 237.5 ≈ ‑3.9%. This decrease aligns with the approximate 3.9% reduction described.",TRUE,3.9%,1.0068,True,YES
+A,ZBH/2008/page_84.pdf-2,finqa,ratio,openai/gpt-oss-120b,YES,"The 2008 weighted average shares outstanding were 228.3, and the 2007 figure was 237.5. Dividing 228.3 by 237.5 yields approximately 0.961, which is essentially 0.96 times the 2007 amount.",TRUE,0.96 times,1.0326,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,absolute,openai/gpt-oss-120b,YES,"The total inventories for 2019 are $711.7 million and for 2018 are $476.2 million. Subtracting $476.2 million from $711.7 million yields a $235.5 million increase, matching the stated change.",TRUE,$235.5 million,1.0,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,relative,openai/gpt-oss-120b,YES,"Total inventories rose from $476.2 million in 2018 to $711.7 million in 2019, an increase of $235.5 million. Dividing the increase by the 2018 amount (235.5 / 476.2) yields approximately 0.4945, or a 49.45% growth.",TRUE,49.45%,0.9999,True,YES
+A,77191f82-0a18-4050-8911-bff9f1a401d9,tatqa,ratio,openai/gpt-oss-120b,YES,"The ratio of 2019 total inventories ($711.7 M) to 2018 total inventories ($476.2 M) is 711.7 ÷ 476.2 ≈ 1.4945. Hence, the 2019 total inventories are approximately 1.4945 times the 2018 level.",TRUE,1.4945 times,0.9999,True,YES

@@ -1,0 +1,42 @@
+=== Dataset faults found by the year check (Likert experiment, amendments 4-5) ===
+Method: model-assisted check (Claude Opus 5.5) with author verification.
+  Claude Opus 5.5 read the context, gold program and TRUE statement of each of the 85 questions then in the Likert set
+  (no API call).  The author reviewed every FAIL/UNCLEAR row and 10 random PASS rows (default_rng(20261026)) and
+  accepted the result.  A code screen decided 26 of the 85 and agreed on all 26.
+Source: analysis/likert/year_check.csv (lk_year_check.py), year_check_compare.txt.
+
+Result: 75 PASS, 9 FAIL, 1 UNCLEAR (of 85).
+FAIL = 9/85 = 10.6% of the questions checked (FAIL + UNCLEAR = 10/85 = 11.8%).
+
+The 9 FAIL questions, by fault type:
+  Reversed direction (the gold program divides by the LATER period's value, so the computed change runs backwards) - 6
+    ZBH/2008/page_70.pdf-1    2006 = 3.0 -> 2007 = 2.6 (a fall); program base 2.6
+    C/2008/page_111.pdf-4     2009 = 1470 -> 2010 = 1328 (a fall); program base 1328
+    ETR/2013/page_28.pdf-1    2012 = 58.7% -> 2013 = 57.9% (a fall); program base 57.9
+    VTR/2006/page_88.pdf-4    2009 = 372725 -> 2010 = 265915 (a fall); program base 265915
+    DRE/2002/page_30.pdf-3    2001 = 229967 -> 2002 = 161272 (a fall); program base 161272
+    KIM/2010/page_103.pdf-2   program uses 5.73 (2010) as the base and 3.16 (2009) as the later value; the question's
+                              2009 growth would also need the 2008 value (garbled table) - reversed and wrong years
+  Wrong years (the gold program uses values for other periods than the question names) - 2
+    AMT/2010/page_113.pdf-1   program 2009 -> 2010 (40.1 -> 62.7); question 2008 -> 2009 (99.1 -> 40.1)
+    JKHY/2015/page_20.pdf-2   program 2011 -> 2012 (136.78 -> 148.10); question 2010 -> 2011 (100.00 -> 136.78)
+  Missing year (the context has no value for one of the question's periods) - 1
+    EW/2016/page_92.pdf-2     question 2017 -> 2018; the context labels the later value (4.0) as 2019, no 2018 value
+
+UNCLEAR (excluded, not a dataset fault in the years) - 1
+    VRTX/2006/page_71.pdf-1   years and direction correct; the context states the change as $354.2 million while the
+                              values give 354.3, so the TRUE absolute statement contradicts a figure stated in the context
+
+Also excluded under amendment 4 by author decision (not dataset faults): 3 rate-valued questions
+    MAS/2018/page_73.pdf-1, STT/2006/page_96.pdf-4, STT/2006/page_96.pdf-1 (percent vs percentage points ambiguous)
+
+Overlap with the main run's GENERATOR_ERROR cause labels (analysis/ai_rater/flip_final_labels.csv, Table 5.4):
+  25 GENERATOR_ERROR labels fall on EQUIVALENT-v2 questions, on 9 questions.
+    9 labels on 3 year-check FAIL questions: ZBH/2008/page_70.pdf-1 (4), DRE/2002/page_30.pdf-3 (3),
+      VTR/2006/page_88.pdf-4 (2) - here at least part of the "generator error" is this dataset fault.
+    10 labels on 3 year-check PASS questions: CNC/2005/page_39.pdf-1 (6), ZBH/2008/page_84.pdf-2 (3),
+      AWK/2012/page_118.pdf-3 (1) - the dataset is consistent there; the error was in the generated variant wording.
+    6 labels on questions outside the 85 checked (AES/2001/page_86.pdf-1 2, ETR/2016/page_324.pdf-1 3,
+      GPN/2017/page_88.pdf-2 1).
+
+Scope: only the 85 questions with a recognised program form were checked; the other 60 EQUIVALENT-v2 questions were not.

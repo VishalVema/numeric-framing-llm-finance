@@ -1,0 +1,12 @@
+{
+ "stage": "pilot",
+ "models": [
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b",
+  "qwen/qwen3-235b-a22b-thinking-2507"
+ ],
+ "variants_sha256": "f9055376735b8f7ea8f850992c7e9a5e5156074ddbfda4ebcba232f33b9fa287",
+ "prereg_sha256_at_start": "7cfe5010dc5fabd1413796f146f845b760e9a9c078a64c1bf9cc140e171604fb",
+ "fake": false,
+ "started": "2026-10-26T21:47:02"
+}

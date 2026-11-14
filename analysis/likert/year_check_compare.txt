@@ -1,0 +1,14 @@
+=== Year check (amendment 4): model-assisted check (Claude Opus 5.5), author verification pending ===
+verdicts: {'PASS': 75, 'FAIL': 9, 'UNCLEAR': 1}
+code screen decided 26 questions; disagreements with the model check: 0
+GENERATOR_ERROR labels on EQUIVALENT-v2 questions: 25 labels on 9 questions; on year-check FAIL/UNCLEAR questions: 9 labels on 3 questions; on questions outside the Likert set: 6 labels
+  VTR/2006/page_88.pdf-4 openai/gpt-oss-120b relative
+  VTR/2006/page_88.pdf-4 qwen/qwen3-235b-a22b relative
+  DRE/2002/page_30.pdf-3 qwen/qwen3-235b-a22b relative
+  ZBH/2008/page_70.pdf-1 openai/gpt-oss-20b:free relative
+  ZBH/2008/page_70.pdf-1 openai/gpt-oss-20b:free ratio
+  ZBH/2008/page_70.pdf-1 qwen/qwen3-235b-a22b relative
+  ZBH/2008/page_70.pdf-1 qwen/qwen3-235b-a22b ratio
+  DRE/2002/page_30.pdf-3 openai/gpt-oss-120b relative
+  DRE/2002/page_30.pdf-3 openai/gpt-oss-20b:free relative
+random PASS sample (default_rng(20261026)): 3597746f-7238-4a6c-a6eb-531daed6548a, AMT/2006/page_31.pdf-3, DRE/2012/page_31.pdf-1, ETFC/2007/page_135.pdf-1, ETR/2008/page_130.pdf-4, FIS/2016/page_64.pdf-3, GS/2013/page_193.pdf-1, IPG/2017/page_49.pdf-2, MAS/2018/page_73.pdf-1, STT/2013/page_175.pdf-3

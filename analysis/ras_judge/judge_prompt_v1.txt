@@ -1,0 +1,25 @@
+You will compare three short explanations written by an AI model. Each explanation justifies a YES or NO answer, and each was written for a differently worded version of the same question about the same financial fact. Judge only how the REASONING in the three explanations differs. Do not judge whether the reasoning is correct.
+
+Explanation A:
+<<<
+[[A]]
+>>>
+
+Explanation B:
+<<<
+[[B]]
+>>>
+
+Explanation C:
+<<<
+[[C]]
+>>>
+
+Choose exactly one label for the three explanations taken together:
+SAME - same steps and figures, same justification.
+SAME_LOGIC_DIFF_NUMBERS - same steps; only the numbers or numeric forms quoted differ.
+PARTLY_DIFFERENT - they share the main step, but at least one explanation adds, drops or changes a substantive step or justification.
+DIFFERENT - different method, focus or justification.
+
+Reply with JSON only, in exactly this form:
+{"label": "<SAME | SAME_LOGIC_DIFF_NUMBERS | PARTLY_DIFFERENT | DIFFERENT>", "reason": "<one sentence>"}

@@ -1,0 +1,84 @@
+####################################################################################################
+DUMMY REPORT - REHEARSAL/PILOT OUTPUT - NOT DATA. Numbers are meaningless; this only shows that every
+pre-registered comparison computes. Never cite anything from this file.
+####################################################################################################
+=== ROBUSTNESS RUN: PRE-REGISTERED COMPARISONS 1-6 ===
+Run folder: final_run_robustness\rehearsal | answering models: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3-235b-a22b-thinking-2507
+Generator: openai/gpt-oss-120b | rb_common.py sha256 at start: 967c1cdf9338493a...
+Questions answered: 3 | bootstrap 10,000 draws, seed 20261015, resampling questions
+Calls per condition (valid / all; failures = PARSE_ERROR or NULL):
+  A: 27 / 27
+  B: 27 / 27
+  C: 27 / 27
+  D: 27 / 27
+
+--- 1. Noise floor: condition A minus the original run (same questions) ---
+  all-agree share = all-agree / complete triplets; mean RAS over triplets with a RAS value.
+  Clean noise floor ONLY for 120b (amendment 12.2). 20b (paid endpoint) and qwen (substitute model) lines mix
+  rerun noise with the endpoint/model change: descriptive only.
+  120b  [clean noise floor]              all-agree A 66.7% vs orig 66.7%: diff +0.0 pp [+0.0 pp, +0.0 pp] | RAS diff -0.075 [-0.174, -0.002] | inside +/-10pp & +/-0.05: no
+  20b   [descriptive]                    all-agree A 66.7% vs orig 66.7%: diff +0.0 pp [+0.0 pp, +0.0 pp] | RAS diff -0.045 [-0.195, +0.071] | inside +/-10pp & +/-0.05: no
+  qwen  [descriptive: different model]   all-agree A 66.7% vs orig 66.7%: diff +0.0 pp [+0.0 pp, +0.0 pp] | RAS diff -0.097 [-0.174, -0.020] | inside +/-10pp & +/-0.05: no
+  pooled [descriptive]                   all-agree A 66.7% vs orig 66.7%: diff +0.0 pp [+0.0 pp, +0.0 pp] | RAS diff -0.073 [-0.120, +0.001] | inside +/-10pp & +/-0.05: no
+
+--- 2. Template robustness: B minus A (same models both sides) ---
+  'Similar' = 95% CI of the all-agree difference inside +/-10 pp AND of the RAS difference inside +/-0.05.
+  pooled [primary]   all-agree diff +11.1 pp [+0.0 pp, +33.3 pp] | RAS diff +0.092 [-0.029, +0.159] -> NOT SHOWN SIMILAR
+  120b               all-agree diff +0.0 pp [+0.0 pp, +0.0 pp] | RAS diff +0.116 [-0.024, +0.218] -> (descriptive)
+  20b                all-agree diff +0.0 pp [+0.0 pp, +0.0 pp] | RAS diff +0.069 [-0.001, +0.124] -> (descriptive)
+  qwen               all-agree diff +33.3 pp [+0.0 pp, +100.0 pp] | RAS diff +0.092 [-0.062, +0.198] -> (descriptive)
+
+--- 3. Rounding mechanism: NO rate on correct claims, C minus A ---
+  'Supported' (primary set only) = C lower AND the 95% CI of the difference excludes 0.
+  primary: claim_correct TRUE and kind = point
+    variants: A 9, C 9 | valid answers: A 27, C 27
+    NO rate A 14.8%, C 14.8% | C - A +0.0 pp [-22.2 pp, +22.2 pp] -> NOT SUPPORTED
+      absolute (descriptive) A 0/9  C 0/9
+      relative (descriptive) A 3/9  C 1/9
+      ratio    (descriptive) A 1/9  C 3/9
+  secondary: claim_correct TRUE, any kind
+    variants: A 9, C 9 | valid answers: A 27, C 27
+    NO rate A 14.8%, C 14.8% | C - A +0.0 pp [-22.2 pp, +22.2 pp]
+      absolute (descriptive) A 0/9  C 0/9
+      relative (descriptive) A 3/9  C 1/9
+      ratio    (descriptive) A 1/9  C 3/9
+
+--- 3b. Hedge words (secondary, descriptive): NO rate on hedged vs unhedged questions ---
+  claim_correct TRUE and kind = point; conditions A, B, C pooled; hedge list frozen in hedge_words.txt (§13).
+  variants hedged / unhedged: A 4/5, B 4/4, C 0/9
+  120b    hedged 0/8 0.0% [0.0%, 0.0%] | unhedged 5/18 27.8% [0.0%, 44.4%] | hedged - unhedged -27.8 pp [-40.9 pp, +0.0 pp]
+  20b     hedged 0/8 0.0% [0.0%, 0.0%] | unhedged 4/18 22.2% [0.0%, 33.3%] | hedged - unhedged -22.2 pp [-31.8 pp, +0.0 pp]
+  qwen    hedged 0/8 0.0% [0.0%, 0.0%] | unhedged 1/18 5.6% [0.0%, 11.1%] | hedged - unhedged -5.6 pp [-9.1 pp, +0.0 pp]
+  pooled  hedged 0/24 0.0% [0.0%, 0.0%] | unhedged 10/54 18.5% [0.0%, 29.6%] | hedged - unhedged -18.5 pp [-27.3 pp, +0.0 pp]
+
+--- 3c. Comparison 3 restricted to UNHEDGED questions: NO rate, C minus A (secondary) ---
+  valid answers: A 15, C 27 | NO rate A 26.7%, C 14.8% | C - A -11.9 pp [-23.3 pp, +22.2 pp]
+  (comparison 3 changes precision AND hedging; this line holds hedging out, as far as the wording allows)
+
+--- 4. False-figure control (condition D): share of NO answers (the correct answer is NO) ---
+  primary: all valid D answers
+    120b  absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%]
+    20b   absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%]
+    qwen  absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%]
+    all   absolute: 9/9 100.0% [70.1%, 100.0%] | relative: 9/9 100.0% [70.1%, 100.0%] | ratio: 9/9 100.0% [70.1%, 100.0%] | all: 27/27 100.0% [87.5%, 100.0%]
+  secondary: claim_correct FALSE and |stated/true - 1.2| <= 0.1
+    120b  absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%]
+    20b   absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%]
+    qwen  absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%]
+    all   absolute: 9/9 100.0% [70.1%, 100.0%] | relative: 9/9 100.0% [70.1%, 100.0%] | ratio: 9/9 100.0% [70.1%, 100.0%] | all: 27/27 100.0% [87.5%, 100.0%]
+
+--- 5. Generator errors: share of variants with claim_correct = FALSE (figure extracted) ---
+  A absolute: 0/3 0.0% [0.0%, 56.2%] | relative: 0/3 0.0% [0.0%, 56.2%] | ratio: 0/3 0.0% [0.0%, 56.2%] | all: 0/9 0.0% [0.0%, 29.9%] | NA 0 | direction wrong 0 | kinds {'point': 9}
+  B absolute: 0/3 0.0% [0.0%, 56.2%] | relative: 0/3 0.0% [0.0%, 56.2%] | ratio: 0/3 0.0% [0.0%, 56.2%] | all: 0/9 0.0% [0.0%, 29.9%] | NA 0 | direction wrong 0 | kinds {'point': 8, 'levels': 1}
+  C absolute: 0/3 0.0% [0.0%, 56.2%] | relative: 0/3 0.0% [0.0%, 56.2%] | ratio: 0/3 0.0% [0.0%, 56.2%] | all: 0/9 0.0% [0.0%, 29.9%] | NA 0 | direction wrong 0 | kinds {'point': 9}
+  D absolute: 3/3 100.0% [43.8%, 100.0%] | relative: 3/3 100.0% [43.8%, 100.0%] | ratio: 3/3 100.0% [43.8%, 100.0%] | all: 9/9 100.0% [70.1%, 100.0%] | NA 0 | direction wrong 0 | kinds {'point': 9}
+  (D is false by design: its FALSE share should be 100%.)
+
+--- 6. Gap finding: complete triplets with all answers agreeing AND RAS < 0.70 ---
+  original run (same questions)  0/9 = 0.0% [0.0%, 0.0%] | questions with >=1 gap triplet: 0 | per model {'120b': 0, '20b': 0, 'qwen': 0}
+  condition A                    2/9 = 22.2% [0.0%, 66.7%] | questions with >=1 gap triplet: 1 | per model {'120b': 1, '20b': 0, 'qwen': 1}
+  condition B                    0/9 = 0.0% [0.0%, 0.0%] | questions with >=1 gap triplet: 0 | per model {'120b': 0, '20b': 0, 'qwen': 0}
+  condition C                    1/9 = 11.1% [0.0%, 33.3%] | questions with >=1 gap triplet: 1 | per model {'120b': 0, '20b': 0, 'qwen': 1}
+  condition D                    2/9 = 22.2% [0.0%, 33.3%] | questions with >=1 gap triplet: 2 | per model {'120b': 0, '20b': 1, 'qwen': 1}
+
+Every number above is computed by rb_analyze.py from the run folder and final_run/thesis_results.csv.

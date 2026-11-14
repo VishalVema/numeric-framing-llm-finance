@@ -1,0 +1,2 @@
+# store every file byte-for-byte: the pre-registration lock files record SHA-256 hashes of these exact bytes
+* -text

@@ -1,0 +1,13 @@
+=== VERIFICATION SUMMARY (user vs Claude's explained verdicts) ===
+
+random (all)                                : agreed 27/30 = 90.0%  Wilson 95% CI [74.4%, 96.5%]
+random, without discussed rows              : agreed 23/25 = 92.0%  Wilson 95% CI [75.0%, 97.8%]
+random, discussed rows only                 : agreed 4/5 = 80.0%  Wilson 95% CI [37.6%, 96.4%]
+selfcheck_disagreement                      : agreed 1/1
+old_tool                                    : agreed 2/3
+
+Use the RANDOM lines as the accuracy evidence for the 134 unverified labels; the other two
+groups were chosen non-randomly. 'Discussed' = the row's question was talked through with Claude
+in chat before the user's verdict (see mark_discussed.py).
+
+flip_final_labels.csv: 168 rows | final_source user=34 ai=134

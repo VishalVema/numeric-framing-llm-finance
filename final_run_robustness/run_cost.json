@@ -1,0 +1,6 @@
+{
+ "usage_before": 12.238440243,
+ "usage_after_settled": 14.919237019,
+ "cost_usd": 2.680797,
+ "note": "account usage diff; includes one in-flight Qwen call lost at the pause (re-run after resume)"
+}

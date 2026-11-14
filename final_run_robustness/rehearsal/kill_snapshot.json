@@ -1,0 +1,26 @@
+{
+ "A": {
+  "lines": 27,
+  "half_written": 0,
+  "variants_sha": "19dfd0b6815708495e8c38612f0327683e9acf983cbd4b7bf94de5964d61dd23",
+  "locked_questions": 3
+ },
+ "B": {
+  "lines": 22,
+  "half_written": 0,
+  "variants_sha": "654992c54c106843d78b06bfefc9df0e1032cf5ec31504a4c003c239ce46533f",
+  "locked_questions": 3
+ },
+ "C": {
+  "lines": 6,
+  "half_written": 0,
+  "variants_sha": "e561a66777e4185e417628093ba47708b3de485444d47ea05e93c3c4c9b8f6a9",
+  "locked_questions": 3
+ },
+ "D": {
+  "lines": 0,
+  "half_written": 0,
+  "variants_sha": "3d20908617090978d8610146236a4cb2f6207d3c01b975eb1ca83f9bf6d61090",
+  "locked_questions": 3
+ }
+}

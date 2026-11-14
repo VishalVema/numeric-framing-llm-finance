@@ -1,0 +1,7 @@
+j2_test: 3 triplets to judge, $0.0000 already spent in judge2_test_calls.jsonl
+G001 GAP   try 1: PARTLY_DIFFERENT  (cost 0.00419382, total $0.0042)
+G002 GAP   try 1: INVALID  (cost 0.00453836, total $0.0087)
+G002 GAP   try 2: INVALID  (cost 0.00453836, total $0.0133)
+G003 GAP   try 1: INVALID  (cost 0.0045506, total $0.0178)
+G003 GAP   try 2: INVALID  (cost 0.0045506, total $0.0224)
+DONE j2_test: total $0.0224
